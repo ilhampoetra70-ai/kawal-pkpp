@@ -449,19 +449,57 @@ export interface ChecklistItem {
 export type AppTheme = "kertas" | "malam";
 export type ReadingFontSize = "sm" | "md" | "lg";
 export type FlashcardRating = "lupa" | "ragu" | "ingat";
+export type WorkUnitLevel = "bawaslu_ri" | "provinsi" | "kab_kota";
+export type DailyTargetMinutes = 5 | 10 | 20;
+export type StudyFocusTopic =
+  | "semua_inti"
+  | "pencegahan_form_a"
+  | "penanganan_pelanggaran"
+  | "sengketa_proses"
+  | "pdpb_non_tahapan"
+  | "etika_filsafat";
+
+export type LastStudySessionKind =
+  | "deep_dive"
+  | "quiz"
+  | "case"
+  | "module_check"
+  | "flashcards";
+
+export type LastStudySessionStatus = "in_progress" | "completed";
+
+export interface LastStudySession {
+  kind: LastStudySessionKind;
+  domainId?: string;
+  unitId?: string;
+  /** ID subbab terakhir pada Bedah Regulasi (khusus kind === "deep_dive") */
+  sectionId?: string;
+  /** Judul ringkas sesi untuk tampil langsung di tombol buffer */
+  title: string;
+  /** Label jenis & kode domain, mis. "Bedah Regulasi · D04" */
+  contextLabel: string;
+  status: LastStudySessionStatus;
+  /** ISO timestamp terakhir dibuka atau diperbarui */
+  updatedAt: string;
+}
 
 export interface ReadingPreferences {
   theme: AppTheme;
   followSystemTheme: boolean;
   fontSize: ReadingFontSize;
   reduceMotion: boolean;
-  flashcardDailyCap: number; // Default: 10 (rentang aman 10-15)
+  flashcardDailyCap: number; // Default: 15 (rentang aman 10-25 sesuai target harian)
 }
 
 export interface UserProfile {
   id: string;
   displayName: string;
   currentRank: FunctionalRank;
+  workUnitLevel?: WorkUnitLevel;
+  focusTopics?: StudyFocusTopic[];
+  dailyTargetMinutes?: DailyTargetMinutes;
+  onboardingCompleted?: boolean;
+  lastStudySession?: LastStudySession | null;
   totalXp: number;
   streakDays: number;
   lastStudyDate?: string; // ISO YYYY-MM-DD

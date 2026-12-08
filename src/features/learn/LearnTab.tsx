@@ -1,13 +1,16 @@
 import React, { useState } from "react";
 import type {
   DomainPack,
+  StudyFocusTopic,
   UserDomainMastery,
   UserUnitProgress,
 } from "../../../schemas/types";
+import { getPriorityDomainIds } from "../../core/profile-config";
 import { IconCheck, IconChevronRight } from "../../components/Icons";
 
 interface LearnTabProps {
   domains: DomainPack[];
+  focusTopics?: StudyFocusTopic[];
   unitProgressMap: Record<string, UserUnitProgress>;
   domainMasteryMap: Record<string, UserDomainMastery>;
   onStartDeepDive: (unitId: string) => void;
@@ -26,6 +29,7 @@ type FilterKind =
 
 export const LearnTab: React.FC<LearnTabProps> = ({
   domains,
+  focusTopics,
   unitProgressMap,
   domainMasteryMap,
   onStartDeepDive,
@@ -36,8 +40,12 @@ export const LearnTab: React.FC<LearnTabProps> = ({
   const [filter, setFilter] = useState<FilterKind>("semua");
   const mainDomains = domains.filter((d) => d.stage !== "pengayaan");
   const enrichmentDomains = domains.filter((d) => d.stage === "pengayaan");
+  const priorityDomainIds = getPriorityDomainIds(focusTopics);
 
   const defaultExpanded =
+    domains.find(
+      (d) => priorityDomainIds.has(d.id) && domainMasteryMap[d.id]?.status !== "tuntas"
+    )?.id ??
     mainDomains.find((d) => domainMasteryMap[d.id]?.status !== "tuntas")?.id ??
     mainDomains[0]?.id ??
     domains[0]?.id ??
@@ -110,6 +118,18 @@ export const LearnTab: React.FC<LearnTabProps> = ({
               >
                 {eyebrowText}
               </span>
+              {priorityDomainIds.has(domain.id) && (
+                <span
+                  className="px-1.5 py-0.5 rounded-[3px] border text-[11px] font-medium"
+                  style={{
+                    backgroundColor: "var(--accent-brass-bg)",
+                    borderColor: "var(--accent-brass)",
+                    color: "var(--accent-brass-text)",
+                  }}
+                >
+                  Prioritas
+                </span>
+              )}
               {isWeak && (
                 <span
                   className="px-1.5 py-0.5 rounded-[3px] border text-[11px] font-medium"

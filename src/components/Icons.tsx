@@ -118,3 +118,11 @@ export const IconDownload: React.FC<IconProps> = ({ className = "w-4 h-4" }) => 
     <line x1="12" y1="15" x2="12" y2="3" />
   </svg>
 );
+
+export const IconDossierSeal: React.FC<IconProps> = ({ className = "w-10 h-10" }) => (
+  <svg className={className} viewBox="0 0 40 40" {...base}>
+    <circle cx="20" cy="20" r="17.5" />
+    <circle cx="20" cy="20" r="13.5" strokeWidth={1} strokeDasharray="2 2" />
+    <path d="M14 20.5L18 24.5L26 16" />
+  </svg>
+);

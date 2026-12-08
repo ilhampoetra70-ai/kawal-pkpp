@@ -8,6 +8,7 @@ import type {
   UserUnitProgress,
 } from "../../../schemas/types";
 import { RANK_LABELS } from "../../core/evaluator";
+import { getPrioritizedDomains, getWorkUnitLabel } from "../../core/profile-config";
 import { IconRankSeal } from "../../components/Icons";
 
 interface TodayTabProps {
@@ -41,10 +42,10 @@ export const TodayTab: React.FC<TodayTabProps> = ({
   onStartFlashcards,
   onStartDiagnostic,
 }) => {
-  // Pilih 1 fokus utama hari ini dari jalur kurikulum utama terlebih dahulu
+  // Pilih 1 fokus utama hari ini berdasarkan prioritas fokus pengguna
   // (Bedah Regulasi -> Kuis Analitis -> Simulasi Kasus -> Cek Tuntas Modul)
   const mainDomains = domains.filter((d) => d.stage !== "pengayaan");
-  const focusPool = mainDomains.length > 0 ? mainDomains : domains;
+  const focusPool = getPrioritizedDomains(domains, profile.focusTopics);
   let focalDomain = focusPool[0];
   let focalUnit = focusPool[0]?.units[0];
   let nextAction: NextAction = "deepDive";
@@ -141,8 +142,8 @@ export const TodayTab: React.FC<TodayTabProps> = ({
           <span style={{ color: "var(--accent-brass)" }}>
             <IconRankSeal className="w-5 h-5" />
           </span>
-          <span className="text-[15px] font-medium" style={{ color: "var(--text-primary)" }}>
-            {RANK_LABELS[profile.currentRank]}
+          <span className="text-[15px] font-medium truncate" style={{ color: "var(--text-primary)" }}>
+            {RANK_LABELS[profile.currentRank]} · {getWorkUnitLabel(profile.workUnitLevel, "short")}
           </span>
         </div>
 

@@ -1,11 +1,12 @@
 import React, { useRef, useState } from "react";
-import type { RemedialPack, ThreeBarProgressView } from "../../../schemas/types";
+import type { RemedialPack, ThreeBarProgressView, UserProfile } from "../../../schemas/types";
 import {
   formatBytesMb,
   RELEASES_PAGE_URL,
   type UpdateCheckResult,
 } from "../../core/app-updater";
 import { RANK_LABELS } from "../../core/evaluator";
+import { getFocusSummaryLabel, getWorkUnitLabel } from "../../core/profile-config";
 import type { InstalledAppInfo } from "../../core/native-android";
 import { IconDownload, IconLock, IconRankSeal, IconRefresh } from "../../components/Icons";
 
@@ -19,6 +20,7 @@ export interface ApkDownloadState {
 }
 
 interface ProgressTabProps {
+  profile: UserProfile;
   view: ThreeBarProgressView;
   activeRemedialPack?: RemedialPack | null;
   diagnosticCompleted: boolean;
@@ -32,6 +34,7 @@ interface ProgressTabProps {
   onPracticeDomain: (domainId: string) => void;
   onStartFlashcards: () => void;
   onOpenReadingSettings: () => void;
+  onOpenProfileSetup: () => void;
   onStartDiagnostic: () => void;
   onStartRankExam: (isPractice: boolean) => void;
   onStartRemedialUnit: (unitId: string) => void;
@@ -41,6 +44,7 @@ interface ProgressTabProps {
 }
 
 export const ProgressTab: React.FC<ProgressTabProps> = ({
+  profile,
   view,
   activeRemedialPack,
   diagnosticCompleted,
@@ -54,6 +58,7 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
   onPracticeDomain,
   onStartFlashcards,
   onOpenReadingSettings,
+  onOpenProfileSetup,
   onStartDiagnostic,
   onStartRankExam,
   onStartRemedialUnit,
@@ -126,8 +131,8 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
           borderColor: "var(--border-hairline)",
         }}
       >
-        <div className="flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 min-w-0">
+        <div className="flex items-start justify-between gap-3">
+          <div className="flex items-center gap-3 min-w-0">
             <div
               className="w-10 h-10 rounded-full border flex items-center justify-center shrink-0"
               style={{
@@ -138,19 +143,45 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
             >
               <IconRankSeal className="w-6 h-6" />
             </div>
-            <span
-              className="text-[11px] font-semibold uppercase tracking-[0.8px]"
-              style={{ color: "var(--accent-brass-text)" }}
-            >
-              {RANK_LABELS[rankGate.currentRank]}
-            </span>
+            <div className="flex flex-col min-w-0">
+              <span
+                className="text-[14px] font-semibold truncate"
+                style={{ color: "var(--text-primary)" }}
+              >
+                {profile.displayName}
+              </span>
+              <span
+                className="text-[11px] font-semibold uppercase tracking-[0.7px]"
+                style={{ color: "var(--accent-brass-text)" }}
+              >
+                {RANK_LABELS[rankGate.currentRank]} ·{" "}
+                {getWorkUnitLabel(profile.workUnitLevel, "full")}
+              </span>
+            </div>
           </div>
           <h2
-            className="font-headline text-[19px] font-semibold text-right m-0"
+            className="font-headline text-[17px] font-semibold text-right m-0 shrink-0"
             style={{ color: "var(--text-primary)" }}
           >
             {rankGate.nextRank ? `Menuju ${RANK_LABELS[rankGate.nextRank]}` : "Jenjang Tertinggi"}
           </h2>
+        </div>
+
+        <div className="flex items-center justify-between gap-2 flex-wrap text-[12px]">
+          <span style={{ color: "var(--text-muted)" }}>
+            Fokus: {getFocusSummaryLabel(profile.focusTopics)} · {profile.dailyTargetMinutes ?? 10} mnt/hari
+          </span>
+          <button
+            type="button"
+            onClick={onOpenProfileSetup}
+            className="underline underline-offset-4 cursor-pointer font-medium"
+            style={{
+              color: "var(--text-subtle)",
+              textDecorationColor: "var(--border-strong)",
+            }}
+          >
+            Ubah profil &amp; fokus →
+          </button>
         </div>
 
         {/* 3 prerequisite rows */}

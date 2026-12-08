@@ -7,6 +7,7 @@ import type {
   UserRankExamAttempt,
   UserUnitProgress,
 } from "../../schemas/types";
+import { normalizeUserProfile } from "../core/profile-config";
 
 export interface ChecklistLocalState {
   checklistId: string;
@@ -51,6 +52,11 @@ export const DEFAULT_PROFILE: UserProfile = {
   id: "local-user",
   displayName: "PKPP Bawaslu",
   currentRank: "ahli_pertama",
+  workUnitLevel: "kab_kota",
+  focusTopics: ["semua_inti"],
+  dailyTargetMinutes: 10,
+  onboardingCompleted: false,
+  lastStudySession: null,
   totalXp: 0,
   streakDays: 0,
   streakFreezeAvailable: 1,
@@ -61,13 +67,13 @@ export const DEFAULT_PROFILE: UserProfile = {
     followSystemTheme: true,
     fontSize: "md",
     reduceMotion: false,
-    flashcardDailyCap: 10,
+    flashcardDailyCap: 15,
   },
 };
 
 export async function ensureProfile(): Promise<UserProfile> {
   const existing = await db.profile.get("local-user");
-  if (existing) return existing;
+  if (existing) return normalizeUserProfile(existing);
   await db.profile.put(DEFAULT_PROFILE);
   return DEFAULT_PROFILE;
 }

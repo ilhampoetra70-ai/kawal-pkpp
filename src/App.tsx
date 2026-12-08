@@ -1,6 +1,8 @@
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type {
+  AppTheme,
   FlashcardRating,
+  LastStudySession,
   ReadingPreferences,
   RemedialPack,
   UserDomainMastery,
@@ -15,6 +17,11 @@ import {
   getUnitById,
 } from "./core/content-loader";
 import { buildThreeBarProgress, getNextRank } from "./core/evaluator";
+import { getFlashcardCapForTarget } from "./core/profile-config";
+import {
+  buildLastStudySession,
+  resolveResumableSession,
+} from "./core/session-tracker";
 import { loadAllRegulations } from "./core/regulation-registry";
 import {
   downloadAndInstallApkInApp,
@@ -51,6 +58,11 @@ import { TodayTab } from "./features/today/TodayTab";
 import { LearnTab } from "./features/learn/LearnTab";
 import { WorkToolsTab } from "./features/work-tools/WorkToolsTab";
 import { ProgressTab, type ApkDownloadState } from "./features/progress/ProgressTab";
+import { WelcomeScreen } from "./features/entry/WelcomeScreen";
+import {
+  ProfileSetupScreen,
+  type ProfileSetupDraft,
+} from "./features/entry/ProfileSetupScreen";
 import { DeepDiveScreen } from "./features/study-mode/DeepDiveScreen";
 import { QuizScreen } from "./features/study-mode/QuizScreen";
 import { CaseSimScreen } from "./features/study-mode/CaseSimScreen";
@@ -71,6 +83,7 @@ import {
 } from "./components/Icons";
 
 type MainTab = "hari_ini" | "belajar" | "alat_kerja" | "progres";
+type EntryView = "loading" | "onboarding" | "welcome" | "app" | "edit_profile";
 
 type FocusSession =
   | null
@@ -111,6 +124,11 @@ function syncColorSchemeMeta(prefs: ReadingPreferences) {
 }
 
 export const App: React.FC = () => {
+  const [entryView, setEntryView] = useState<EntryView>("loading");
+  const [editReturnTo, setEditReturnTo] = useState<"welcome" | "app">("app");
+  const bootstrappedRef = useRef(false);
+  const prefsSnapshotRef = useRef<ReadingPreferences | null>(null);
+
   const [tab, setTab] = useState<MainTab>("hari_ini");
   const [focus, setFocus] = useState<FocusSession>(null);
   const [profile, setProfile] = useState<UserProfile>(DEFAULT_PROFILE);
@@ -155,6 +173,10 @@ export const App: React.FC = () => {
     setFlashcardStates(fcs);
     setRemedialPacks(rps);
     syncColorSchemeMeta(p.preferences);
+    if (!bootstrappedRef.current) {
+      bootstrappedRef.current = true;
+      setEntryView(p.onboardingCompleted ? "welcome" : "onboarding");
+    }
   }, []);
 
   useEffect(() => {
@@ -286,33 +308,6 @@ export const App: React.FC = () => {
     };
   }, [profile.preferences]);
 
-  useEffect(() => {
-    return registerAndroidBackHandler(() => {
-      if (settingsOpen) {
-        setSettingsOpen(false);
-        return true;
-      }
-      if (activeClauseId) {
-        setActiveClauseId(null);
-        return true;
-      }
-      if (activeChecklistId) {
-        setActiveChecklistId(null);
-        return true;
-      }
-      if (focus !== null) {
-        void reloadAll();
-        setFocus(null);
-        return true;
-      }
-      if (tab !== "hari_ini") {
-        setTab("hari_ini");
-        return true;
-      }
-      return false;
-    });
-  }, [settingsOpen, activeClauseId, activeChecklistId, focus, tab, reloadAll]);
-
   const unitProgressMap = useMemo(
     () => Object.fromEntries(unitProgressList.map((u) => [u.unitId, u])),
     [unitProgressList]
@@ -333,6 +328,51 @@ export const App: React.FC = () => {
     [profile, domainMasteryList, flashcardStates]
   );
 
+  const resumableSession = useMemo(
+    () =>
+      resolveResumableSession(
+        profile.lastStudySession,
+        unitProgressList,
+        progressView.retentionBar.cappedTodayCount
+      ),
+    [profile.lastStudySession, unitProgressList, progressView.retentionBar.cappedTodayCount]
+  );
+
+  const persistLastStudySession = useCallback(
+    async (session: LastStudySession | null) => {
+      const current = await ensureProfile();
+      const nextProfile: UserProfile = {
+        ...current,
+        lastStudySession: session,
+      };
+      await db.profile.put(nextProfile);
+      setProfile(nextProfile);
+    },
+    []
+  );
+
+  const openStudyFocus = useCallback(
+    (nextFocus: Exclude<FocusSession, null>, sectionId?: string) => {
+      setFocus(nextFocus);
+      if (nextFocus.kind === "deep_dive") {
+        const tracked = buildLastStudySession(
+          { kind: "deep_dive", unitId: nextFocus.unitId, sectionId },
+          "in_progress"
+        );
+        if (tracked) void persistLastStudySession(tracked);
+      } else if (
+        nextFocus.kind === "quiz" ||
+        nextFocus.kind === "case" ||
+        nextFocus.kind === "module_check" ||
+        nextFocus.kind === "flashcards"
+      ) {
+        const tracked = buildLastStudySession(nextFocus, "in_progress");
+        if (tracked) void persistLastStudySession(tracked);
+      }
+    },
+    [persistLastStudySession]
+  );
+
   const updatePreferences = async (patch: Partial<ReadingPreferences>) => {
     const nextPrefs = { ...profile.preferences, ...patch };
     const nextProfile = { ...profile, preferences: nextPrefs };
@@ -340,6 +380,123 @@ export const App: React.FC = () => {
     syncColorSchemeMeta(nextPrefs);
     await db.profile.put(nextProfile);
   };
+
+  const openEditProfile = useCallback(
+    (returnTo: "welcome" | "app") => {
+      prefsSnapshotRef.current = profile.preferences;
+      setEditReturnTo(returnTo);
+      setEntryView("edit_profile");
+    },
+    [profile.preferences]
+  );
+
+  const handlePreviewTheme = useCallback(
+    (theme: AppTheme) => {
+      syncColorSchemeMeta({
+        ...profile.preferences,
+        theme,
+        followSystemTheme: false,
+      });
+    },
+    [profile.preferences]
+  );
+
+  const handleSaveProfile = useCallback(
+    async (draft: ProfileSetupDraft) => {
+      const current = await ensureProfile();
+      const nextProfile: UserProfile = {
+        ...current,
+        displayName: draft.displayName,
+        workUnitLevel: draft.workUnitLevel,
+        currentRank: draft.currentRank,
+        focusTopics: draft.focusTopics,
+        dailyTargetMinutes: draft.dailyTargetMinutes,
+        onboardingCompleted: true,
+        preferences: {
+          ...current.preferences,
+          theme: draft.theme,
+          followSystemTheme: false,
+          flashcardDailyCap: getFlashcardCapForTarget(draft.dailyTargetMinutes),
+        },
+      };
+      await db.profile.put(nextProfile);
+      setProfile(nextProfile);
+      syncColorSchemeMeta(nextProfile.preferences);
+      prefsSnapshotRef.current = null;
+      if (entryView === "onboarding") {
+        setTab("hari_ini");
+        setEntryView("app");
+      } else {
+        setEntryView(editReturnTo);
+      }
+    },
+    [entryView, editReturnTo]
+  );
+
+  const handleSkipOrCancelProfile = useCallback(async () => {
+    if (entryView === "onboarding") {
+      const current = await ensureProfile();
+      const nextProfile: UserProfile = {
+        ...current,
+        onboardingCompleted: true,
+      };
+      await db.profile.put(nextProfile);
+      setProfile(nextProfile);
+      syncColorSchemeMeta(nextProfile.preferences);
+      setTab("hari_ini");
+      setEntryView("app");
+      return;
+    }
+
+    if (prefsSnapshotRef.current) {
+      syncColorSchemeMeta(prefsSnapshotRef.current);
+      prefsSnapshotRef.current = null;
+    }
+    setEntryView(editReturnTo);
+  }, [entryView, editReturnTo]);
+
+  useEffect(() => {
+    return registerAndroidBackHandler(() => {
+      if (settingsOpen) {
+        setSettingsOpen(false);
+        return true;
+      }
+      if (activeClauseId) {
+        setActiveClauseId(null);
+        return true;
+      }
+      if (activeChecklistId) {
+        setActiveChecklistId(null);
+        return true;
+      }
+      if (focus !== null) {
+        void reloadAll();
+        setFocus(null);
+        return true;
+      }
+      if (entryView === "edit_profile") {
+        void handleSkipOrCancelProfile();
+        return true;
+      }
+      if (entryView === "welcome" || entryView === "onboarding" || entryView === "loading") {
+        return false;
+      }
+      if (tab !== "hari_ini") {
+        setTab("hari_ini");
+        return true;
+      }
+      return false;
+    });
+  }, [
+    settingsOpen,
+    activeClauseId,
+    activeChecklistId,
+    focus,
+    entryView,
+    tab,
+    reloadAll,
+    handleSkipOrCancelProfile,
+  ]);
 
   const markUnitInRemedialDone = async (unitId: string) => {
     const active = await db.remedialPacks.filter((r) => !r.isCompleted).first();
@@ -430,8 +587,15 @@ export const App: React.FC = () => {
         caseCompletedWithoutError: existing?.caseCompletedWithoutError ?? false,
         updatedAt: todayIso(),
       });
+      const tracked = buildLastStudySession(
+        { kind: "deep_dive", unitId, sectionId },
+        "in_progress"
+      );
+      if (tracked) {
+        await persistLastStudySession(tracked);
+      }
     },
-    []
+    [persistLastStudySession]
   );
 
   const handleCompleteDeepDive = async (unitId: string) => {
@@ -466,12 +630,13 @@ export const App: React.FC = () => {
     await markUnitInRemedialDone(unitId);
     await recomputeDomainMastery(domain.id);
     await reloadAll();
-    setFocus({ kind: "quiz", unitId });
+    openStudyFocus({ kind: "quiz", unitId });
   };
 
   const saveQuizResult = async (
     unitId: string,
-    result: { scorePercent: number; wrongFlashcardIds: string[] }
+    result: { scorePercent: number; wrongFlashcardIds: string[] },
+    markSessionCompleted = false
   ) => {
     const found = getUnitById(unitId);
     if (!found) return;
@@ -513,6 +678,15 @@ export const App: React.FC = () => {
     }
     await markUnitInRemedialDone(unitId);
     await recomputeDomainMastery(domain.id);
+    if (markSessionCompleted) {
+      const completedSession = buildLastStudySession(
+        { kind: "quiz", unitId },
+        "completed"
+      );
+      if (completedSession) {
+        await persistLastStudySession(completedSession);
+      }
+    }
     await reloadAll();
   };
 
@@ -541,6 +715,13 @@ export const App: React.FC = () => {
       await awardXpAndStreak(earnedXp);
     }
     await recomputeDomainMastery(domainId, Math.max(prevScore, result.scorePercent));
+    const completedCheck = buildLastStudySession(
+      { kind: "module_check", domainId },
+      "completed"
+    );
+    if (completedCheck) {
+      await persistLastStudySession(completedCheck);
+    }
     await reloadAll();
     setFocus(null);
   };
@@ -568,6 +749,13 @@ export const App: React.FC = () => {
       await awardXpAndStreak(50);
     }
     await recomputeDomainMastery(domain.id);
+    const completedCase = buildLastStudySession(
+      { kind: "case", unitId },
+      "completed"
+    );
+    if (completedCase) {
+      await persistLastStudySession(completedCase);
+    }
     await reloadAll();
     setFocus(null);
   };
@@ -581,9 +769,48 @@ export const App: React.FC = () => {
       profile.preferences.flashcardDailyCap
     );
     if (queue.length > 0) {
-      setFocus({ kind: "flashcards", cardIds: queue.map((q) => q.flashcardId) });
+      openStudyFocus({ kind: "flashcards", cardIds: queue.map((q) => q.flashcardId) });
     }
   };
+
+  const handleResumeLastSession = useCallback(
+    (session: LastStudySession) => {
+      setTab("hari_ini");
+      setEntryView("app");
+      if (session.kind === "deep_dive" && session.unitId) {
+        openStudyFocus(
+          { kind: "deep_dive", unitId: session.unitId },
+          session.sectionId
+        );
+      } else if (session.kind === "quiz" && session.unitId) {
+        openStudyFocus({ kind: "quiz", unitId: session.unitId });
+      } else if (session.kind === "case" && session.unitId) {
+        openStudyFocus({ kind: "case", unitId: session.unitId });
+      } else if (session.kind === "module_check" && session.domainId) {
+        openStudyFocus({ kind: "module_check", domainId: session.domainId });
+      } else if (session.kind === "flashcards") {
+        const scoreMap: Record<string, number> = {};
+        for (const d of domainMasteryList) scoreMap[d.domainId] = d.masteryPercent;
+        const { queue } = selectDueFlashcards(
+          flashcardStates,
+          scoreMap,
+          profile.preferences.flashcardDailyCap
+        );
+        if (queue.length > 0) {
+          openStudyFocus({
+            kind: "flashcards",
+            cardIds: queue.map((q) => q.flashcardId),
+          });
+        }
+      }
+    },
+    [
+      domainMasteryList,
+      flashcardStates,
+      profile.preferences.flashcardDailyCap,
+      openStudyFocus,
+    ]
+  );
 
   const handleRateFlashcard = async (flashcardId: string, rating: FlashcardRating) => {
     const st = await db.flashcards.get(flashcardId);
@@ -660,6 +887,11 @@ export const App: React.FC = () => {
     URL.revokeObjectURL(url);
   };
 
+  // Loading bootstrap state
+  if (entryView === "loading") {
+    return <div className="min-h-dvh" />;
+  }
+
   // Focus Mode screens
   if (focus) {
     const unitEntry =
@@ -681,7 +913,13 @@ export const App: React.FC = () => {
         {focus.kind === "deep_dive" && unitEntry && (
           <DeepDiveScreen
             unit={unitEntry.unit}
-            initialSectionId={unitProgressMap[focus.unitId]?.deepDiveLastSectionId}
+            initialSectionId={
+              unitProgressMap[focus.unitId]?.deepDiveLastSectionId ??
+              (profile.lastStudySession?.kind === "deep_dive" &&
+              profile.lastStudySession.unitId === focus.unitId
+                ? profile.lastStudySession.sectionId
+                : undefined)
+            }
             onSectionChange={(secId) => void handleSaveDeepDiveCheckpoint(focus.unitId, secId)}
             onExit={() => {
               void reloadAll();
@@ -700,12 +938,12 @@ export const App: React.FC = () => {
             mode="unit_quiz"
             hasNextCase={unitEntry.unit.caseScenarios.length > 0}
             onNextCase={async (res) => {
-              await saveQuizResult(focus.unitId, res);
-              setFocus({ kind: "case", unitId: focus.unitId });
+              await saveQuizResult(focus.unitId, res, false);
+              openStudyFocus({ kind: "case", unitId: focus.unitId });
             }}
             onExit={() => setFocus(null)}
             onFinish={async (res) => {
-              await saveQuizResult(focus.unitId, res);
+              await saveQuizResult(focus.unitId, res, true);
               setFocus(null);
             }}
             onOpenClause={(cid) => setActiveClauseId(cid)}
@@ -756,7 +994,9 @@ export const App: React.FC = () => {
             coreDomains={coreDomains}
             isPracticeMode={focus.isPractice}
             onExit={() => setFocus(null)}
-            onStartRemedialUnit={(unitId) => setFocus({ kind: "deep_dive", unitId })}
+            onStartRemedialUnit={(unitId) =>
+              openStudyFocus({ kind: "deep_dive", unitId })
+            }
             onComplete={async (res) => {
               const attemptId = `exam-${Date.now()}`;
               let remedialId: string | undefined;
@@ -820,6 +1060,40 @@ export const App: React.FC = () => {
     );
   }
 
+  if (entryView === "onboarding" || entryView === "edit_profile") {
+    return (
+      <ProfileSetupScreen
+        mode={entryView === "onboarding" ? "onboarding" : "edit"}
+        profile={profile}
+        onSave={handleSaveProfile}
+        onPreviewTheme={handlePreviewTheme}
+        onSkipOrCancel={() => void handleSkipOrCancelProfile()}
+      />
+    );
+  }
+
+  if (entryView === "welcome") {
+    return (
+      <WelcomeScreen
+        profile={profile}
+        progressView={progressView}
+        appVersion={installedInfo.version}
+        lastSession={resumableSession}
+        onEnterApp={() => {
+          setTab("hari_ini");
+          setEntryView("app");
+        }}
+        onResumeLastSession={handleResumeLastSession}
+        onEditProfile={() => openEditProfile("welcome")}
+        onStartDiagnostic={() => {
+          setEntryView("app");
+          setFocus({ kind: "diagnostic" });
+        }}
+        onSelectTheme={(theme) => void updatePreferences({ theme, followSystemTheme: false })}
+      />
+    );
+  }
+
   const navItems: Array<{ id: MainTab; label: string; icon: React.ReactNode }> = [
     { id: "hari_ini", label: "Hari Ini", icon: <IconClock /> },
     { id: "belajar", label: "Belajar", icon: <IconBook /> },
@@ -869,12 +1143,19 @@ export const App: React.FC = () => {
           </nav>
         </div>
 
-        <div
-          className="px-2 pt-4 border-t text-[12px]"
-          style={{ borderColor: "var(--border-hairline)", color: "var(--text-muted)" }}
+        <button
+          type="button"
+          onClick={() => openEditProfile("app")}
+          className="px-2 pt-4 border-t text-left flex flex-col gap-0.5 cursor-pointer"
+          style={{ borderColor: "var(--border-hairline)" }}
         >
-          PKPP · Bawaslu
-        </div>
+          <span className="text-[13px] font-medium truncate" style={{ color: "var(--text-primary)" }}>
+            {profile.displayName}
+          </span>
+          <span className="text-[11px]" style={{ color: "var(--text-muted)" }}>
+            Ubah profil &amp; fokus →
+          </span>
+        </button>
       </aside>
 
       <main className="flex-1 w-full max-w-xl mx-auto px-5 pt-4 pb-24 lg:pb-12">
@@ -972,10 +1253,12 @@ export const App: React.FC = () => {
             domainMasteryMap={domainMasteryMap}
             progressView={progressView}
             activeRemedialPack={activeRemedialPack}
-            onStartDeepDive={(unitId) => setFocus({ kind: "deep_dive", unitId })}
-            onStartQuiz={(unitId) => setFocus({ kind: "quiz", unitId })}
-            onStartCase={(unitId) => setFocus({ kind: "case", unitId })}
-            onStartModuleCheck={(domainId) => setFocus({ kind: "module_check", domainId })}
+            onStartDeepDive={(unitId) => openStudyFocus({ kind: "deep_dive", unitId })}
+            onStartQuiz={(unitId) => openStudyFocus({ kind: "quiz", unitId })}
+            onStartCase={(unitId) => openStudyFocus({ kind: "case", unitId })}
+            onStartModuleCheck={(domainId) =>
+              openStudyFocus({ kind: "module_check", domainId })
+            }
             onStartFlashcards={handleStartFlashcards}
             onStartDiagnostic={() => setFocus({ kind: "diagnostic" })}
           />
@@ -983,12 +1266,15 @@ export const App: React.FC = () => {
         {tab === "belajar" && (
           <LearnTab
             domains={ALL_DOMAINS}
+            focusTopics={profile.focusTopics}
             unitProgressMap={unitProgressMap}
             domainMasteryMap={domainMasteryMap}
-            onStartDeepDive={(unitId) => setFocus({ kind: "deep_dive", unitId })}
-            onStartQuiz={(unitId) => setFocus({ kind: "quiz", unitId })}
-            onStartCase={(unitId) => setFocus({ kind: "case", unitId })}
-            onStartModuleCheck={(domainId) => setFocus({ kind: "module_check", domainId })}
+            onStartDeepDive={(unitId) => openStudyFocus({ kind: "deep_dive", unitId })}
+            onStartQuiz={(unitId) => openStudyFocus({ kind: "quiz", unitId })}
+            onStartCase={(unitId) => openStudyFocus({ kind: "case", unitId })}
+            onStartModuleCheck={(domainId) =>
+              openStudyFocus({ kind: "module_check", domainId })
+            }
           />
         )}
         {tab === "alat_kerja" && (
@@ -996,6 +1282,7 @@ export const App: React.FC = () => {
         )}
         {tab === "progres" && (
           <ProgressTab
+            profile={profile}
             view={progressView}
             activeRemedialPack={activeRemedialPack}
             diagnosticCompleted={profile.diagnosticCompleted}
@@ -1008,13 +1295,18 @@ export const App: React.FC = () => {
             onRetryInstallDownloaded={handleRetryInstallDownloaded}
             onPracticeDomain={(domainId) => {
               const d = ALL_DOMAINS.find((x) => x.id === domainId);
-              if (d?.units[0]) setFocus({ kind: "deep_dive", unitId: d.units[0].id });
+              if (d?.units[0]) {
+                openStudyFocus({ kind: "deep_dive", unitId: d.units[0].id });
+              }
             }}
             onStartFlashcards={handleStartFlashcards}
             onOpenReadingSettings={() => setSettingsOpen(true)}
+            onOpenProfileSetup={() => openEditProfile("app")}
             onStartDiagnostic={() => setFocus({ kind: "diagnostic" })}
             onStartRankExam={(isPractice) => setFocus({ kind: "rank_exam", isPractice })}
-            onStartRemedialUnit={(unitId) => setFocus({ kind: "deep_dive", unitId })}
+            onStartRemedialUnit={(unitId) =>
+              openStudyFocus({ kind: "deep_dive", unitId })
+            }
             onExportData={handleExportData}
             onImportData={async (txt) => {
               await importAllUserData(txt);
