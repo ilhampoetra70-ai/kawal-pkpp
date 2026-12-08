@@ -17,9 +17,20 @@ import {
 import { buildThreeBarProgress, getNextRank } from "./core/evaluator";
 import { loadAllRegulations } from "./core/regulation-registry";
 import {
+  getNativeAppInfo,
   registerAndroidBackHandler,
   syncAndroidStatusBar,
+  type InstalledAppInfo,
 } from "./core/native-android";
+import {
+  APP_BUNDLED_VERSION,
+  checkForAppUpdate,
+  dismissUpdateBanner,
+  formatBytesMb,
+  getCachedUpdateResult,
+  isUpdateBannerDismissed,
+  type UpdateCheckResult,
+} from "./core/app-updater";
 import {
   createInitialFlashcardState,
   scheduleFlashcard,
@@ -110,6 +121,17 @@ export const App: React.FC = () => {
   const [activeChecklistId, setActiveChecklistId] = useState<string | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
+  const [installedInfo, setInstalledInfo] = useState<InstalledAppInfo>({
+    version: APP_BUNDLED_VERSION,
+    build: null,
+    isNative: false,
+  });
+  const [updateInfo, setUpdateInfo] = useState<UpdateCheckResult | null>(() =>
+    getCachedUpdateResult()
+  );
+  const [checkingUpdate, setCheckingUpdate] = useState(false);
+  const [bannerDismissed, setBannerDismissed] = useState(false);
+
   const reloadAll = useCallback(async () => {
     const [p, ups, dms, fcs, rps] = await Promise.all([
       ensureProfile(),
@@ -145,6 +167,41 @@ export const App: React.FC = () => {
       void loadAllRegulations();
     }, 1500);
     return () => window.clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    let active = true;
+    void getNativeAppInfo(APP_BUNDLED_VERSION).then((info) => {
+      if (active) setInstalledInfo(info);
+    });
+
+    const timer = window.setTimeout(() => {
+      if (typeof navigator !== "undefined" && !navigator.onLine) return;
+      void checkForAppUpdate({ force: false }).then((res) => {
+        if (!active) return;
+        if (res.status === "update_available" || res.status === "up_to_date") {
+          setUpdateInfo(res);
+        }
+      });
+    }, 2500);
+
+    return () => {
+      active = false;
+      window.clearTimeout(timer);
+    };
+  }, []);
+
+  const handleCheckUpdate = useCallback(async () => {
+    setCheckingUpdate(true);
+    try {
+      const res = await checkForAppUpdate({ force: true });
+      setUpdateInfo(res);
+      if (res.status === "update_available") {
+        setBannerDismissed(false);
+      }
+    } finally {
+      setCheckingUpdate(false);
+    }
   }, []);
 
   useEffect(() => {
@@ -756,6 +813,72 @@ export const App: React.FC = () => {
       </aside>
 
       <main className="flex-1 w-full max-w-xl mx-auto px-5 pt-4 pb-24 lg:pb-12">
+        {updateInfo?.status === "update_available" &&
+          !bannerDismissed &&
+          !isUpdateBannerDismissed(updateInfo.latestVersion) && (
+            <div
+              role="region"
+              aria-label="Notifikasi pembaruan aplikasi"
+              className="mb-4 rounded-[6px] border border-l-[3px] px-4 py-3 flex items-center justify-between gap-3 flex-wrap"
+              style={{
+                backgroundColor: "var(--bg-surface)",
+                borderColor: "var(--border-hairline)",
+                borderLeftColor: "var(--accent-brass)",
+              }}
+            >
+              <div className="min-w-0 flex-1">
+                <p className="text-[13px] font-semibold m-0" style={{ color: "var(--text-primary)" }}>
+                  Pembaruan tersedia · v{updateInfo.latestVersion}
+                  {formatBytesMb(updateInfo.apkSizeBytes)
+                    ? ` (${formatBytesMb(updateInfo.apkSizeBytes)})`
+                    : ""}
+                </p>
+                <p className="text-[12px] m-0 mt-0.5" style={{ color: "var(--text-muted)" }}>
+                  Rilis terbaru siap diunduh tanpa menghapus progres belajar.
+                </p>
+              </div>
+              <div className="flex items-center gap-2 shrink-0">
+                <a
+                  href={updateInfo.apkDownloadUrl ?? updateInfo.releaseUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="min-h-[36px] px-3 py-1.5 rounded-[4px] inline-flex items-center text-[12px] font-medium no-underline"
+                  style={{
+                    backgroundColor: "var(--action-primary-bg)",
+                    color: "var(--action-primary-text)",
+                  }}
+                >
+                  Unduh APK
+                </a>
+                <button
+                  type="button"
+                  onClick={() => setTab("progres")}
+                  className="min-h-[36px] px-2.5 py-1.5 rounded-[4px] border text-[12px] font-medium cursor-pointer"
+                  style={{
+                    backgroundColor: "var(--bg-surface)",
+                    borderColor: "var(--border-hairline)",
+                    color: "var(--text-primary)",
+                  }}
+                >
+                  Detail
+                </button>
+                <button
+                  type="button"
+                  aria-label="Tutup notifikasi pembaruan"
+                  onClick={() => {
+                    if (updateInfo.latestVersion) {
+                      dismissUpdateBanner(updateInfo.latestVersion);
+                    }
+                    setBannerDismissed(true);
+                  }}
+                  className="min-h-[36px] w-8 inline-flex items-center justify-center rounded-[4px] text-[15px] cursor-pointer"
+                  style={{ color: "var(--text-muted)" }}
+                >
+                  ×
+                </button>
+              </div>
+            </div>
+          )}
         {tab === "hari_ini" && (
           <TodayTab
             profile={profile}
@@ -791,6 +914,10 @@ export const App: React.FC = () => {
             view={progressView}
             activeRemedialPack={activeRemedialPack}
             diagnosticCompleted={profile.diagnosticCompleted}
+            installedInfo={installedInfo}
+            updateInfo={updateInfo}
+            checkingUpdate={checkingUpdate}
+            onCheckUpdate={handleCheckUpdate}
             onPracticeDomain={(domainId) => {
               const d = ALL_DOMAINS.find((x) => x.id === domainId);
               if (d?.units[0]) setFocus({ kind: "deep_dive", unitId: d.units[0].id });

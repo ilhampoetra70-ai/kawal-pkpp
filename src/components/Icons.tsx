@@ -101,3 +101,20 @@ export const IconRankSeal: React.FC<IconProps> = ({ className = "w-5 h-5" }) => 
     <path d="M12 8.5l1 2.2 2.4.3-1.7 1.7.4 2.3-2.1-1.1-2.1 1.1.4-2.3-1.7-1.7 2.4-.3 1-2.2z" />
   </svg>
 );
+
+export const IconRefresh: React.FC<IconProps> = ({ className = "w-4 h-4" }) => (
+  <svg className={className} viewBox="0 0 24 24" {...base}>
+    <path d="M21 12a9 9 0 0 0-15.5-6.3L3 8" />
+    <polyline points="3 3 3 8 8 8" />
+    <path d="M3 12a9 9 0 0 0 15.5 6.3L21 16" />
+    <polyline points="21 21 21 16 16 16" />
+  </svg>
+);
+
+export const IconDownload: React.FC<IconProps> = ({ className = "w-4 h-4" }) => (
+  <svg className={className} viewBox="0 0 24 24" {...base}>
+    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+    <polyline points="7 10 12 15 17 10" />
+    <line x1="12" y1="15" x2="12" y2="3" />
+  </svg>
+);

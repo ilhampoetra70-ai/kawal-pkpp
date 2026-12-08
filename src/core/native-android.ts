@@ -2,6 +2,39 @@ import { Capacitor } from "@capacitor/core";
 import { App as CapApp } from "@capacitor/app";
 import { StatusBar, Style } from "@capacitor/status-bar";
 
+export interface InstalledAppInfo {
+  version: string;
+  build: string | null;
+  isNative: boolean;
+}
+
+/**
+ * Baca informasi versi aplikasi terpasang dari shell Android native (atau fallback versi bundle web).
+ */
+export async function getNativeAppInfo(fallbackVersion: string): Promise<InstalledAppInfo> {
+  if (!Capacitor.isNativePlatform()) {
+    return {
+      version: fallbackVersion,
+      build: null,
+      isNative: false,
+    };
+  }
+  try {
+    const info = await CapApp.getInfo();
+    return {
+      version: info.version?.trim() || fallbackVersion,
+      build: info.build?.trim() || null,
+      isNative: true,
+    };
+  } catch {
+    return {
+      version: fallbackVersion,
+      build: null,
+      isNative: true,
+    };
+  }
+}
+
 /**
  * Sinkronkan warna latar dan gaya teks Status Bar Android dengan tema Kertas/Malam.
  * Aman dipanggil di browser desktop maupun PWA (langsung no-op di non-native).

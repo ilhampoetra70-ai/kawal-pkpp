@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   build-apk:
-    name: Build APK Debug
+    name: Build APK Release
     runs-on: ubuntu-latest
 
     steps:
@@ -32,6 +32,22 @@ jobs:
         with:
           distribution: "temurin"
           java-version: "21"
+
+      - name: Tentukan versi aplikasi
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            VERSION_NAME="${GITHUB_REF_NAME#v}"
+          else
+            VERSION_NAME="$(node -p "require('./package.json').version")"
+          fi
+          CLEAN_VER="${VERSION_NAME%%-*}"
+          IFS='.' read -r MAJOR MINOR PATCH <<< "$CLEAN_VER"
+          MAJOR="${MAJOR:-0}"
+          MINOR="${MINOR:-0}"
+          PATCH="${PATCH:-0}"
+          VERSION_CODE="$((10#$MAJOR * 10000 + 10#$MINOR * 100 + 10#$PATCH))"
+          echo "APP_VERSION_NAME=${VERSION_NAME}" >> "$GITHUB_ENV"
+          echo "APP_VERSION_CODE=${VERSION_CODE}" >> "$GITHUB_ENV"
 
       - name: Pasang dependensi npm
         run: npm ci
@@ -51,20 +67,34 @@ jobs:
             yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
           fi
 
-      - name: Compile APK Debug dengan Gradle
+      - name: Compile APK dengan Gradle
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           chmod +x android/gradlew
-          cd android
-          ./gradlew assembleDebug --no-daemon
-
-      - name: Siapkan berkas kawal-pkpp-debug.apk
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk kawal-pkpp-debug.apk
+          if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
+            printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d ' \r\n' | base64 -d > "$RUNNER_TEMP/kawal-pkpp-release.keystore"
+            export ANDROID_KEYSTORE_PATH="$RUNNER_TEMP/kawal-pkpp-release.keystore"
+            (cd android && ./gradlew assembleRelease --no-daemon)
+            APK_OUT="kawal-pkpp-v${APP_VERSION_NAME}.apk"
+            cp android/app/build/outputs/apk/release/app-release.apk "$APK_OUT"
+            echo "BUILD_VARIANT=release" >> "$GITHUB_ENV"
+          else
+            (cd android && ./gradlew assembleDebug --no-daemon)
+            APK_OUT="kawal-pkpp-v${APP_VERSION_NAME}-debug.apk"
+            cp android/app/build/outputs/apk/debug/app-debug.apk "$APK_OUT"
+            echo "BUILD_VARIANT=debug" >> "$GITHUB_ENV"
+          fi
+          echo "APK_FILE=${APK_OUT}" >> "$GITHUB_ENV"
 
       - name: Unggah Artifact APK
         uses: actions/upload-artifact@v4
         with:
-          name: kawal-pkpp-debug-apk
-          path: kawal-pkpp-debug.apk
+          name: kawal-pkpp-apk
+          path: ${{ env.APK_FILE }}
           retention-days: 30
 
       - name: Publikasikan GitHub Release (untuk tag v*)
@@ -73,10 +103,25 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="${GITHUB_REF_NAME}"
+          SHA256="$(sha256sum "$APK_FILE" | awk '{print $1}')"
+          SIZE_BYTES="$(wc -c < "$APK_FILE" | tr -d ' ')"
+          SIZE_MB="$(awk "BEGIN {printf \"%.2f\", ${SIZE_BYTES}/1048576}")"
+          cat > /tmp/release-notes.md <<EOF
+          ## Kawal PKPP ${TAG} (Signed Android APK)
+
+          - **Versi:** ${APP_VERSION_NAME} (kode ${APP_VERSION_CODE}, varian ${BUILD_VARIANT})
+          - **Berkas:** \`${APK_FILE}\` (${SIZE_MB} MB)
+          - **SHA-256:** \`${SHA256}\`
+
+          ### Pemasangan / Update
+          - Jika sudah memakai rilis **signed** (mulai \`v0.2.0\`), langsung buka berkas APK untuk menimpa versi lama tanpa menghapus progres belajar.
+          - Jika sebelumnya memakai \`v0.1.0\` (debug APK), lakukan **Ekspor JSON** terlebih dahulu, hapus \`v0.1.0\`, pasang \`${APK_FILE}\`, lalu **Impor JSON**.
+          EOF
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" kawal-pkpp-debug.apk --clobber
+            gh release upload "$TAG" "$APK_FILE" --clobber
+            gh release edit "$TAG" --title "Kawal PKPP ${TAG} (Android APK)" --notes-file /tmp/release-notes.md
           else
-            gh release create "$TAG" kawal-pkpp-debug.apk \
+            gh release create "$TAG" "$APK_FILE" \
               --title "Kawal PKPP ${TAG} (Android APK)" \
-              --generate-notes
+              --notes-file /tmp/release-notes.md
           fi

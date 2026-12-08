@@ -1,12 +1,22 @@
 import React, { useRef, useState } from "react";
 import type { RemedialPack, ThreeBarProgressView } from "../../../schemas/types";
+import {
+  formatBytesMb,
+  RELEASES_PAGE_URL,
+  type UpdateCheckResult,
+} from "../../core/app-updater";
 import { RANK_LABELS } from "../../core/evaluator";
-import { IconLock, IconRankSeal } from "../../components/Icons";
+import type { InstalledAppInfo } from "../../core/native-android";
+import { IconDownload, IconLock, IconRankSeal, IconRefresh } from "../../components/Icons";
 
 interface ProgressTabProps {
   view: ThreeBarProgressView;
   activeRemedialPack?: RemedialPack | null;
   diagnosticCompleted: boolean;
+  installedInfo: InstalledAppInfo;
+  updateInfo: UpdateCheckResult | null;
+  checkingUpdate: boolean;
+  onCheckUpdate: () => Promise<void>;
   onPracticeDomain: (domainId: string) => void;
   onStartFlashcards: () => void;
   onOpenReadingSettings: () => void;
@@ -22,6 +32,10 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
   view,
   activeRemedialPack,
   diagnosticCompleted,
+  installedInfo,
+  updateInfo,
+  checkingUpdate,
+  onCheckUpdate,
   onPracticeDomain,
   onStartFlashcards,
   onOpenReadingSettings,
@@ -413,6 +427,177 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
             )}
           </div>
         </div>
+      </section>
+
+      {/* Pembaruan Aplikasi */}
+      <section
+        id="pembaruan-aplikasi"
+        aria-label="Pembaruan Aplikasi"
+        className="rounded-[6px] border p-4 flex flex-col gap-3"
+        style={{
+          backgroundColor: "var(--bg-surface)",
+          borderColor: "var(--border-hairline)",
+        }}
+      >
+        <div className="flex items-center justify-between gap-2 flex-wrap">
+          <div className="flex flex-col gap-0.5">
+            <h2 className="font-headline text-[17px] font-semibold m-0" style={{ color: "var(--text-primary)" }}>
+              Pembaruan Aplikasi
+            </h2>
+            <span className="text-[12px]" style={{ color: "var(--text-muted)" }}>
+              Saluran rilis APK &amp; pembaruan konten
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5">
+            <span
+              className="px-2 py-0.5 rounded-[4px] border text-[12px] font-medium tabular-nums"
+              style={{
+                backgroundColor: "var(--bg-subtle)",
+                borderColor: "var(--border-hairline)",
+                color: "var(--text-primary)",
+              }}
+            >
+              v{installedInfo.version}
+            </span>
+            <span
+              className="px-2 py-0.5 rounded-[4px] text-[11px] font-medium"
+              style={{
+                backgroundColor: "var(--accent-brass-bg)",
+                color: "var(--accent-brass-text)",
+              }}
+            >
+              {installedInfo.isNative ? "Android APK" : "Web / PWA"}
+            </span>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            disabled={checkingUpdate}
+            onClick={() => void onCheckUpdate()}
+            className="min-h-[42px] px-3.5 py-2 rounded-[4px] border inline-flex items-center gap-2 text-[13px] font-medium cursor-pointer disabled:opacity-60 disabled:cursor-wait"
+            style={{
+              backgroundColor: "var(--bg-surface)",
+              borderColor: "var(--border-hairline)",
+              color: "var(--text-primary)",
+            }}
+          >
+            <IconRefresh className={`w-4 h-4 ${checkingUpdate ? "animate-spin" : ""}`} />
+            <span>{checkingUpdate ? "Memeriksa..." : "Periksa pembaruan"}</span>
+          </button>
+
+          <a
+            href={RELEASES_PAGE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="min-h-[42px] px-3.5 py-2 rounded-[4px] border inline-flex items-center text-[13px] font-medium no-underline"
+            style={{
+              backgroundColor: "var(--bg-surface)",
+              borderColor: "var(--border-hairline)",
+              color: "var(--text-primary)",
+            }}
+          >
+            Semua rilis
+          </a>
+        </div>
+
+        {updateInfo?.status === "update_available" && (
+          <div
+            className="rounded-[4px] border p-3.5 flex flex-col gap-2.5"
+            style={{
+              backgroundColor: "var(--accent-brass-bg)",
+              borderColor: "var(--accent-brass)",
+            }}
+          >
+            <div className="flex items-baseline justify-between gap-2 flex-wrap">
+              <strong className="text-[14px] font-semibold" style={{ color: "var(--accent-brass-text)" }}>
+                Versi baru tersedia: v{updateInfo.latestVersion}
+              </strong>
+              <span className="text-[12px] tabular-nums" style={{ color: "var(--text-subtle)" }}>
+                {[
+                  formatBytesMb(updateInfo.apkSizeBytes),
+                  updateInfo.publishedAt
+                    ? new Date(updateInfo.publishedAt).toLocaleDateString("id-ID", {
+                        day: "numeric",
+                        month: "short",
+                        year: "numeric",
+                      })
+                    : null,
+                ]
+                  .filter(Boolean)
+                  .join(" · ")}
+              </span>
+            </div>
+
+            {updateInfo.releaseNotes && (
+              <div
+                className="text-[12px] leading-[18px] whitespace-pre-line max-h-40 overflow-y-auto pr-1"
+                style={{ color: "var(--text-primary)" }}
+              >
+                {updateInfo.releaseNotes}
+              </div>
+            )}
+
+            <div className="flex flex-col gap-1.5 pt-1">
+              <a
+                href={updateInfo.apkDownloadUrl ?? updateInfo.releaseUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="min-h-[44px] px-4 py-2 rounded-[4px] inline-flex items-center justify-center gap-2 text-[13px] font-medium no-underline"
+                style={{
+                  backgroundColor: "var(--action-primary-bg)",
+                  color: "var(--action-primary-text)",
+                }}
+              >
+                <IconDownload className="w-4 h-4" />
+                <span>Unduh &amp; Pasang APK</span>
+              </a>
+              <p className="text-[11px] leading-[16px] m-0" style={{ color: "var(--text-subtle)" }}>
+                Membuka berkas APK yang diunduh akan menimpa versi lama langsung tanpa menghapus progres belajar.
+              </p>
+            </div>
+          </div>
+        )}
+
+        {updateInfo?.status === "up_to_date" && (
+          <p className="text-[13px] font-medium m-0" style={{ color: "var(--status-success)" }}>
+            Aplikasi sudah memakai versi terbaru (v{updateInfo.latestVersion ?? installedInfo.version}).
+          </p>
+        )}
+
+        {updateInfo?.status === "offline" && (
+          <p className="text-[13px] m-0" style={{ color: "var(--text-muted)" }}>
+            Perangkat sedang offline. Sambungkan ke internet untuk memeriksa pembaruan.
+          </p>
+        )}
+
+        {updateInfo?.status === "error" && (
+          <p className="text-[13px] m-0" style={{ color: "var(--status-error)" }}>
+            {updateInfo.errorMessage ?? "Gagal memeriksa pembaruan."}{" "}
+            <a
+              href={updateInfo.releaseUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4"
+              style={{ color: "var(--text-primary)" }}
+            >
+              Buka halaman Rilis
+            </a>
+          </p>
+        )}
+
+        {updateInfo?.checkedAt && (
+          <p className="text-[11px] m-0" style={{ color: "var(--text-muted)" }}>
+            Pemeriksaan terakhir:{" "}
+            {new Date(updateInfo.checkedAt).toLocaleString("id-ID", {
+              day: "numeric",
+              month: "short",
+              hour: "2-digit",
+              minute: "2-digit",
+            })}
+          </p>
+        )}
       </section>
 
       {/* Backup & Reset Lokal */}

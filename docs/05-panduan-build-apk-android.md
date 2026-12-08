@@ -28,8 +28,15 @@ Seluruh isi aplikasi (961 pasal/kutipan, 7 domain materi, kuis, kasus, flashcard
 
 ---
 
-## Pembaruan Konten & Mode Rilis
+## Pembaruan di Dalam Aplikasi & Mode Rilis
 
-- **Setiap kali Anda menambah domain atau mengedit materi:** cukup jalankan `git add .`, `git commit -m "..."`, dan `git push` — GitHub Actions akan langsung membangun APK versi terbaru.
+- **Modul Cek Update di APK:** Aplikasi otomatis memeriksa rilis terbaru di GitHub Releases (maksimal 1x setiap 12 jam saat online) dan menyediakan tombol **Periksa pembaruan** pada tab **Progres & Retensi**. Jika tersedia versi lebih baru, pengguna dapat langsung mengunduh berkas `.apk` terbaru dan menimpanya tanpa menghapus progres belajar lokal.
+- **Menerbitkan Rilis Baru (Signed APK):**
+  1. Naikkan `"version"` di [package.json](file:///d:/Aplikasi%20Drilling%20Jabatan%20PKPP/package.json) (mis. `0.3.0`) dan commit perubahan ke `main`.
+  2. Buat dan dorong tag versi:
+     ```powershell
+     git tag v0.3.0
+     git push origin v0.3.0
+     ```
+  3. GitHub Actions otomatis menyusun **Signed Release APK** memakai keystore tetap di GitHub Secrets lalu menerbitkannya ke halaman **Releases** (`kawal-pkpp-v0.3.0.apk`).
 - **Menjalankan mode desktop/web di laptop tetap sama:** gunakan [mulai-kawal-pkpp.bat](file:///d:/Aplikasi%20Drilling%20Jabatan%20PKPP/mulai-kawal-pkpp.bat) di `http://localhost:5185`.
-- **Jika nanti ingin dibagikan ke rekan PKPP lain (Signed Release APK):** buat berkas keystore (`.jks`) secara lokal, simpan ke **GitHub Repository Secrets**, lalu jalankan `./gradlew assembleRelease` di workflow.
