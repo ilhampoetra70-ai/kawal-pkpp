@@ -9,6 +9,15 @@ import { RANK_LABELS } from "../../core/evaluator";
 import type { InstalledAppInfo } from "../../core/native-android";
 import { IconDownload, IconLock, IconRankSeal, IconRefresh } from "../../components/Icons";
 
+export interface ApkDownloadState {
+  phase: "idle" | "downloading" | "permission_required" | "installing" | "error";
+  percent: number;
+  downloadedBytes: number;
+  totalBytes: number;
+  filePath: string | null;
+  errorMessage?: string;
+}
+
 interface ProgressTabProps {
   view: ThreeBarProgressView;
   activeRemedialPack?: RemedialPack | null;
@@ -16,7 +25,10 @@ interface ProgressTabProps {
   installedInfo: InstalledAppInfo;
   updateInfo: UpdateCheckResult | null;
   checkingUpdate: boolean;
+  downloadState: ApkDownloadState;
   onCheckUpdate: () => Promise<void>;
+  onStartInAppUpdate: () => Promise<void>;
+  onRetryInstallDownloaded: () => Promise<void>;
   onPracticeDomain: (domainId: string) => void;
   onStartFlashcards: () => void;
   onOpenReadingSettings: () => void;
@@ -35,7 +47,10 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
   installedInfo,
   updateInfo,
   checkingUpdate,
+  downloadState,
   onCheckUpdate,
+  onStartInAppUpdate,
+  onRetryInstallDownloaded,
   onPracticeDomain,
   onStartFlashcards,
   onOpenReadingSettings,
@@ -539,23 +554,114 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
               </div>
             )}
 
-            <div className="flex flex-col gap-1.5 pt-1">
-              <a
-                href={updateInfo.apkDownloadUrl ?? updateInfo.releaseUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="min-h-[44px] px-4 py-2 rounded-[4px] inline-flex items-center justify-center gap-2 text-[13px] font-medium no-underline"
-                style={{
-                  backgroundColor: "var(--action-primary-bg)",
-                  color: "var(--action-primary-text)",
-                }}
-              >
-                <IconDownload className="w-4 h-4" />
-                <span>Unduh &amp; Pasang APK</span>
-              </a>
-              <p className="text-[11px] leading-[16px] m-0" style={{ color: "var(--text-subtle)" }}>
-                Membuka berkas APK yang diunduh akan menimpa versi lama langsung tanpa menghapus progres belajar.
-              </p>
+            <div className="flex flex-col gap-2 pt-1">
+              {installedInfo.isNative && updateInfo.apkDownloadUrl ? (
+                <>
+                  {downloadState.phase === "downloading" ? (
+                    <div className="flex flex-col gap-1.5">
+                      <div className="flex items-center justify-between gap-2 text-[12px] font-medium">
+                        <span style={{ color: "var(--accent-brass-text)" }}>
+                          Mengunduh APK… {downloadState.percent}%
+                        </span>
+                        <span className="tabular-nums" style={{ color: "var(--text-subtle)" }}>
+                          {[
+                            formatBytesMb(downloadState.downloadedBytes),
+                            formatBytesMb(downloadState.totalBytes),
+                          ]
+                            .filter(Boolean)
+                            .join(" / ")}
+                        </span>
+                      </div>
+                      <div
+                        className="w-full h-2 rounded-full overflow-hidden"
+                        style={{ backgroundColor: "var(--bg-surface)" }}
+                      >
+                        <div
+                          className="h-full rounded-full transition-all duration-150"
+                          style={{
+                            width: `${Math.max(4, Math.min(100, downloadState.percent))}%`,
+                            backgroundColor: "var(--action-primary-bg)",
+                          }}
+                        />
+                      </div>
+                    </div>
+                  ) : downloadState.phase === "permission_required" ? (
+                    <div className="flex flex-col gap-2">
+                      <p className="text-[12px] leading-[17px] m-0" style={{ color: "var(--accent-brass-text)" }}>
+                        Izinkan &ldquo;Instal aplikasi tidak dikenal&rdquo; untuk Kawal PKPP di pengaturan Android, lalu tekan tombol di bawah.
+                      </p>
+                      <button
+                        type="button"
+                        onClick={() => void onRetryInstallDownloaded()}
+                        className="min-h-[44px] px-4 py-2 rounded-[4px] inline-flex items-center justify-center gap-2 text-[13px] font-medium cursor-pointer"
+                        style={{
+                          backgroundColor: "var(--action-primary-bg)",
+                          color: "var(--action-primary-text)",
+                        }}
+                      >
+                        <IconDownload className="w-4 h-4" />
+                        <span>Pasang APK sekarang</span>
+                      </button>
+                    </div>
+                  ) : (
+                    <>
+                      <button
+                        type="button"
+                        onClick={() => void onStartInAppUpdate()}
+                        className="min-h-[44px] px-4 py-2 rounded-[4px] inline-flex items-center justify-center gap-2 text-[13px] font-medium cursor-pointer"
+                        style={{
+                          backgroundColor: "var(--action-primary-bg)",
+                          color: "var(--action-primary-text)",
+                        }}
+                      >
+                        <IconDownload className="w-4 h-4" />
+                        <span>Unduh &amp; Pasang APK</span>
+                      </button>
+                      {downloadState.phase === "installing" && (
+                        <p className="text-[12px] leading-[17px] m-0" style={{ color: "var(--status-success)" }}>
+                          Dialog pemasangan Android dibuka. Tekan Perbarui untuk menyelesaikan.
+                        </p>
+                      )}
+                      {downloadState.phase === "error" && (
+                        <p className="text-[12px] leading-[17px] m-0" style={{ color: "var(--status-error)" }}>
+                          {downloadState.errorMessage ?? "Gagal mengunduh APK."}{" "}
+                          <a
+                            href={updateInfo.apkDownloadUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline underline-offset-4"
+                            style={{ color: "var(--text-primary)" }}
+                          >
+                            Unduh lewat browser
+                          </a>
+                        </p>
+                      )}
+                    </>
+                  )}
+                  <p className="text-[11px] leading-[16px] m-0" style={{ color: "var(--text-subtle)" }}>
+                    Pembaruan diunduh langsung di aplikasi dan menimpa versi lama tanpa menghapus progres belajar.
+                  </p>
+                </>
+              ) : (
+                <>
+                  <a
+                    href={updateInfo.apkDownloadUrl ?? updateInfo.releaseUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="min-h-[44px] px-4 py-2 rounded-[4px] inline-flex items-center justify-center gap-2 text-[13px] font-medium no-underline"
+                    style={{
+                      backgroundColor: "var(--action-primary-bg)",
+                      color: "var(--action-primary-text)",
+                    }}
+                  >
+                    <IconDownload className="w-4 h-4" />
+                    <span>Unduh &amp; Pasang APK</span>
+                  </a>
+                  <p className="text-[11px] leading-[16px] m-0" style={{ color: "var(--text-subtle)" }}>
+                    Membuka berkas APK yang diunduh akan menimpa versi lama langsung tanpa menghapus progres belajar.
+                  </p>
+                </>
+              )}
             </div>
           </div>
         )}

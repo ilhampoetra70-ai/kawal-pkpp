@@ -1,4 +1,4 @@
-import { Capacitor, registerPlugin } from "@capacitor/core";
+import { Capacitor, registerPlugin, type PluginListenerHandle } from "@capacitor/core";
 import { App as CapApp } from "@capacitor/app";
 import { StatusBar, Style } from "@capacitor/status-bar";
 
@@ -7,6 +7,29 @@ interface SystemBarsPluginInterface {
 }
 
 const SystemBars = registerPlugin<SystemBarsPluginInterface>("SystemBars");
+
+export interface ApkDownloadProgressEvent {
+  percent: number;
+  downloadedBytes: number;
+  totalBytes: number;
+  phase: "downloading" | "installing" | "permission_required";
+}
+
+export interface ApkInstallStatus {
+  status: "installing" | "permission_required";
+  filePath: string;
+}
+
+interface ApkInstallerPluginInterface {
+  downloadAndInstall(options: { url: string; fileName?: string }): Promise<ApkInstallStatus>;
+  installDownloaded(options?: { filePath?: string }): Promise<ApkInstallStatus>;
+  addListener(
+    eventName: "downloadProgress",
+    listenerFunc: (event: ApkDownloadProgressEvent) => void
+  ): Promise<PluginListenerHandle>;
+}
+
+const ApkInstaller = registerPlugin<ApkInstallerPluginInterface>("ApkInstaller");
 
 export interface InstalledAppInfo {
   version: string;
@@ -62,6 +85,34 @@ export async function syncAndroidStatusBar(isDark: boolean): Promise<void> {
   } catch {
     // Abaikan di perangkat Android versi tertentu yang mengunci status bar sistem
   }
+}
+
+/**
+ * Unduh berkas APK dan luncurkan dialog installer Android secara penuh di dalam aplikasi.
+ */
+export async function downloadAndInstallApkInApp(
+  url: string,
+  fileName: string | null,
+  onProgress: (event: ApkDownloadProgressEvent) => void
+): Promise<ApkInstallStatus> {
+  const handle = await ApkInstaller.addListener("downloadProgress", onProgress);
+  try {
+    return await ApkInstaller.downloadAndInstall({
+      url,
+      fileName: fileName ?? undefined,
+    });
+  } finally {
+    await handle.remove();
+  }
+}
+
+/**
+ * Luncurkan ulang installer untuk APK yang sudah selesai diunduh (mis. setelah memberi izin unknown sources).
+ */
+export async function installAlreadyDownloadedApk(
+  filePath?: string | null
+): Promise<ApkInstallStatus> {
+  return ApkInstaller.installDownloaded(filePath ? { filePath } : {});
 }
 
 /**

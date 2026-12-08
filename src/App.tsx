@@ -17,7 +17,9 @@ import {
 import { buildThreeBarProgress, getNextRank } from "./core/evaluator";
 import { loadAllRegulations } from "./core/regulation-registry";
 import {
+  downloadAndInstallApkInApp,
   getNativeAppInfo,
+  installAlreadyDownloadedApk,
   registerAndroidBackHandler,
   syncAndroidStatusBar,
   type InstalledAppInfo,
@@ -48,7 +50,7 @@ import {
 import { TodayTab } from "./features/today/TodayTab";
 import { LearnTab } from "./features/learn/LearnTab";
 import { WorkToolsTab } from "./features/work-tools/WorkToolsTab";
-import { ProgressTab } from "./features/progress/ProgressTab";
+import { ProgressTab, type ApkDownloadState } from "./features/progress/ProgressTab";
 import { DeepDiveScreen } from "./features/study-mode/DeepDiveScreen";
 import { QuizScreen } from "./features/study-mode/QuizScreen";
 import { CaseSimScreen } from "./features/study-mode/CaseSimScreen";
@@ -131,6 +133,13 @@ export const App: React.FC = () => {
   );
   const [checkingUpdate, setCheckingUpdate] = useState(false);
   const [bannerDismissed, setBannerDismissed] = useState(false);
+  const [downloadState, setDownloadState] = useState<ApkDownloadState>({
+    phase: "idle",
+    percent: 0,
+    downloadedBytes: 0,
+    totalBytes: 0,
+    filePath: null,
+  });
 
   const reloadAll = useCallback(async () => {
     const [p, ups, dms, fcs, rps] = await Promise.all([
@@ -203,6 +212,62 @@ export const App: React.FC = () => {
       setCheckingUpdate(false);
     }
   }, []);
+
+  const handleStartInAppUpdate = useCallback(async () => {
+    if (!updateInfo?.apkDownloadUrl || downloadState.phase === "downloading") return;
+    setDownloadState({
+      phase: "downloading",
+      percent: 0,
+      downloadedBytes: 0,
+      totalBytes: updateInfo.apkSizeBytes ?? 0,
+      filePath: null,
+    });
+    try {
+      const result = await downloadAndInstallApkInApp(
+        updateInfo.apkDownloadUrl,
+        updateInfo.apkFileName,
+        (evt) => {
+          setDownloadState((prev) => ({
+            ...prev,
+            phase: evt.phase,
+            percent: evt.percent,
+            downloadedBytes: evt.downloadedBytes,
+            totalBytes: evt.totalBytes > 0 ? evt.totalBytes : prev.totalBytes,
+          }));
+        }
+      );
+      setDownloadState((prev) => ({
+        ...prev,
+        phase: result.status,
+        percent: 100,
+        filePath: result.filePath,
+      }));
+    } catch (err) {
+      setDownloadState((prev) => ({
+        ...prev,
+        phase: "error",
+        errorMessage: err instanceof Error ? err.message : "Gagal mengunduh berkas APK.",
+      }));
+    }
+  }, [updateInfo, downloadState.phase]);
+
+  const handleRetryInstallDownloaded = useCallback(async () => {
+    try {
+      const result = await installAlreadyDownloadedApk(downloadState.filePath);
+      setDownloadState((prev) => ({
+        ...prev,
+        phase: result.status,
+        filePath: result.filePath,
+        errorMessage: undefined,
+      }));
+    } catch (err) {
+      setDownloadState((prev) => ({
+        ...prev,
+        phase: "error",
+        errorMessage: err instanceof Error ? err.message : "Gagal membuka installer APK.",
+      }));
+    }
+  }, [downloadState.filePath]);
 
   useEffect(() => {
     const onStorage = (e: StorageEvent) => {
@@ -838,18 +903,38 @@ export const App: React.FC = () => {
                 </p>
               </div>
               <div className="flex items-center gap-2 shrink-0">
-                <a
-                  href={updateInfo.apkDownloadUrl ?? updateInfo.releaseUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="min-h-[36px] px-3 py-1.5 rounded-[4px] inline-flex items-center text-[12px] font-medium no-underline"
-                  style={{
-                    backgroundColor: "var(--action-primary-bg)",
-                    color: "var(--action-primary-text)",
-                  }}
-                >
-                  Unduh APK
-                </a>
+                {installedInfo.isNative && updateInfo.apkDownloadUrl ? (
+                  <button
+                    type="button"
+                    disabled={downloadState.phase === "downloading"}
+                    onClick={() => {
+                      setTab("progres");
+                      void handleStartInAppUpdate();
+                    }}
+                    className="min-h-[36px] px-3 py-1.5 rounded-[4px] inline-flex items-center text-[12px] font-medium cursor-pointer disabled:opacity-65"
+                    style={{
+                      backgroundColor: "var(--action-primary-bg)",
+                      color: "var(--action-primary-text)",
+                    }}
+                  >
+                    {downloadState.phase === "downloading"
+                      ? `Mengunduh ${downloadState.percent}%`
+                      : "Unduh APK"}
+                  </button>
+                ) : (
+                  <a
+                    href={updateInfo.apkDownloadUrl ?? updateInfo.releaseUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="min-h-[36px] px-3 py-1.5 rounded-[4px] inline-flex items-center text-[12px] font-medium no-underline"
+                    style={{
+                      backgroundColor: "var(--action-primary-bg)",
+                      color: "var(--action-primary-text)",
+                    }}
+                  >
+                    Unduh APK
+                  </a>
+                )}
                 <button
                   type="button"
                   onClick={() => setTab("progres")}
@@ -917,7 +1002,10 @@ export const App: React.FC = () => {
             installedInfo={installedInfo}
             updateInfo={updateInfo}
             checkingUpdate={checkingUpdate}
+            downloadState={downloadState}
             onCheckUpdate={handleCheckUpdate}
+            onStartInAppUpdate={handleStartInAppUpdate}
+            onRetryInstallDownloaded={handleRetryInstallDownloaded}
             onPracticeDomain={(domainId) => {
               const d = ALL_DOMAINS.find((x) => x.id === domainId);
               if (d?.units[0]) setFocus({ kind: "deep_dive", unitId: d.units[0].id });
