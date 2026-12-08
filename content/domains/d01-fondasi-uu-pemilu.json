@@ -55,11 +55,11 @@
             "layer": "uu_pemilu",
             "heading": "1. Tujuh Tingkatan Pengawas, Pembagian Berjenjang & Amandemen UU 7/2023",
             "paragraphs": [
-              "Pasal 89 UU No. 7 Tahun 2017 menetapkan bahwa pengawasan penyelenggaraan Pemilu dilaksanakan oleh Bawaslu yang tersusun secara [[term:hierarkis]] dalam [[deadline:7 tingkatan]]: Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota, Panwaslu Kecamatan, Panwaslu Kelurahan/Desa, Panwaslu LN, serta Pengawas TPS.",
-              "Tiga tingkatan teratas (Bawaslu RI, Provinsi, dan Kabupaten/Kota) bersifat tetap, sedangkan empat tingkatan di bawahnya bersifat ad hoc menjelang dan selama tahapan Pemilu. Sifat hierarkis berarti alur pembinaan, instruksi pengawasan, supervisi, dan pelaporan hasil pengawasan bergerak berjenjang dari TPS hingga ke tingkat pusat.",
-              "Undang-undang ini juga mendistribusikan mandat wilayah dengan tertib: Bawaslu RI menyusun standar tata laksana dan mengawasi skala nasional (Pasal 93), Bawaslu Provinsi mengawasi tahapan wilayah provinsi serta membina kabupaten/kota (Pasal 97), Bawaslu Kabupaten/Kota mengawasi wilayah kabupaten/kota termasuk menyupervisi kecamatan (Pasal 101), dan Panwaslu Kecamatan mengawasi kecamatan hingga mengoordinasikan PKD dan PTPS (Pasal 105).",
-              "Sebagai catatan pembaruan regulasi, UU No. 7 Tahun 2017 berstatus diubah sebagian melalui UU No. 7 Tahun 2023 (yang menetapkan Perppu No. 1 Tahun 2022 menjadi undang-undang) serta sejumlah Putusan Mahkamah Konstitusi—terutama terkait jadwal keserentakan tahapan, pembentukan Bawaslu di daerah otonomi baru, dan penyesuaian teknis pencalonan—tanpa menghapus arsitektur tujuh tingkatan pengawas.",
-              "Di meja kerja PKPP Ahli Pertama, pemahaman hierarki menentukan ke mana bahan koordinasi dan verifikasi diarahkan. Ketika Anda mengolah rekap kerawanan atau laporan pengawasan kecamatan, kelengkapan data lapangan harus terverifikasi sebelum dinaikkan dalam pelaporan berjenjang ke Bawaslu Provinsi atau sebelum menjadi dasar arahan supervisi ke kecamatan."
+              "Pasal 89 UU No. 7 Tahun 2017 menetapkan bahwa pengawasan penyelenggaraan Pemilu dilaksanakan oleh Bawaslu yang tersusun secara [[term:hierarkis]] dalam [[deadline:7 tingkatan]] dari tingkat pusat hingga TPS.",
+              "Tiga tingkatan teratas [[term:bersifat tetap]], sedangkan empat tingkatan di bawahnya [[term:bersifat ad hoc]] menjelang dan selama tahapan Pemilu. Sifat hierarkis berarti alur pembinaan, instruksi pengawasan, supervisi, dan pelaporan hasil pengawasan bergerak berjenjang dari TPS hingga ke tingkat pusat.",
+              "Undang-undang ini mendistribusikan mandat wilayah secara tertib pada [[term:Pasal 93]] (Bawaslu RI), Pasal 97 (Provinsi), Pasal 101 (Kabupaten/Kota), hingga Pasal 105 (Panwaslu Kecamatan yang mengoordinasikan PKD dan PTPS).",
+              "Sebagai catatan pembaruan regulasi, UU No. 7 Tahun 2017 berstatus diubah sebagian melalui [[term:UU No. 7 Tahun 2023]] (yang menetapkan Perppu No. 1 Tahun 2022) serta sejumlah Putusan MK—terkait jadwal keserentakan, Bawaslu daerah otonomi baru, dan teknis pencalonan—tanpa menghapus arsitektur tujuh tingkatan pengawas.",
+              "Di meja kerja [[term:PKPP Ahli Pertama]], pemahaman hierarki menentukan ke mana bahan koordinasi dan verifikasi diarahkan. Ketika mengolah rekap kerawanan atau laporan pengawasan kecamatan, kelengkapan data lapangan wajib terverifikasi sebelum dinaikkan dalam pelaporan berjenjang."
             ],
             "verbatimClauseIds": [
               "uu-7-2017-pemilu:p89",
@@ -128,7 +128,7 @@
               },
               {
                 "kind": "bullet_list",
-                "afterParagraph": 3,
+                "afterParagraph": 4,
                 "caption": "Poin Kunci Hierarki & Pembaruan Regulasi",
                 "layout": "list",
                 "items": [
@@ -161,10 +161,10 @@
             "heading": "2. Mandat Pencegahan vs Kewenangan Penindakan Pengawas Pemilu",
             "paragraphs": [
               "UU Pemilu membedakan fungsi pengawasan ke dalam dua sayap besar yang saling menopang: tugas [[term:pencegahan]] sebelum pelanggaran terjadi dan kewenangan [[term:penindakan]] sesudah muncul dugaan pelanggaran atau sengketa proses.",
-              "Pada sayap pencegahan, Pasal 94 ayat (1) menugaskan Bawaslu mengidentifikasi dan memetakan potensi kerawanan serta pelanggaran Pemilu, mengoordinasikan, menyupervisi, membimbing, memantau, dan mengevaluasi penyelenggaraan Pemilu, menjalin koordinasi dengan instansi terkait, serta meningkatkan partisipasi masyarakat dalam pengawasan.",
-              "Sementara itu pada sayap penindakan, Pasal 95 memberi kewenangan menerima dan menindaklanjuti laporan dugaan pelanggaran, memeriksa dan mengkaji serta memutus pelanggaran administrasi Pemilu, memutus pelanggaran politik uang terstruktur sesuai batas undang-undang, memeriksa serta memutus sengketa proses Pemilu, dan merekomendasikan tindak lanjut netralitas ASN serta instansi berwenang lainnya.",
-              "Keberadaan kedua sayap ini menegaskan bahwa keberhasilan Bawaslu tidak diukur semata dari banyaknya sanksi yang dijatuhkan, melainkan seberapa efektif pemetaan kerawanan dan koordinasi pencegahan mampu menekan pelanggaran sebelum merusak tahapan. Namun ketika pencegahan tetap dilanggar, Bawaslu wajib bertindak tegas tanpa kompromi lewat penindakan yang adil.",
-              "Bagi PKPP Ahli Pertama di unit kerja pencegahan maupun penanganan pelanggaran, pemilahan ini membantu menentukan produk bahan awal yang disiapkan: bahan identifikasi kerawanan dan surat koordinasi berada di koridor Pasal 94, sedangkan berkas kajian awal dugaan pelanggaran dan matriks alat bukti berada di koridor Pasal 95."
+              "Pada sayap pencegahan, [[term:Pasal 94 ayat (1)]] menugaskan Bawaslu memetakan kerawanan Pemilu, menyupervisi serta membimbing jajaran pengawas, menjalin koordinasi lintas instansi, dan mendorong partisipasi masyarakat.",
+              "Sementara itu pada sayap penindakan, [[term:Pasal 95]] memberi kewenangan menerima dan menindaklanjuti laporan dugaan pelanggaran, memutus pelanggaran administrasi maupun politik uang TSM sesuai batas undang-undang, memutus sengketa proses, serta merekomendasikan tindak lanjut [[term:netralitas ASN]].",
+              "Keberadaan kedua sayap ini menegaskan bahwa keberhasilan Bawaslu tidak diukur semata dari banyaknya sanksi yang dijatuhkan, melainkan seberapa efektif pencegahan mampu menekan pelanggaran sebelum merusak tahapan. Namun ketika pencegahan tetap dilanggar, Bawaslu wajib bertindak tegas tanpa kompromi lewat penindakan yang adil.",
+              "Bagi PKPP Ahli Pertama di unit kerja pencegahan maupun penanganan pelanggaran, pemilahan ini menentukan produk bahan awal yang disiapkan: bahan identifikasi kerawanan dan surat koordinasi berada di koridor [[term:Pasal 94]], sedangkan matriks alat bukti dan kajian awal berada di koridor [[term:Pasal 95]]."
             ],
             "verbatimClauseIds": [
               "uu-7-2017-pemilu:p94",
@@ -178,7 +178,7 @@
             "visualBlocks": [
               {
                 "kind": "comparison",
-                "afterParagraph": 2,
+                "afterParagraph": 3,
                 "caption": "Dua Sayap Mandat Pengawasan · Pasal 94 vs Pasal 95 UU 7/2017",
                 "panels": [
                   {
@@ -213,10 +213,10 @@
             "layer": "permenpan_pkpp",
             "heading": "3. Batas Kewenangan Kelembagaan vs Dukungan Teknis PKPP",
             "paragraphs": [
-              "Seluruh kewenangan kelembagaan dalam Pasal 93 hingga Pasal 105 UU Pemilu dijalankan oleh Ketua dan Anggota pengawas secara kolektif kolegial. Namun pelaksanaan teknis administratif di balik rapat pleno, pengolahan data pengawasan, pengelolaan arsip perkara, dan penyiapan bahan kajian bertumpu pada Kesekretariatan Bawaslu.",
-              "Berdasarkan Pasal 3 PermenPAN-RB No. 10 Tahun 2026, [[term:PKPP]] berkedudukan sebagai pelaksana teknis fungsional pada [[term:Kesekretariatan Bawaslu]] dan bertanggung jawab langsung kepada pimpinan unit organisasi. Pejabat fungsional PKPP hadir memastikan dukungan teknis operasional berjalan profesional, terukur, dan bebas konflik kepentingan.",
-              "Garis pemisah hukumnya tegas: PKPP [[exception:tidak]] menandatangani surat keputusan pleno, tidak bertindak sebagai pengambil putusan sidang pelanggaran administrasi atau adjudikasi sengketa, serta tidak menerbitkan instruksi eksternal ke KPU maupun peserta Pemilu atas nama pribadi.",
-              "Sebaliknya, menurut Pasal 7 ayat (3) huruf a PermenPAN-RB 10/2026, kekuatan PKPP Ahli Pertama terletak pada penyiapan bahan yang akurat: mengidentifikasi data awal, memverifikasi kelengkapan dokumen lapangan, menyusun tabulasi hasil pengawasan berjenjang, serta menyiapkan berkas administrasi pengawasan agar keputusan pimpinan berdiri di atas fakta yang solid.",
+              "Seluruh kewenangan kelembagaan dalam Pasal 93 hingga Pasal 105 UU Pemilu dijalankan oleh Ketua dan Anggota pengawas secara [[term:kolektif kolegial]]. Pelaksanaan teknis administratif di balik rapat pleno, pengolahan data pengawasan, dan penyiapan bahan kajian bertumpu pada Kesekretariatan Bawaslu.",
+              "Berdasarkan Pasal 3 PermenPAN-RB No. 10 Tahun 2026, [[term:PKPP]] berkedudukan sebagai pelaksana teknis fungsional pada [[term:Kesekretariatan Bawaslu]] dan bertanggung jawab langsung kepada pimpinan unit organisasi secara profesional dan bebas konflik kepentingan.",
+              "Garis pemisah hukumnya tegas: PKPP [[exception:tidak menandatangani]] surat keputusan pleno, [[exception:tidak memutus]] sidang pelanggaran administrasi atau adjudikasi sengketa, serta tidak menerbitkan instruksi eksternal atas nama pribadi.",
+              "Sebaliknya, menurut Pasal 7 ayat (3) huruf a PermenPAN-RB 10/2026, kekuatan PKPP Ahli Pertama terletak pada [[term:penyiapan bahan]] yang akurat agar keputusan pimpinan berdiri di atas fakta yang solid.",
               "Ketika bekerja di bawah tekanan waktu tahapan, menjaga disiplin batas peran ini melindungi organisasi sekaligus melindungi karier Anda sendiri dari tuduhan melampaui kewenangan pejabat struktural maupun komisioner."
             ],
             "verbatimClauseIds": [
@@ -250,7 +250,7 @@
             "visualBlocks": [
               {
                 "kind": "comparison",
-                "afterParagraph": 3,
+                "afterParagraph": 4,
                 "caption": "Garis Pemisah Kewenangan · PermenPAN-RB 10/2026 & UU Pemilu",
                 "panels": [
                   {

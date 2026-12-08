@@ -10,8 +10,8 @@ def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 android {
     namespace = "id.bawaslu.kawalpkpp"
     compileSdk = rootProject.ext.compileSdkVersion
-    def appVersionCode = (System.getenv("APP_VERSION_CODE") ?: "300").toInteger()
-    def appVersionName = System.getenv("APP_VERSION_NAME") ?: "0.3.0"
+    def appVersionCode = (System.getenv("APP_VERSION_CODE") ?: "301").toInteger()
+    def appVersionName = System.getenv("APP_VERSION_NAME") ?: "0.3.1"
     defaultConfig {
         applicationId "id.bawaslu.kawalpkpp"
         minSdkVersion rootProject.ext.minSdkVersion

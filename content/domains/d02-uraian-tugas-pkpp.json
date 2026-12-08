@@ -58,10 +58,10 @@
             "layer": "uu_pemilu",
             "heading": "1. Payung Hukum Tugas Bawaslu & Kedudukan Fungsional PKPP",
             "paragraphs": [
-              "Pasal 93 UU No. 7 Tahun 2017 menetapkan bahwa [[term:Bawaslu]] menyusun standar tata laksana pengawasan, melaksanakan pencegahan serta penindakan pelanggaran dan sengketa proses, mengawasi persiapan dan pelaksanaan seluruh tahapan Pemilu, hingga mengelola serta memelihara arsip dan peralatan pengawasan.",
-              "Tugas kelembagaan yang luas tersebut menuntut dukungan aparatur teknis yang profesional dan netral di bidang pengawasan. Untuk itu, Pasal 2 hingga Pasal 5 PermenPAN-RB No. 10 Tahun 2026 menetapkan Jabatan Fungsional PKPP sebagai jabatan karier PNS yang masuk dalam klasifikasi rumpun jabatan manajemen pada [[term:Kesekretariatan Bawaslu]].",
-              "Secara struktural berdasarkan Pasal 3, PKPP berkedudukan sebagai pelaksana teknis fungsional yang berada dan bertanggung jawab secara langsung kepada pejabat pimpinan tinggi pratama, pejabat administrator, pejabat pengawas, atau pejabat fungsional yang memimpin unit organisasi kesekretariatan.",
-              "Jabatan Fungsional PKPP termasuk kategori keahlian dengan empat jenjang berurutan: [[term:Ahli Pertama]], Ahli Muda, Ahli Madya, dan Ahli Utama. Setiap jenjang memiliki kedalaman analisis dan bobot tanggung jawab teknis yang terukur agar pembagian kerja tim di pusat maupun daerah tidak tumpang tindih."
+              "[[term:Pasal 93]] UU No. 7 Tahun 2017 menetapkan bahwa [[term:Bawaslu]] menyusun standar tata laksana pengawasan, melaksanakan pencegahan serta penindakan pelanggaran dan sengketa proses, mengawasi tahapan Pemilu, hingga mengelola arsip dan peralatan pengawasan.",
+              "Tugas kelembagaan yang luas tersebut menuntut dukungan aparatur teknis yang profesional dan netral. Untuk itu, Pasal 2 hingga Pasal 5 PermenPAN-RB No. 10 Tahun 2026 menetapkan Jabatan Fungsional PKPP sebagai jabatan karier PNS pada [[term:Kesekretariatan Bawaslu]].",
+              "Secara struktural berdasarkan Pasal 3, PKPP berkedudukan sebagai [[term:pelaksana teknis fungsional]] yang bertanggung jawab langsung kepada pejabat pimpinan tinggi pratama, administrator, pengawas, atau pejabat fungsional pimpinan unit kesekretariatan.",
+              "Jabatan Fungsional PKPP termasuk kategori keahlian dengan [[deadline:4 jenjang]] berurutan yang dipimpin oleh [[term:Ahli Pertama]] pada jenjang awal hingga Ahli Utama, dengan kedalaman analisis dan bobot tanggung jawab teknis yang terukur."
             ],
             "verbatimClauseIds": [
               "uu-7-2017-pemilu:p93",
@@ -76,7 +76,7 @@
             "visualBlocks": [
               {
                 "kind": "hierarchy",
-                "afterParagraph": 3,
+                "afterParagraph": 4,
                 "caption": "Struktur 4 Jenjang Jabatan Fungsional PKPP · PermenPAN-RB 10/2026",
                 "groups": [
                   {
@@ -116,11 +116,11 @@
             "layer": "permenpan_pkpp",
             "heading": "2. Empat Ruang Lingkup, Batas Jenjang & Sistem Ekspektasi Kinerja",
             "paragraphs": [
-              "PermenPAN-RB No. 10 Tahun 2026 mulai berlaku pada [[deadline:8 Juli 2026]] dan melalui Pasal 21 secara tegas mencabut PermenPAN-RB No. 41 Tahun 2022. Pembaruan regulasi ini menghapus daftar panjang butir kegiatan kaku dan menggantinya dengan desain kinerja berbasis ruang lingkup pengawasan serta [[term:Ekspektasi Kinerja]] pimpinan.",
-              "Pasal 7 menetapkan [[deadline:4 ruang lingkup]] kegiatan utama PKPP yang mencerminkan siklus kerja Bawaslu: pencegahan, pengawasan tahapan, penanganan pelanggaran, dan penyelesaian sengketa proses. Setiap jenjang bergerak pada keempat ruang lingkup tersebut dengan kedalaman peran yang berbeda secara bertingkat.",
-              "PKPP [[term:Ahli Pertama]] melaksanakan identifikasi, pengolahan data dan informasi, serta penyiapan bahan pengelolaan pengawasan. Sebaliknya, analisis substantif serta penyusunan telaah dan rekomendasi teknis berada pada PKPP Ahli Muda, analisis strategis lintas sektor di Ahli Madya, dan desain besar atau peta jalan sistem pengawasan di Ahli Utama.",
-              "Dalam pengelolaan kinerja Pasal 15, siklus kerja meliputi perencanaan dan klarifikasi ekspektasi, pemantauan kinerja, evaluasi ke dalam predikat kinerja yang dikonversi menjadi Angka Kredit, dan tindak lanjut. PKPP juga memperoleh tambahan Angka Kredit [[deadline:25%]] dari AK kenaikan pangkat apabila meraih ijazah lebih tinggi untuk 1 kali penilaian, atau sebesar 25% untuk setiap kenaikan pangkat selama bertugas di daerah terpencil, rawan, konflik, tertinggal, terluar, atau perbatasan.",
-              "Bagi Anda yang menjabat Ahli Pertama, implikasi praktisnya sangat jelas: saat bekerja satu tim bersama Ahli Muda, pastikan kualitas identifikasi sumber data, validasi tabulasi kerawanan, dan penyiapan berkas awal akurat, lalu serahkan penyusunan telaah dan rekomendasi teknis kepada Ahli Muda sambil belajar memahami kerangka analisisnya untuk bekal promosi."
+              "PermenPAN-RB No. 10 Tahun 2026 mulai berlaku pada [[deadline:8 Juli 2026]] dan melalui Pasal 21 secara tegas mencabut PermenPAN-RB No. 41 Tahun 2022. Pembaruan regulasi ini menghapus daftar panjang butir kegiatan kaku dan menggantinya dengan sistem berbasis ruang lingkup serta [[term:Ekspektasi Kinerja]] pimpinan.",
+              "[[term:Pasal 7]] menetapkan [[deadline:4 ruang lingkup]] kegiatan utama PKPP yang mencerminkan siklus kerja Bawaslu, di mana setiap jenjang bergerak pada keempat ruang lingkup tersebut dengan kedalaman peran yang berbeda.",
+              "PKPP [[term:Ahli Pertama]] melaksanakan identifikasi, pengolahan data dan informasi, serta penyiapan bahan pengelolaan pengawasan. Sebaliknya, analisis substantif dan rekomendasi teknis berada pada [[term:Ahli Muda]], analisis strategis lintas sektor di [[term:Ahli Madya]], dan desain besar di Ahli Utama.",
+              "Dalam pengelolaan kinerja [[term:Pasal 15]], siklus kerja berujung pada konversi predikat kinerja menjadi [[term:Angka Kredit]]. PKPP memperoleh tambahan AK [[deadline:25%]] jika meraih ijazah lebih tinggi (1 kali penilaian) atau 25% tiap kenaikan pangkat saat bertugas di daerah terpencil, rawan, konflik, tertinggal, terluar, atau perbatasan.",
+              "Bagi Anda yang menjabat Ahli Pertama, implikasi praktisnya jelas: pastikan kualitas identifikasi sumber data, validasi tabulasi kerawanan, dan penyiapan berkas awal akurat sebelum diserahkan kepada [[term:Ahli Muda]] untuk disusun telaah teknisnya."
             ],
             "verbatimClauseIds": [
               "permenpan-10-2026:p7",
@@ -175,7 +175,7 @@
               },
               {
                 "kind": "bullet_list",
-                "afterParagraph": 1,
+                "afterParagraph": 2,
                 "caption": "Empat Ruang Lingkup Kegiatan PKPP · Pasal 7",
                 "layout": "grid",
                 "items": [
@@ -207,7 +207,7 @@
               },
               {
                 "kind": "timeline",
-                "afterParagraph": 3,
+                "afterParagraph": 4,
                 "caption": "Siklus Pengelolaan Kinerja PKPP · Pasal 15",
                 "steps": [
                   {
@@ -239,11 +239,11 @@
             "layer": "permenpan_pkpp",
             "heading": "3. Jalur Pengangkatan, Syarat Promosi, Kenaikan Pangkat & Pemberhentian",
             "paragraphs": [
-              "Pasal 9 mengatur pengangkatan ke dalam Jabatan Fungsional PKPP melalui tiga jalur: pengangkatan pertama dari CPNS (syarat ijazah minimal S-1/D-IV untuk Ahli Pertama atau S-3 untuk Ahli Muda pada Pasal 10), perpindahan dari jabatan lain, serta promosi.",
-              "Untuk jalur perpindahan dari jabatan lain (Pasal 11), PNS wajib lulus uji kompetensi, memiliki pengalaman tugas di bidang pengelolaan pengawasan Pemilu paling singkat [[deadline:2 tahun]], berpredikat kinerja paling rendah baik dalam 2 tahun terakhir, dan memenuhi batas usia serta kualifikasi pendidikan sesuai jenjang.",
-              "Pada jalur promosi kenaikan jenjang (Pasal 12 ayat 3 dan ayat 5), terdapat urutan ketat: PKPP wajib memenuhi [[term:Angka Kredit Kumulatif]] kenaikan jenjang dan berpredikat kinerja minimal baik dalam 1 tahun terakhir [[exception:lebih dulu]], baru dapat mengikuti dan lulus uji kompetensi. Apabila Angka Kredit Kumulatif dan kompetensi sudah terpenuhi tetapi lowongan jenjang belum tersedia, Pasal 17 ayat (2) tetap membuka ruang kenaikan pangkat 1 tingkat lebih tinggi setelah lulus uji kompetensi.",
-              "PKPP dapat diberhentikan dari jabatan fungsional karena enam alasan pada Pasal 14, antara lain mengundurkan diri, cuti di luar tanggungan negara, tugas belajar lebih dari 6 bulan, atau ditugaskan penuh di jabatan manajerial/pelaksana. Untuk empat alasan non-pengunduran diri tersebut, pegawai dapat diangkat kembali sesuai jenjang terakhir bila tersedia formasi dengan memakai Angka Kredit Kumulatif terakhir.",
-              "Sebagai pegangan manajemen karier, Pasal 18 menetapkan [[term:Sekretariat Jenderal Bawaslu]] sebagai Instansi Pembina PKPP yang menyusun standar kompetensi teknis hingga pedoman formasi, sementara Pasal 19 mewajibkan pembentukan organisasi profesi PKPP paling lama 5 tahun sejak peraturan diundangkan."
+              "[[term:Pasal 9]] mengatur pengangkatan ke dalam Jabatan Fungsional PKPP melalui [[deadline:3 jalur]], yaitu pengangkatan pertama dari CPNS (syarat minimal S-1/D-IV untuk Ahli Pertama atau S-3 untuk Ahli Muda pada Pasal 10), perpindahan dari jabatan lain, dan promosi.",
+              "Untuk jalur perpindahan dari jabatan lain (Pasal 11), PNS wajib lulus [[term:uji kompetensi]], memiliki pengalaman pengelolaan pengawasan Pemilu paling singkat [[deadline:2 tahun]], berpredikat kinerja paling rendah baik dalam 2 tahun terakhir, serta memenuhi batas usia dan kualifikasi pendidikan.",
+              "Pada jalur promosi kenaikan jenjang (Pasal 12), PKPP wajib memenuhi [[term:Angka Kredit Kumulatif]] dan berpredikat kinerja minimal baik 1 tahun terakhir [[exception:lebih dulu]], baru dapat mengikuti uji kompetensi. Bila lowongan jenjang belum tersedia, [[term:Pasal 17 ayat (2)]] tetap membuka kenaikan pangkat 1 tingkat lebih tinggi setelah lulus uji kompetensi.",
+              "PKPP dapat diberhentikan dari jabatan fungsional karena [[deadline:6 alasan]] pada [[term:Pasal 14]], dan untuk empat alasan non-pengunduran diri pegawai dapat diangkat kembali sesuai jenjang terakhir bila tersedia formasi.",
+              "Sebagai pegangan manajemen karier, Pasal 18 menetapkan [[term:Sekretariat Jenderal Bawaslu]] sebagai Instansi Pembina PKPP, sementara Pasal 19 mewajibkan pembentukan organisasi profesi PKPP paling lama [[deadline:5 tahun]] sejak peraturan diundangkan."
             ],
             "verbatimClauseIds": [
               "permenpan-10-2026:p11",
@@ -260,7 +260,7 @@
             "visualBlocks": [
               {
                 "kind": "bullet_list",
-                "afterParagraph": 2,
+                "afterParagraph": 4,
                 "caption": "Ringkasan Jalur Pengangkatan, Promosi & Pemberhentian",
                 "layout": "list",
                 "items": [

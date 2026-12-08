@@ -29,8 +29,11 @@ export const SemanticText: React.FC<SemanticTextProps> = ({ text, className }) =
           return (
             <strong
               key={idx}
-              className="font-semibold"
-              style={{ color: "var(--emphasis-term-text)" }}
+              className="font-semibold border-b border-dotted pb-[1px]"
+              style={{
+                color: "var(--emphasis-term-text)",
+                borderColor: "var(--emphasis-term-underline)",
+              }}
             >
               {seg.value}
             </strong>
@@ -40,9 +43,10 @@ export const SemanticText: React.FC<SemanticTextProps> = ({ text, className }) =
           return (
             <span
               key={idx}
-              className="font-semibold border-b"
+              className="font-semibold px-1 py-[1px] rounded-[2px] border-b-[1.5px]"
               style={{
                 color: "var(--text-primary)",
+                backgroundColor: "var(--emphasis-exception-bg)",
                 borderColor: "var(--emphasis-exception-border)",
               }}
             >

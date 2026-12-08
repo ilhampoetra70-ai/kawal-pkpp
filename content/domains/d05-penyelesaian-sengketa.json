@@ -67,11 +67,11 @@
             "layer": "uu_pemilu",
             "heading": "1. Mandat UU Pemilu, Dua Jenis Sengketa & 7 Objek yang Dikecualikan",
             "paragraphs": [
-              "Pasal 468 UU No. 7 Tahun 2017 memberi kewenangan kepada Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota untuk menyelesaikan [[term:sengketa proses Pemilu]] dalam batas paling lama [[deadline:12 hari]] sejak permohonan diterima. Putusan Bawaslu bersifat final dan mengikat, kecuali sengketa terkait verifikasi partai politik dan penetapan daftar calon tetap atau pasangan calon yang masih dapat digugat ke PTUN (Pasal 469).",
-              "Perbawaslu No. 9 Tahun 2022 membagi dua jenis sengketa dengan sifat berbeda. Sengketa antar-Peserta Pemilu terjadi karena hak peserta dirugikan langsung oleh peserta lain (Pasal 4); penyelesaiannnya memakai acara cepat di tempat kejadian pada [[deadline:hari yang sama]] dan Bawaslu Kab/Kota dapat memberi mandat ke Panwaslu Kecamatan (Pasal 5). Khusus kondisi tertentu pada Pasal 7 ayat (1), penyelesaiannya paling lama 3 hari kalender—waspadai perbedaan dengan aturan umum Pasal 1 angka 17 bahwa Hari kapital berarti hari kerja.",
-              "Sebaliknya, sengketa Peserta Pemilu dengan Penyelenggara Pemilu timbul akibat terbitnya surat keputusan atau berita acara KPU yang merugikan hak peserta. Namun tidak semua SK KPU dapat disengketakan: Pasal 15 ayat (2) menetapkan [[deadline:7 objek yang dikecualikan]], termasuk SK KPU tindak lanjut putusan pelanggaran administratif atau sengketa Bawaslu, putusan pidana/PTUN inkrah, penetapan hasil suara, tindak lanjut Putusan MK, serta hal yang sudah diperiksa dan diputus Bawaslu.",
-              "Ketelitian membedakan objek yang dikecualikan Pasal 15 ayat (2) sejak loket penerimaan sangat krusial agar Bawaslu tidak memeriksa ulang objek yang seharusnya dieksekusi KPU atau menjadi wewenang sengketa hasil di Mahkamah Konstitusi.",
-              "Pada meja kerja PKPP Ahli Pertama, langkah identifikasi awal setiap berkas permohonan sengketa dimulai dari mengecek dua hal mendasar: apakah pemohonnya peserta/bakal calon yang punya kedudukan hukum, dan apakah surat keputusan/berita acara KPU yang dipersoalkan bukan termasuk tujuh objek pengecualian Pasal 15 ayat (2)."
+              "[[term:Pasal 468]] UU No. 7 Tahun 2017 memberi kewenangan kepada Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota menyelesaikan [[term:sengketa proses Pemilu]] paling lama [[deadline:12 hari]]. Putusan Bawaslu bersifat final dan mengikat, kecuali sengketa verifikasi parpol dan penetapan DCT/paslon yang dapat digugat ke [[term:PTUN]] (Pasal 469).",
+              "Perbawaslu No. 9 Tahun 2022 membagi [[deadline:2 jenis sengketa]] dengan sifat penyelesaian berbeda, termasuk pengecualian khusus [[deadline:3 hari kalender]] pada Pasal 7 ayat (1) yang berbeda dari aturan umum Hari kapital berarti hari kerja.",
+              "Sengketa Peserta dengan Penyelenggara timbul akibat surat keputusan atau berita acara KPU yang merugikan hak peserta. Namun Pasal 15 ayat (2) menetapkan [[deadline:7 objek yang dikecualikan]] agar Bawaslu tidak memeriksa ulang objek eksekusi atau wewenang sengketa hasil di MK.",
+              "Ketelitian membedakan ketujuh objek pengecualian Pasal 15 ayat (2) sejak loket penerimaan sangat krusial agar berkas yang seharusnya dieksekusi KPU atau menjadi kewenangan [[term:Mahkamah Konstitusi]] tidak keliru diproses sebagai sengketa baru.",
+              "Pada meja kerja [[term:PKPP Ahli Pertama]], identifikasi awal setiap berkas dimulai dari mengecek dua hal: kedudukan hukum pemohon sebagai peserta/bakal calon, serta kepastian bahwa SK KPU yang dipersoalkan tidak termasuk tujuh objek pengecualian Pasal 15 ayat (2)."
             ],
             "verbatimClauseIds": [
               "uu-7-2017-pemilu:p468",
@@ -109,8 +109,35 @@
                 ]
               },
               {
-                "kind": "bullet_list",
+                "kind": "comparison",
                 "afterParagraph": 2,
+                "caption": "Dua Jenis Sengketa Proses Pemilu · Perbawaslu 9/2022",
+                "panels": [
+                  {
+                    "title": "Sengketa Antar-Peserta Pemilu",
+                    "subtitle": "Pasal 4, 5 & 7 — Hak dirugikan oleh peserta lain",
+                    "tone": "brass",
+                    "items": [
+                      "Diselesaikan dengan acara cepat di tempat kejadian pada hari yang sama",
+                      "Bawaslu Kab/Kota dapat memberi mandat penyelesaian ke Panwaslu Kecamatan",
+                      "Untuk kondisi tertentu (Ps. 7 ayat 1), diselesaikan maks. 3 hari kalender"
+                    ]
+                  },
+                  {
+                    "title": "Sengketa Peserta vs Penyelenggara",
+                    "subtitle": "Pasal 14 & 26 — Akibat SK atau Berita Acara KPU",
+                    "tone": "neutral",
+                    "items": [
+                      "Permohonan diajukan maks. 3 Hari kerja sejak penetapan SK/BA KPU",
+                      "Wajib melewati verifikasi awal, mediasi tertutup, lalu adjudikasi terbuka",
+                      "Harus lolos penyaringan 7 objek pengecualian Pasal 15 ayat (2)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 3,
                 "caption": "7 Objek SK / Berita Acara KPU yang Dikecualikan dari Sengketa · Pasal 15(2)",
                 "layout": "list",
                 "items": [
@@ -166,11 +193,11 @@
             "layer": "perbawaslu",
             "heading": "2. Verifikasi PSPP-04, Mediasi & Batas Ketidakhadiran Para Pihak",
             "paragraphs": [
-              "Permohonan sengketa Peserta vs Penyelenggara diajukan langsung di kantor Bawaslu atau daring lewat laman SIPS paling lama [[deadline:3 Hari kerja]] terhitung sejak tanggal penetapan keputusan/berita acara KPU (Pasal 26 dan Pasal 38). Jika berkas belum lengkap saat verifikasi awal rapat pleno di hari yang sama (Pasal 33), pemohon menyampaikan perbaikan dan wajib diverifikasi pada hari yang sama menggunakan Formulir Model [[term:PSPP-04]] (Pasal 35).",
-              "Setelah permohonan diregistrasi, Bawaslu mengirim surat panggilan mediasi (Model PSPP-13) paling lama 1 Hari kerja sebelum pelaksanaan mediasi (Pasal 45). Mediasi mempertemukan pemohon dan termohon secara tertutup untuk mencapai kesepakatan, dengan syarat mutlak Pasal 48 ayat (2): materi kesepakatan para pihak [[exception:harus sesuai]] dengan ketentuan peraturan perundang-undangan.",
-              "Apa akibatnya jika salah satu pihak tidak hadir saat mediasi? Pasal 49 mengatur konsekuensi asimetris setelah pemanggilan patut [[deadline:2 kali berturut-turut]]: apabila pemohon absen 2 kali berturut-turut, permohonan dinyatakan gugur; sebaliknya apabila termohon (KPU) absen 2 kali berturut-turut, mediasi dinyatakan tidak sepakat dan sengketa berlanjut ke tahap adjudikasi.",
-              "Hasil mediasi dituangkan sekretaris mediasi ke dalam berita acara Model PSPP-17 (Pasal 50). Bila tercapai kesepakatan, Bawaslu menuangkan menjadi putusan mediasi dan menyerahkan salinannya kepada pemohon serta termohon paling lama 1 Hari kerja sejak putusan dibacakan (Pasal 51).",
-              "Bagi PKPP Ahli Pertama yang mendukung meja registrasi dan administrasi sengketa, akurasi penghitungan tanggal terbit SK KPU, ketepatan menerbitkan jadwal verifikasi perbaikan PSPP-04 di hari yang sama, dan pencatatan tanda terima panggilan PSPP-13 menentukan sah tidaknya pernyataan gugur atau lanjut adjudikasi."
+              "Permohonan sengketa Peserta vs Penyelenggara diajukan langsung atau daring lewat SIPS paling lama [[deadline:3 Hari kerja]] sejak penetapan SK/BA KPU (Pasal 26 & 38). Perbaikan berkas atas hasil verifikasi pleno diverifikasi kembali pada [[deadline:hari yang sama]] dengan Formulir Model [[term:PSPP-04]] (Pasal 35).",
+              "Setelah diregistrasi, Bawaslu mengirim surat panggilan mediasi ([[term:Model PSPP-13]]) paling lama [[deadline:1 Hari kerja]] sebelum mediasi (Pasal 45). Mediasi berlangsung tertutup dengan syarat mutlak Pasal 48 ayat (2): kesepakatan para pihak [[exception:harus sesuai]] peraturan perundang-undangan.",
+              "Apa akibatnya jika salah satu pihak tidak hadir mediasi? Pasal 49 mengatur konsekuensi asimetris setelah pemanggilan patut [[deadline:2 kali berturut-turut]] antara absennya pemohon yang menggugurkan permohonan dan absennya termohon yang tetap melanjutkan perkara.",
+              "Hasil mediasi dituangkan sekretaris mediasi ke berita acara [[term:Model PSPP-17]] (Pasal 50). Bila sepakat, Bawaslu menerbitkan putusan mediasi dan menyerahkan salinannya paling lama [[deadline:1 Hari kerja]] sejak dibacakan (Pasal 51).",
+              "Bagi PKPP Ahli Pertama di meja registrasi sengketa, akurasi penghitungan tanggal SK KPU, verifikasi perbaikan [[term:PSPP-04]] di hari yang sama, dan arsip tanda terima panggilan PSPP-13 menentukan sah tidaknya pernyataan gugur atau lanjut adjudikasi."
             ],
             "verbatimClauseIds": [
               "perbawaslu-9-2022:p26",
@@ -205,7 +232,7 @@
             "visualBlocks": [
               {
                 "kind": "timeline",
-                "afterParagraph": 1,
+                "afterParagraph": 2,
                 "caption": "Alur Sengketa Peserta vs Penyelenggara · Perbawaslu 9/2022",
                 "steps": [
                   {
@@ -240,7 +267,7 @@
               },
               {
                 "kind": "decision_branch",
-                "afterParagraph": 2,
+                "afterParagraph": 3,
                 "caption": "Asimetri Ketidakhadiran 2 Kali Berturut-turut saat Mediasi · Pasal 49",
                 "trigger": "Pihak Tidak Hadir Setelah Dipanggil Patut 2 Kali Berturut-turut",
                 "triggerSublabel": "Ketelitian pencatatan tanda terima panggilan PSPP-13 menentukan keabsahan",
@@ -267,11 +294,11 @@
             "layer": "permenpan_pkpp",
             "heading": "3. Adjudikasi Terbuka, Panitia Sekretariat & Peran PKPP Ahli Pertama",
             "paragraphs": [
-              "Apabila mediasi tidak mencapai kesepakatan atau termohon tidak hadir 2 kali berturut-turut, majelis adjudikasi melaksanakan [[term:adjudikasi]] paling lama [[deadline:1 Hari kerja]] sejak penetapan berita acara mediasi (Pasal 57). Berbeda dari mediasi yang bersifat tertutup, pemeriksaan adjudikasi dilaksanakan secara terbuka untuk umum dan dapat dipertanggungjawabkan dengan menjaga keberimbangan kedua pihak (Pasal 52).",
-              "Agenda persidangan adjudikasi diatur berurutan dalam Pasal 54 ayat (1): pembacaan permohonan pemohon, jawaban termohon (dan permohonan pihak terkait bila ada sesuai Pasal 62–65), pemeriksaan alat bukti surat/saksi/ahli, penyampaian kesimpulan para pihak, dan pembacaan putusan.",
-              "Sebagaimana di mediasi, Pasal 77 mengatur akibat ketidakhadiran setelah dipanggil patut 2 kali dalam sidang adjudikasi: bila pemohon tidak hadir 2 kali, permohonan dinyatakan gugur dengan Formulir Model [[term:PSPP-20]]; bila termohon tidak hadir 2 kali, sidang tetap berlanjut hingga pembacaan putusan; dan bila kedua pihak sama-sama tidak hadir 2 kali, permohonan dinyatakan gugur.",
-              "Peran kesekretariatan ditegaskan secara eksplisit dalam Pasal 53 ayat (3)–(4): majelis adjudikasi dibantu oleh [[term:panitia adjudikasi]] yang berasal dari pegawai Sekretariat Jenderal Bawaslu, sekretariat provinsi, atau sekretariat kabupaten/kota, dengan komposisi sekretaris, asisten majelis adjudikasi, dan unsur pendukung persidangan.",
-              "Dalam struktur tersebut, PKPP Ahli Pertama bertugas menyiapkan kelengkapan berkas permohonan dan daftar alat bukti para pihak, mengarsipkan tanda terima panggilan sidang serta berita acara, dan menjaga ketertiban dokumen persidangan hingga putusan dibacakan sesuai Pasal 78, tanpa mengambil alih fungsi penilaian bukti dan amar putusan majelis komisioner."
+              "Apabila mediasi gagal atau termohon absen 2 kali, majelis melaksanakan [[term:adjudikasi]] paling lama [[deadline:1 Hari kerja]] sejak berita acara mediasi (Pasal 57). Berbeda dari mediasi tertutup, sidang adjudikasi dilaksanakan [[term:terbuka untuk umum]] dengan menjaga keberimbangan kedua pihak (Pasal 52).",
+              "Agenda persidangan adjudikasi diatur berurutan dalam [[term:Pasal 54 ayat (1)]] mulai dari pembacaan permohonan, jawaban termohon/pihak terkait (Pasal 62–65), pembuktian surat/saksi/ahli, penyampaian kesimpulan, hingga pembacaan putusan.",
+              "Sebagaimana mediasi, Pasal 77 mengatur akibat ketidakhadiran setelah dipanggil 2 kali dalam sidang adjudikasi: jika pemohon atau [[exception:kedua pihak absen 2 kali]], permohonan dinyatakan gugur ([[term:Model PSPP-20]]); bila hanya termohon absen 2 kali, sidang tetap berlanjut hingga putusan.",
+              "Peran kesekretariatan ditegaskan dalam Pasal 53 ayat (3)–(4): majelis adjudikasi dibantu oleh [[term:panitia adjudikasi]] dari Sekretariat Jenderal Bawaslu, provinsi, atau kabupaten/kota.",
+              "Dalam struktur tersebut, PKPP Ahli Pertama menyiapkan kelengkapan berkas serta daftar alat bukti, mengarsipkan tanda terima panggilan dan berita acara hingga pembacaan putusan (Pasal 78), [[exception:tanpa mengambil alih]] penilaian bukti maupun amar putusan majelis komisioner."
             ],
             "verbatimClauseIds": [
               "perbawaslu-9-2022:p53",
@@ -288,7 +315,7 @@
             "visualBlocks": [
               {
                 "kind": "timeline",
-                "afterParagraph": 1,
+                "afterParagraph": 2,
                 "caption": "Urutan Agenda Sidang Adjudikasi Terbuka · Pasal 54 & 57",
                 "steps": [
                   {
@@ -321,7 +348,7 @@
               },
               {
                 "kind": "bullet_list",
-                "afterParagraph": 3,
+                "afterParagraph": 4,
                 "caption": "Struktur Panitia Adjudikasi Sekretariat (Ps. 53) & Dukungan PKPP",
                 "layout": "list",
                 "items": [

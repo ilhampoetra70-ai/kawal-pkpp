@@ -35,7 +35,9 @@
 
   --emphasis-deadline-bg: light-dark(#efe4c8, #3a301d);
   --emphasis-deadline-text: light-dark(#1b2230, #f0d28c);
-  --emphasis-term-text: light-dark(#1b2230, #f0d28c);
+  --emphasis-term-text: light-dark(#7a5616, #f0d28c);
+  --emphasis-term-underline: light-dark(#c7ae7a, #7d683a);
+  --emphasis-exception-bg: light-dark(#ffedea, #361e1b);
   --emphasis-exception-border: light-dark(#a63d2f, #d46a5b);
 
   --font-headline: "Source Serif 4", Georgia, serif;
