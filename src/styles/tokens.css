@@ -74,7 +74,10 @@
     font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
     margin: 0;
-    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  body {
+    padding-top: env(safe-area-inset-top);
   }
 
   h1,

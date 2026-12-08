@@ -946,6 +946,7 @@ export const App: React.FC = () => {
         style={{
           backgroundColor: "var(--bg-surface)",
           borderColor: "var(--border-hairline)",
+          paddingBottom: "env(safe-area-inset-bottom)",
         }}
       >
         {navItems.map((item) => {

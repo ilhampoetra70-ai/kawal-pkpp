@@ -1,6 +1,12 @@
-import { Capacitor } from "@capacitor/core";
+import { Capacitor, registerPlugin } from "@capacitor/core";
 import { App as CapApp } from "@capacitor/app";
 import { StatusBar, Style } from "@capacitor/status-bar";
+
+interface SystemBarsPluginInterface {
+  setTheme(options: { isDark: boolean; backgroundColor: string }): Promise<void>;
+}
+
+const SystemBars = registerPlugin<SystemBarsPluginInterface>("SystemBars");
 
 export interface InstalledAppInfo {
   version: string;
@@ -41,11 +47,15 @@ export async function getNativeAppInfo(fallbackVersion: string): Promise<Install
  */
 export async function syncAndroidStatusBar(isDark: boolean): Promise<void> {
   if (!Capacitor.isNativePlatform()) return;
+  const color = isDark ? "#121721" : "#F7F3EB";
+  try {
+    await SystemBars.setTheme({ isDark, backgroundColor: color });
+  } catch {
+    // Abaikan jika plugin custom belum tersedia
+  }
   try {
     await StatusBar.setOverlaysWebView({ overlay: false });
-    await StatusBar.setBackgroundColor({
-      color: isDark ? "#121721" : "#F7F3EB",
-    });
+    await StatusBar.setBackgroundColor({ color });
     await StatusBar.setStyle({
       style: isDark ? Style.Dark : Style.Light,
     });
