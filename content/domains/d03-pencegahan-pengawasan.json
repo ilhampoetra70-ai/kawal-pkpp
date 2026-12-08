@@ -5,9 +5,15 @@
   "shortSubtitle": "Perencanaan, pembinaan Perbawaslu 2/2024, anatomi Form A, saran perbaikan vs Temuan.",
   "stage": "inti_jabatan",
   "workContext": "tahapan_pemilu",
-  "targetRanks": ["ahli_pertama", "ahli_muda"],
+  "targetRanks": [
+    "ahli_pertama",
+    "ahli_muda"
+  ],
   "isCoreForRank": true,
-  "prerequisiteDomainIds": ["d01-fondasi-uu-pemilu", "d02-uraian-tugas-pkpp"],
+  "prerequisiteDomainIds": [
+    "d01-fondasi-uu-pemilu",
+    "d02-uraian-tugas-pkpp"
+  ],
   "order": 3,
   "contentVersion": 2,
   "updatedAt": "2026-12-08",
@@ -42,7 +48,11 @@
         "id": "dd-d03-u01",
         "title": "Pelaksanaan Pengawasan Penyelenggaraan Pemilu (Perbawaslu 5/2022 & 2/2024)",
         "workplaceTrigger": "Besok tim turun mengawasi rapat pleno rekapitulasi tingkat kabupaten sekaligus membina jajaran kecamatan yang baru bertugas. Perlengkapan apa yang wajib disiapkan, bagaimana Perbawaslu 2/2024 memperbarui mekanisme pembinaan, dan bagaimana membedakan imbauan, saran perbaikan, serta pencatatan Temuan di Form A?",
-        "legalCascadeOrder": ["uu_pemilu", "perbawaslu", "permenpan_pkpp"],
+        "legalCascadeOrder": [
+          "uu_pemilu",
+          "perbawaslu",
+          "permenpan_pkpp"
+        ],
         "sections": [
           {
             "id": "sec-d03-perencanaan",
@@ -66,7 +76,67 @@
               "Pastikan pengawas membawa [[term:surat tugas]] dan tanda pengenal resmi sebelum melakukan pengawasan langsung di lokasi tahapan (Pasal 17 ayat 1).",
               "Empat metode pembinaan menurut perubahan Pasal 19 ayat (5) dalam Perbawaslu 2/2024 adalah supervisi, koordinasi, monitoring, dan asistensi."
             ],
-            "criticalPerspective": "Kesalahan berulang menjelang tahapan padat adalah memberangkatkan pengawas baru hanya dengan kartu identitas kantor tanpa surat tugas tertulis dan alat kerja pengawasan. Padahal Pasal 17 mewajibkan keduanya bersamaan agar bukti dan tindakan pengawasan di lapangan tidak gugur secara administratif."
+            "criticalPerspective": "Kesalahan berulang menjelang tahapan padat adalah memberangkatkan pengawas baru hanya dengan kartu identitas kantor tanpa surat tugas tertulis dan alat kerja pengawasan. Padahal Pasal 17 mewajibkan keduanya bersamaan agar bukti dan tindakan pengawasan di lapangan tidak gugur secara administratif.",
+            "visualBlocks": [
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 1,
+                "caption": "Kelengkapan Wajib Pengawas di Lapangan · Pasal 15 & 17",
+                "layout": "list",
+                "items": [
+                  {
+                    "code": "Pra",
+                    "label": "Perencanaan Pengawasan (Ps. 15)",
+                    "detail": "Memuat 3 unsur: kalender pengawasan, kebutuhan alat kerja, serta peraturan dan juknis tahapan.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "Wajib",
+                    "label": "Identitas Legal di Lokasi (Ps. 17)",
+                    "detail": "Setiap pengawas wajib membawa surat tugas dan tanda pengenal sah agar kehadirannya tidak dipersoalkan di TPS/pleno.",
+                    "tone": "danger"
+                  },
+                  {
+                    "code": "Alat",
+                    "label": "Perlengkapan Teknis",
+                    "detail": "Panduan pengawasan, instrumen alat kerja, serta alat dokumentasi foto/video atau berita acara.",
+                    "tone": "neutral"
+                  }
+                ]
+              },
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 3,
+                "caption": "4 Metode Pembinaan Pengawasan · Pembaruan Perbawaslu 2/2024 Ps. 19(5)",
+                "layout": "grid",
+                "items": [
+                  {
+                    "code": "01",
+                    "label": "Supervisi",
+                    "detail": "Pengarahan langsung pimpinan/jajaran atas terhadap pelaksanaan teknis di bawahnya.",
+                    "tone": "brass"
+                  },
+                  {
+                    "code": "02",
+                    "label": "Koordinasi",
+                    "detail": "Penyelarasan langkah pengawasan berjenjang maupun dengan Panwaslu LN (TPSLN/KSK/Pos).",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "03",
+                    "label": "Monitoring",
+                    "detail": "Pemantauan berkala progres pengisian alat kerja dan laporan tahapan kecamatan.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "04",
+                    "label": "Asistensi",
+                    "detail": "Pendampingan teknis langsung agar standar pengisian Form A dan dokumen tetap seragam.",
+                    "tone": "success"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-d03-forma",
@@ -106,7 +176,74 @@
               "Setiap pengawasan—baik ditemukan pelanggaran maupun berjalan tertib—[[exception:wajib]] dituangkan dalam Formulir Model A (Pasal 18 ayat 1).",
               "Saran perbaikan yang telah ditindaklanjuti KPU tetap dicatat lengkap di Form A sebagai bukti capaian pencegahan."
             ],
-            "criticalPerspective": "Di lapangan sering berkembang kebiasaan tidak menulis Form A bila kegiatan berlangsung aman atau kesalahan KPU langsung diperbaiki lisan. Akibatnya ketika timbul sengketa hasil atau koreksi data di kemudian hari, Bawaslu tidak punya rekaman tertulis; sebab itu Pasal 18 mewajibkan Form A dibuat untuk setiap kegiatan pengawasan."
+            "criticalPerspective": "Di lapangan sering berkembang kebiasaan tidak menulis Form A bila kegiatan berlangsung aman atau kesalahan KPU langsung diperbaiki lisan. Akibatnya ketika timbul sengketa hasil atau koreksi data di kemudian hari, Bawaslu tidak punya rekaman tertulis; sebab itu Pasal 18 mewajibkan Form A dibuat untuk setiap kegiatan pengawasan.",
+            "visualBlocks": [
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 1,
+                "caption": "Anatomi Kronologi Form A (5W + 1H Fakta Objektif)",
+                "layout": "grid",
+                "items": [
+                  {
+                    "code": "Who",
+                    "label": "Siapa",
+                    "detail": "Identitas jelas pelaku, penyelenggara, atau pihak terkait.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "What",
+                    "label": "Apa",
+                    "detail": "Peristiwa konkret tanpa mencampuradukkan opini pribadi penulis.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "When",
+                    "label": "Kapan",
+                    "detail": "Tanggal, hari, dan jam kejadian secara presisi.",
+                    "tone": "brass"
+                  },
+                  {
+                    "code": "Where",
+                    "label": "Di Mana",
+                    "detail": "Lokasi persis (nomor TPS, desa/kelurahan, kecamatan, atau pleno).",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "How",
+                    "label": "Bagaimana",
+                    "detail": "Kronologi urutan kejadian lengkap + lampiran foto/berita acara.",
+                    "tone": "success"
+                  }
+                ]
+              },
+              {
+                "kind": "comparison",
+                "afterParagraph": 2,
+                "caption": "Dua Jalur Tindak Lanjut Temuan Lapangan · Pasal 18 ayat (2)",
+                "panels": [
+                  {
+                    "title": "Saran Perbaikan",
+                    "subtitle": "Koreksi administratif seketika di lokasi",
+                    "tone": "success",
+                    "items": [
+                      "Untuk kekeliruan prosedural yang masih bisa diperbaiki langsung",
+                      "Dicatat di Form A beserta respons tindak lanjut penyelenggara",
+                      "Mencegah kerusakan tahapan sebelum berubah menjadi sengketa"
+                    ]
+                  },
+                  {
+                    "title": "Dugaan Pelanggaran (Temuan)",
+                    "subtitle": "Ditingkatkan ke mekanisme penindakan resmi",
+                    "tone": "danger",
+                    "items": [
+                      "Untuk pelanggaran yang tidak dikoreksi atau berunsur pidana/etik/admin",
+                      "Wajib ditunjang kronologi 5W+1H kuat dan bukti foto/berita acara",
+                      "Diplenokan untuk ditetapkan menjadi Temuan resmi Bawaslu"
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-d03-pkpp",
@@ -130,7 +267,35 @@
               "Informasi dari masyarakat atau pemantau Pemilu diverifikasi lebih dulu sebelum menjadi catatan resmi pengawasan atau bahan penelusuran.",
               "Gunakan Checklist Form A di tab Alat Kerja saat memeriksa kelengkapan identitas, waktu/lokasi, kronologi faktual, dan bukti dokumentasi."
             ],
-            "criticalPerspective": "Mengolah informasi dari pengawasan partisipatif membutuhkan kehati-hatian ekstra agar Bawaslu tidak langsung bertindak atas rumor media sosial yang belum terverifikasi. Pisahkan informasi mentah dari fakta pengawasan yang telah diuji silang di lapangan sebelum memasukkannya ke laporan periodik."
+            "criticalPerspective": "Mengolah informasi dari pengawasan partisipatif membutuhkan kehati-hatian ekstra agar Bawaslu tidak langsung bertindak atas rumor media sosial yang belum terverifikasi. Pisahkan informasi mentah dari fakta pengawasan yang telah diuji silang di lapangan sebelum memasukkannya ke laporan periodik.",
+            "visualBlocks": [
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 2,
+                "caption": "Tiga Wujud Pelibatan Mitra & Filter Informasi Awal · Pasal 21–22",
+                "layout": "list",
+                "items": [
+                  {
+                    "code": "01",
+                    "label": "Koordinasi Instansi & Perguruan Tinggi",
+                    "detail": "Sinergi pencegahan dan pengawasan bersama kementerian/lembaga terkait dan akademisi.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "02",
+                    "label": "Koordinasi Pemantau & Masyarakat",
+                    "detail": "Menerima laporan pemantauan dari lembaga terakreditasi serta kelompok masyarakat sipil.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "03",
+                    "label": "Filter Bahan Informasi Pengawasan",
+                    "detail": "Masukan partisipatif bukan putusan sanksi langsung, melainkan diuji lewat pengawasan langsung atau penelusuran sebelum masuk Form A.",
+                    "tone": "brass"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -143,10 +308,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Sebuah tim turun ke lapangan mengawasi pendirian TPS hanya bermodal ponsel pribadi untuk foto, tanpa membawa surat tugas maupun alat kerja pengawasan. Ketentuan pasal mana yang terlanggar menurut Perbawaslu 5/2022?",
           "options": [
-            { "key": "A", "text": "Pasal 17, karena pengawas wajib dilengkapi surat tugas, tanda pengenal, panduan, alat kerja, dan alat dokumentasi." },
-            { "key": "B", "text": "Pasal 20, karena foto pribadi hanya boleh dipakai pada laporan akhir tahunan." },
-            { "key": "C", "text": "Pasal 15, karena kalender pengawasan tidak memperbolehkan penggunaan dokumentasi elektronik." },
-            { "key": "D", "text": "Pasal 18, karena Form A cukup dibuat apabila ditemukan pelanggaran berat saja." }
+            {
+              "key": "A",
+              "text": "Pasal 17, karena pengawas wajib dilengkapi surat tugas, tanda pengenal, panduan, alat kerja, dan alat dokumentasi."
+            },
+            {
+              "key": "B",
+              "text": "Pasal 20, karena foto pribadi hanya boleh dipakai pada laporan akhir tahunan."
+            },
+            {
+              "key": "C",
+              "text": "Pasal 15, karena kalender pengawasan tidak memperbolehkan penggunaan dokumentasi elektronik."
+            },
+            {
+              "key": "D",
+              "text": "Pasal 18, karena Form A cukup dibuat apabila ditemukan pelanggaran berat saja."
+            }
           ],
           "correctKey": "A",
           "optionFeedback": {
@@ -155,7 +332,9 @@
             "D": "Pasal 18 justru mewajibkan setiap kegiatan pengawasan dituangkan dalam Form A, ada atau tidak ada pelanggaran."
           },
           "explanation": "Pasal 17 ayat (1)–(2) mewajibkan pengawas di lapangan dilengkapi surat tugas, tanda pengenal, panduan Pengawasan, alat kerja, dan alat dokumentasi.",
-          "clauseIds": ["perbawaslu-5-2022:p17"],
+          "clauseIds": [
+            "perbawaslu-5-2022:p17"
+          ],
           "linkedFlashcardId": "fc-d03-u01-02"
         },
         {
@@ -166,10 +345,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Saat mengawasi pleno rekapitulasi, petugas pengawas melihat kesalahan penjumlahan administratif pada kolom salinan berita acara yang langsung dapat diperbaiki di tempat. Apa dua tindakan yang tepat menurut Pasal 18 Perbawaslu 5/2022?",
           "options": [
-            { "key": "A", "text": "Menyampaikan saran perbaikan administratif dan menuangkan kegiatan pengawasan ke dalam Formulir Model A." },
-            { "key": "B", "text": "Membiarkan kesalahan selesai dulu lalu langsung memutus sanksi pidana di lokasi pleno." },
-            { "key": "C", "text": "Menunda penulisan Formulir Model A karena kesalahan sudah diperbaiki secara lisan oleh KPU." },
-            { "key": "D", "text": "Menutup paksa rapat pleno dan menyita seluruh kotak suara kecamatan sampai sidang selesai." }
+            {
+              "key": "A",
+              "text": "Menyampaikan saran perbaikan administratif dan menuangkan kegiatan pengawasan ke dalam Formulir Model A."
+            },
+            {
+              "key": "B",
+              "text": "Membiarkan kesalahan selesai dulu lalu langsung memutus sanksi pidana di lokasi pleno."
+            },
+            {
+              "key": "C",
+              "text": "Menunda penulisan Formulir Model A karena kesalahan sudah diperbaiki secara lisan oleh KPU."
+            },
+            {
+              "key": "D",
+              "text": "Menutup paksa rapat pleno dan menyita seluruh kotak suara kecamatan sampai sidang selesai."
+            }
           ],
           "correctKey": "A",
           "optionFeedback": {
@@ -178,7 +369,9 @@
             "D": "Pengawas tidak berwenang menutup paksa pleno atau menyita kotak suara secara sepihak."
           },
           "explanation": "Pasal 18 ayat (1) dan ayat (2) huruf a mengarahkan pengawas menuangkan hasil ke [[term:Formulir Model A]] dan menyampaikan [[term:saran perbaikan]] untuk kesalahan administratif.",
-          "clauseIds": ["perbawaslu-5-2022:p18"],
+          "clauseIds": [
+            "perbawaslu-5-2022:p18"
+          ],
           "linkedFlashcardId": "fc-d03-u01-03"
         },
         {
@@ -189,14 +382,36 @@
           "targetRank": "ahli_pertama",
           "prompt": "Urutkan siklus pengawasan tahapan Pemilu menurut Pasal 15, 17, 18, dan 20 Perbawaslu 5/2022.",
           "steps": [
-            { "id": "step-2", "label": "Pelaksanaan pengawasan langsung dilengkapi surat tugas, tanda pengenal, dan alat kerja" },
-            { "id": "step-4", "label": "Penyampaian laporan periodik tahapan dan laporan akhir secara berjenjang" },
-            { "id": "step-1", "label": "Perencanaan pengawasan: kalender, kebutuhan alat kerja, dan pedoman/juknis" },
-            { "id": "step-3", "label": "Penuangan hasil ke Formulir Model A dan tindak lanjut saran perbaikan atau Temuan" }
+            {
+              "id": "step-2",
+              "label": "Pelaksanaan pengawasan langsung dilengkapi surat tugas, tanda pengenal, dan alat kerja"
+            },
+            {
+              "id": "step-4",
+              "label": "Penyampaian laporan periodik tahapan dan laporan akhir secara berjenjang"
+            },
+            {
+              "id": "step-1",
+              "label": "Perencanaan pengawasan: kalender, kebutuhan alat kerja, dan pedoman/juknis"
+            },
+            {
+              "id": "step-3",
+              "label": "Penuangan hasil ke Formulir Model A dan tindak lanjut saran perbaikan atau Temuan"
+            }
           ],
-          "correctStepOrder": ["step-1", "step-2", "step-3", "step-4"],
+          "correctStepOrder": [
+            "step-1",
+            "step-2",
+            "step-3",
+            "step-4"
+          ],
           "explanation": "Alur berjalan dari perencanaan (Pasal 15), kelengkapan pelaksanaan langsung (Pasal 17), penuangan Form A & tindak lanjut (Pasal 18), hingga pelaporan berjenjang (Pasal 20).",
-          "clauseIds": ["perbawaslu-5-2022:p15", "perbawaslu-5-2022:p17", "perbawaslu-5-2022:p18", "perbawaslu-5-2022:p20"],
+          "clauseIds": [
+            "perbawaslu-5-2022:p15",
+            "perbawaslu-5-2022:p17",
+            "perbawaslu-5-2022:p18",
+            "perbawaslu-5-2022:p20"
+          ],
           "linkedFlashcardId": "fc-d03-u01-01"
         },
         {
@@ -207,10 +422,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Berdasarkan perubahan Pasal 19 ayat (5) melalui Perbawaslu No. 2 Tahun 2024, dengan cara apa saja pembinaan pengawasan berjenjang dilakukan oleh Bawaslu hingga Panwaslu Kecamatan?",
           "options": [
-            { "key": "A", "text": "Melalui supervisi, koordinasi, monitoring, dan asistensi." },
-            { "key": "B", "text": "Hanya melalui pengambilalihan paksa seluruh kewenangan teknis penyelenggaraan dari KPU." },
-            { "key": "C", "text": "Melalui sidang ajudikasi tertutup dan pengenaan sanksi pidana langsung kepada PPK." },
-            { "key": "D", "text": "Hanya melalui pengumpulan laporan tahunan setelah seluruh tahapan Pemilu selesai." }
+            {
+              "key": "A",
+              "text": "Melalui supervisi, koordinasi, monitoring, dan asistensi."
+            },
+            {
+              "key": "B",
+              "text": "Hanya melalui pengambilalihan paksa seluruh kewenangan teknis penyelenggaraan dari KPU."
+            },
+            {
+              "key": "C",
+              "text": "Melalui sidang ajudikasi tertutup dan pengenaan sanksi pidana langsung kepada PPK."
+            },
+            {
+              "key": "D",
+              "text": "Hanya melalui pengumpulan laporan tahunan setelah seluruh tahapan Pemilu selesai."
+            }
           ],
           "correctKey": "A",
           "optionFeedback": {
@@ -219,7 +446,10 @@
             "D": "Monitoring, supervisi, dan asistensi berjalan aktif sepanjang tahapan agar kendala lapangan segera teratasi."
           },
           "explanation": "Perubahan Pasal 19 ayat (5) dalam Perbawaslu 2/2024 menetapkan 4 cara pembinaan pengawasan: [[term:supervisi, koordinasi, monitoring, dan asistensi]].",
-          "clauseIds": ["perbawaslu-2-2024:pi", "perbawaslu-5-2022:p19"],
+          "clauseIds": [
+            "perbawaslu-2-2024:pi",
+            "perbawaslu-5-2022:p19"
+          ],
           "linkedFlashcardId": "fc-d03-u01-04"
         },
         {
@@ -230,10 +460,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Kelompok pemantau Pemilu masyarakat menyerahkan catatan hasil pengawasan partisipatif mengenai dugaan kekeliruan jadwal kampanye di dua desa. Bagaimana tindak lanjut yang tepat menurut Pasal 22 Perbawaslu 5/2022 sebelum catatan itu menjadi kesimpulan resmi pengawasan?",
           "options": [
-            { "key": "A", "text": "Langsung menjadikannya putusan sanksi administratif tanpa memeriksa ulang fakta di lokasi." },
-            { "key": "B", "text": "Menggunakan hasil pengawasan partisipatif tersebut sebagai bahan informasi awal untuk dilakukan pengawasan langsung atau penelusuran sebelum dituangkan dalam Form A." },
-            { "key": "C", "text": "Menolak seluruh laporan pemantau karena hanya catatan dari ASN sekretariat yang sah dipakai." },
-            { "key": "D", "text": "Mengunggah seluruh nama pemantau dan pihak terlapor ke media sosial sebagai putusan final." }
+            {
+              "key": "A",
+              "text": "Langsung menjadikannya putusan sanksi administratif tanpa memeriksa ulang fakta di lokasi."
+            },
+            {
+              "key": "B",
+              "text": "Menggunakan hasil pengawasan partisipatif tersebut sebagai bahan informasi awal untuk dilakukan pengawasan langsung atau penelusuran sebelum dituangkan dalam Form A."
+            },
+            {
+              "key": "C",
+              "text": "Menolak seluruh laporan pemantau karena hanya catatan dari ASN sekretariat yang sah dipakai."
+            },
+            {
+              "key": "D",
+              "text": "Mengunggah seluruh nama pemantau dan pihak terlapor ke media sosial sebagai putusan final."
+            }
           ],
           "correctKey": "B",
           "optionFeedback": {
@@ -242,7 +484,10 @@
             "D": "Informasi awal harus diverifikasi dulu sesuai prosedur pengawasan, tidak dipublikasikan sebagai putusan final."
           },
           "explanation": "Pasal 22 Perbawaslu 5/2022 melibatkan partisipasi masyarakat melalui koordinasi pemantau dan [[term:penggunaan hasil pengawasan partisipatif]] sebagai bahan informasi yang diverifikasi.",
-          "clauseIds": ["perbawaslu-5-2022:p22", "perbawaslu-5-2022:p18"],
+          "clauseIds": [
+            "perbawaslu-5-2022:p22",
+            "perbawaslu-5-2022:p18"
+          ],
           "linkedFlashcardId": "fc-d03-u01-05"
         }
       ],
@@ -257,7 +502,12 @@
           "isFictionalized": true,
           "relatedChecklistId": "form-a-pengawasan",
           "entryNodeId": "node-1",
-          "clauseIds": ["perbawaslu-5-2022:p15", "perbawaslu-5-2022:p17", "perbawaslu-5-2022:p18", "perbawaslu-5-2022:p20"],
+          "clauseIds": [
+            "perbawaslu-5-2022:p15",
+            "perbawaslu-5-2022:p17",
+            "perbawaslu-5-2022:p18",
+            "perbawaslu-5-2022:p20"
+          ],
           "nodes": {
             "node-1": {
               "stepNumber": 1,
@@ -277,7 +527,10 @@
                   "isSopCompliant": true,
                   "consequenceText": "Tim lapangan memiliki legitimasi tugas yang sah dan format pencatatan seragam saat rapat pleno berlangsung.",
                   "sopFeedback": "Tepat. Sesuai Pasal 17 dan Pasal 18 ayat (1) Perbawaslu 5/2022 serta tugas PKPP Ahli Pertama menyiapkan bahan.",
-                  "clauseIds": ["perbawaslu-5-2022:p17", "perbawaslu-5-2022:p18"],
+                  "clauseIds": [
+                    "perbawaslu-5-2022:p17",
+                    "perbawaslu-5-2022:p18"
+                  ],
                   "nextNodeId": "node-2"
                 },
                 {
@@ -286,7 +539,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Tim berisiko dipersoalkan keabsahan mandatnya saat meminta salinan berita acara dan data pencermatan tidak terstruktur.",
                   "sopFeedback": "Kurang tepat. Pasal 17 ayat (1) mewajibkan pengawas dilengkapi surat tugas, tanda pengenal, dan alat perlengkapan Pengawasan.",
-                  "clauseIds": ["perbawaslu-5-2022:p17"],
+                  "clauseIds": [
+                    "perbawaslu-5-2022:p17"
+                  ],
                   "nextNodeId": "node-2"
                 }
               ]
@@ -301,7 +556,10 @@
                   "isSopCompliant": true,
                   "consequenceText": "Seluruh aktivitas pengawasan dan respons perbaikan tercatat akuntabel dalam Form A dan siap direkap ke laporan periodik.",
                   "sopFeedback": "Tepat. Pasal 18 ayat (1) mewajibkan setiap kegiatan pengawasan dituangkan dalam Form A dan dilaporkan berjenjang sesuai Pasal 20.",
-                  "clauseIds": ["perbawaslu-5-2022:p18", "perbawaslu-5-2022:p20"],
+                  "clauseIds": [
+                    "perbawaslu-5-2022:p18",
+                    "perbawaslu-5-2022:p20"
+                  ],
                   "nextNodeId": null
                 },
                 {
@@ -310,7 +568,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Tidak ada bukti tertulis hasil pengawasan di lokasi, sehingga data capaian pencegahan hilang saat menyusun laporan periodik.",
                   "sopFeedback": "Keliru. Setiap kegiatan pengawasan wajib dituangkan dalam Formulir Model A baik ada maupun tidak ada dugaan pelanggaran.",
-                  "clauseIds": ["perbawaslu-5-2022:p18"],
+                  "clauseIds": [
+                    "perbawaslu-5-2022:p18"
+                  ],
                   "nextNodeId": null
                 }
               ]
@@ -327,7 +587,9 @@
           "frontPrompt": "Apa 3 unsur perencanaan pengawasan menurut Pasal 15 ayat (2) Perbawaslu 5/2022?",
           "backHighlight": "Kalender, alat kerja, regulasi/juknis",
           "backContext": "Meliputi kalender Pengawasan, kebutuhan alat kerja, dan peraturan/pedoman teknis Pengawasan Pemilu.",
-          "clauseIds": ["perbawaslu-5-2022:p15"]
+          "clauseIds": [
+            "perbawaslu-5-2022:p15"
+          ]
         },
         {
           "id": "fc-d03-u01-02",
@@ -337,7 +599,9 @@
           "frontPrompt": "Perlengkapan apa yang wajib dibawa pengawas saat melakukan pengawasan langsung menurut Pasal 17?",
           "backHighlight": "Surat tugas, ID, panduan, alat kerja, dokumentasi",
           "backContext": "Surat tugas dan tanda pengenal ditambah alat perlengkapan berupa panduan, alat kerja, dan alat dokumentasi.",
-          "clauseIds": ["perbawaslu-5-2022:p17"]
+          "clauseIds": [
+            "perbawaslu-5-2022:p17"
+          ]
         },
         {
           "id": "fc-d03-u01-03",
@@ -347,7 +611,9 @@
           "frontPrompt": "Apa dua bentuk tindak lanjut bila hasil pengawasan (Form A) menunjukkan dugaan pelanggaran menurut Pasal 18 ayat (2)?",
           "backHighlight": "Saran perbaikan atau pencatatan Temuan",
           "backContext": "Saran perbaikan untuk kesalahan administratif, atau pencatatan sebagai Temuan dugaan pelanggaran.",
-          "clauseIds": ["perbawaslu-5-2022:p18"]
+          "clauseIds": [
+            "perbawaslu-5-2022:p18"
+          ]
         },
         {
           "id": "fc-d03-u01-04",
@@ -357,7 +623,10 @@
           "frontPrompt": "Apa 4 cara pembinaan pengawasan berjenjang menurut perubahan Pasal 19 ayat (5) di Perbawaslu 2/2024?",
           "backHighlight": "Supervisi, koordinasi, monitoring, asistensi",
           "backContext": "Selain itu, Perbawaslu 2/2024 memperluas pengawasan LN meliputi TPSLN, kotak suara keliling, dan pos.",
-          "clauseIds": ["perbawaslu-2-2024:pi", "perbawaslu-5-2022:p19"]
+          "clauseIds": [
+            "perbawaslu-2-2024:pi",
+            "perbawaslu-5-2022:p19"
+          ]
         },
         {
           "id": "fc-d03-u01-05",
@@ -367,7 +636,9 @@
           "frontPrompt": "Bagaimana pengawas Pemilu melibatkan partisipasi pihak terkait dalam pengawasan menurut Pasal 22 Perbawaslu 5/2022?",
           "backHighlight": "Koordinasi instansi, pemantau, & hasil partisipatif",
           "backContext": "Hasil pengawasan partisipatif masyarakat dipakai sebagai bahan informasi yang diverifikasi sebelum dituangkan ke Form A.",
-          "clauseIds": ["perbawaslu-5-2022:p22"]
+          "clauseIds": [
+            "perbawaslu-5-2022:p22"
+          ]
         }
       ]
     }
@@ -376,7 +647,13 @@
     "id": "check-d03",
     "domainId": "d03-pencegahan-pengawasan",
     "passScorePercent": 80,
-    "questionIds": ["q-d03-u01-01", "q-d03-u01-02", "q-d03-u01-03", "q-d03-u01-04", "q-d03-u01-05"],
+    "questionIds": [
+      "q-d03-u01-01",
+      "q-d03-u01-02",
+      "q-d03-u01-03",
+      "q-d03-u01-04",
+      "q-d03-u01-05"
+    ],
     "caseScenarioId": "case-d03-u01-01"
   }
 }

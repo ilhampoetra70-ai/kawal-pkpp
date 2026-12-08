@@ -124,6 +124,38 @@ def main() -> None:
                 for cid in sec.get("verbatimClauseIds", []):
                     check_clause_ref(cid, f"domains/{fname} ({uid}/{sid}).verbatimClauseIds")
 
+                allowed_visual_kinds = {
+                    "key_metrics": "items",
+                    "hierarchy": "groups",
+                    "timeline": "steps",
+                    "decision_branch": "branches",
+                    "comparison": "panels",
+                    "bullet_list": "items",
+                }
+                for vb_idx, vb in enumerate(sec.get("visualBlocks", []), 1):
+                    vkind = vb.get("kind")
+                    if vkind not in allowed_visual_kinds:
+                        errors.append(
+                            f"domains/{fname} ({uid}/{sid}/visual#{vb_idx}): kind visual tidak dikenal -> '{vkind}'"
+                        )
+                        continue
+                    if not isinstance(vb.get("caption"), str) or not vb["caption"].strip():
+                        errors.append(
+                            f"domains/{fname} ({uid}/{sid}/visual#{vb_idx}): caption visual wajib diisi"
+                        )
+                    req_field = allowed_visual_kinds[vkind]
+                    arr = vb.get(req_field)
+                    if not isinstance(arr, list) or len(arr) == 0:
+                        errors.append(
+                            f"domains/{fname} ({uid}/{sid}/visual#{vb_idx}): field '{req_field}' wajib berupa array tidak kosong"
+                        )
+                    if vkind == "decision_branch" and (
+                        not isinstance(vb.get("trigger"), str) or not vb["trigger"].strip()
+                    ):
+                        errors.append(
+                            f"domains/{fname} ({uid}/{sid}/visual#{vb_idx}): decision_branch wajib punya trigger"
+                        )
+
             for q in unit.get("quizQuestions", []):
                 qid = q.get("id", "<q>")
                 all_question_ids.add(qid)

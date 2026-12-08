@@ -163,6 +163,101 @@ export interface DeepDiveLecture {
   sections: DeepDiveSection[];
 }
 
+export type VisualBlockTone = "neutral" | "brass" | "success" | "danger";
+
+export interface KeyMetricsVisualBlock {
+  kind: "key_metrics";
+  afterParagraph?: number;
+  caption: string;
+  items: Array<{
+    value: string;
+    label: string;
+    tone?: VisualBlockTone;
+  }>;
+}
+
+export interface HierarchyNode {
+  title: string;
+  subtitle?: string;
+  badge?: string;
+  highlight?: boolean;
+  siblings?: Array<{
+    title: string;
+    subtitle?: string;
+  }>;
+}
+
+export interface HierarchyVisualBlock {
+  kind: "hierarchy";
+  afterParagraph?: number;
+  caption: string;
+  groups: Array<{
+    groupLabel?: string;
+    style?: "solid" | "dashed";
+    nodes: HierarchyNode[];
+  }>;
+}
+
+export interface TimelineVisualBlock {
+  kind: "timeline";
+  afterParagraph?: number;
+  caption: string;
+  steps: Array<{
+    step: string;
+    title: string;
+    detail: string;
+    badge?: string;
+    tone?: VisualBlockTone;
+  }>;
+}
+
+export interface DecisionBranchVisualBlock {
+  kind: "decision_branch";
+  afterParagraph?: number;
+  caption: string;
+  trigger: string;
+  triggerSublabel?: string;
+  branches: Array<{
+    condition: string;
+    target: string;
+    detail: string;
+    tone?: VisualBlockTone;
+  }>;
+}
+
+export interface ComparisonVisualBlock {
+  kind: "comparison";
+  afterParagraph?: number;
+  caption: string;
+  panels: Array<{
+    title: string;
+    subtitle?: string;
+    tone?: VisualBlockTone;
+    items: string[];
+  }>;
+}
+
+export interface BulletListVisualBlock {
+  kind: "bullet_list";
+  afterParagraph?: number;
+  caption: string;
+  layout?: "list" | "grid";
+  items: Array<{
+    code?: string;
+    label: string;
+    detail: string;
+    tone?: VisualBlockTone;
+  }>;
+}
+
+export type DeepDiveVisualBlock =
+  | KeyMetricsVisualBlock
+  | HierarchyVisualBlock
+  | TimelineVisualBlock
+  | DecisionBranchVisualBlock
+  | ComparisonVisualBlock
+  | BulletListVisualBlock;
+
 export interface DeepDiveSection {
   id: string;
   order: number;
@@ -170,6 +265,8 @@ export interface DeepDiveSection {
   heading: string;
   /** Paragraf padat bergaya STE100 teknis dengan token penekanan semantik */
   paragraphs: SemanticMarkedText[];
+  /** Blok visual editorial terstruktur (diagram hierarki, alur waktu, perbandingan, poin) */
+  visualBlocks?: DeepDiveVisualBlock[];
   /** Rujukan pasal asli yang ditampilkan di kotak "Bunyi Pasal Asli" */
   verbatimClauseIds: string[];
   /** Perbandingan terstruktur opsional, mis. Ahli Pertama vs Ahli Muda */

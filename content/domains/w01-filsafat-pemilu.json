@@ -5,7 +5,10 @@
   "shortSubtitle": "Keadilan bermartabat, Peraturan DKPP 2/2017, hakikat pelanggaran, dan moralitas hak pilih.",
   "stage": "pengayaan",
   "workContext": "wawasan",
-  "targetRanks": ["ahli_pertama", "ahli_muda"],
+  "targetRanks": [
+    "ahli_pertama",
+    "ahli_muda"
+  ],
   "isCoreForRank": false,
   "prerequisiteDomainIds": [],
   "order": 99,
@@ -41,7 +44,10 @@
         "id": "dd-w01-u01",
         "title": "Filsafat Pemilu Bermartabat sebagai Jangkar Pengawasan",
         "workplaceTrigger": "Setiap hari Anda mengolah matriks kerawanan, memeriksa berkas tahapan, dan menyiapkan bahan laporan pengawasan. Jika kerja teknis itu terputus dari makna filosofis kedaulatan rakyat, pengawasan mudah berubah menjadi rutinitas stempel kertas yang buta terhadap keadilan pemilih.",
-        "legalCascadeOrder": ["literatur_pemilu", "uu_pemilu"],
+        "legalCascadeOrder": [
+          "literatur_pemilu",
+          "uu_pemilu"
+        ],
         "sections": [
           {
             "id": "sec-1-ontologi-demokrasi",
@@ -64,7 +70,40 @@
               "Ciri bebas dalam filsafat hukum berarti melepaskan diri dari prasangka golongan, SARA, maupun kepentingan pribadi agar keputusan tunduk pada [[term:dikte hukum]] demi kepentingan umum.",
               "Perubahan cara teknis Pemilu (misalnya digitalisasi rekapitulasi atau metode pemungutan suara di masa depan) tidak mengubah misi utamanya: menjaga peralihan kekuasaan secara damai dan bermartabat."
             ],
-            "criticalPerspective": "Filsafat hukum adalah pisau analisis untuk membaca tujuan di balik pasal, bukan sumber kewenangan hukum yang berdiri sendiri. Dalam praktik penegakan hukum Pemilu oleh Bawaslu, pertimbangan filosofis membantu menafsirkan roh undang-undang, tetapi keputusan konkret tetap wajib bertumpu pada teks norma hukum positif yang berlaku."
+            "criticalPerspective": "Filsafat hukum adalah pisau analisis untuk membaca tujuan di balik pasal, bukan sumber kewenangan hukum yang berdiri sendiri. Dalam praktik penegakan hukum Pemilu oleh Bawaslu, pertimbangan filosofis membantu menafsirkan roh undang-undang, tetapi keputusan konkret tetap wajib bertumpu pada teks norma hukum positif yang berlaku.",
+            "visualBlocks": [
+              {
+                "kind": "timeline",
+                "afterParagraph": 2,
+                "caption": "Dari Kedaulatan Rakyat Menuju Demokrasi Perwakilan · Bab I",
+                "steps": [
+                  {
+                    "step": "1",
+                    "title": "Filsafat Sebagai Jangkar Hukum Pemilu",
+                    "detail": "Berpikir radikal (radix), koheren, sistematik, komprehensif, bebas sekat primordial, & bertanggung jawab hukum.",
+                    "tone": "brass"
+                  },
+                  {
+                    "step": "2",
+                    "title": "Kedaulatan Rakyat Sebagai Pemegang Kuasa",
+                    "detail": "Kekuasaan tertinggi berada di tangan rakyat di bawah hukum.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "step": "3",
+                    "title": "Demokrasi Perwakilan Modern",
+                    "detail": "Karena jumlah penduduk & wilayah luas mustahil musyawarah langsung tiap soal, mandat didelegasikan lewat Pemilu.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "step": "4",
+                    "title": "Kemurnian Mandat Diukur Setiap Tahapan",
+                    "detail": "Validitas delegasi kuasa bergantung langsung pada integritas pendataan pemilih hingga rekapitulasi.",
+                    "tone": "success"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-2-pancasila-asas-tujuan",
@@ -109,7 +148,73 @@
               "Lima tujuan pengaturan UU Pemilu dalam Pasal 4 mencakup: penguatan ketatanegaraan demokratis, Pemilu yang adil dan berintegritas, konsistensi sistem Pemilu, kepastian hukum tanpa duplikasi, serta efektivitas dan efisiensi.",
               "Kesempatan yang sama bagi penyandang disabilitas dalam Penjelasan Pasal 5 mencakup penyediaan peluang dan akses di seluruh aspek kepemiluan."
             ],
-            "criticalPerspective": "Teori Keadilan Bermartabat merupakan konstruksi doktrinal orisinal Prof. Teguh Prasetyo yang bertumpu pada Pancasila sebagai Volksgeist. Di ruang akademik dan praktik ketatanegaraan Indonesia, terdapat pula kerangka lain seperti konsep keadilan elektoral (electoral justice) dan positivisme konstitusional Mahkamah Konstitusi; keduanya sama-sama menempatkan Pasal 2–5 UU 7/2017 serta Pasal 22E UUD 1945 sebagai hukum positif yang mengikat."
+            "criticalPerspective": "Teori Keadilan Bermartabat merupakan konstruksi doktrinal orisinal Prof. Teguh Prasetyo yang bertumpu pada Pancasila sebagai Volksgeist. Di ruang akademik dan praktik ketatanegaraan Indonesia, terdapat pula kerangka lain seperti konsep keadilan elektoral (electoral justice) dan positivisme konstitusional Mahkamah Konstitusi; keduanya sama-sama menempatkan Pasal 2–5 UU 7/2017 serta Pasal 22E UUD 1945 sebagai hukum positif yang mengikat.",
+            "visualBlocks": [
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 2,
+                "caption": "Enam Asas Penyelenggaraan Pemilu (LUBER JURDIL) · Pasal 2 UU Pemilu",
+                "layout": "grid",
+                "items": [
+                  {
+                    "code": "L",
+                    "label": "Langsung",
+                    "detail": "Pemilih memberi suara tanpa perantara.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "U",
+                    "label": "Umum",
+                    "detail": "Terbuka merata bagi seluruh warga memenuhi syarat tanpa diskriminasi.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "B",
+                    "label": "Bebas",
+                    "detail": "Memilih sesuai hati nurani tanpa paksaan atau intimidasi.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "R",
+                    "label": "Rahasia",
+                    "detail": "Pilihan pemilih dijamin tidak diketahui pihak mana pun.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "J",
+                    "label": "Jujur",
+                    "detail": "Seluruh pihak bertindak lurus mengikuti aturan tanpa kecurangan.",
+                    "tone": "brass"
+                  },
+                  {
+                    "code": "A",
+                    "label": "Adil",
+                    "detail": "Perlakuan setara termasuk akses penuh bagi penyandang disabilitas (Ps. 3 & 5).",
+                    "tone": "success"
+                  }
+                ]
+              },
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 3,
+                "caption": "Postulat Filosofis Pancasila & Keadilan Bermartabat · Bab II",
+                "layout": "list",
+                "items": [
+                  {
+                    "code": "Volksgeist",
+                    "label": "Pancasila & Rahmat Tuhan YME",
+                    "detail": "Konsiderans dan batang tubuh UU Pemilu dibaca sebagai satu sistem nilai yang berpijak pada cita-cita nasional UUD 1945.",
+                    "tone": "brass"
+                  },
+                  {
+                    "code": "Kaidah",
+                    "label": "In Claris Non Interpretatio & Nguwongke Uwong",
+                    "detail": "Ketentuan yang jelas tidak boleh diplintir; akses pemilih disabilitas adalah memanusiakan manusia, bukan belas kasihan.",
+                    "tone": "success"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-3-kesatuan-fungsi",
@@ -149,7 +254,40 @@
               "Sifat hierarkis pengawasan Pemilu menuntut sinkronisasi pelaporan dari Pengawas TPS, Panwaslu Kelurahan/Desa, Panwaslu Kecamatan, hingga Bawaslu RI.",
               "Kerja sama antarpenyelenggara berarti menjaga komunikasi kelembagaan yang terbuka tanpa mencampuri kemandirian putusan lembaga lain."
             ],
-            "criticalPerspective": "Istilah satu kesatuan fungsi sering disalahpahami seolah tiga lembaga penyelenggara boleh saling menutup kekurangan atau mencampuri teknis kerja satu sama lain. Secara hukum positif, kesatuan fungsi justru menuntut batas kewenangan yang tegas: Bawaslu tidak boleh mengambil alih kewenangan teknis KPU, dan DKPP tidak mengadili hasil perolehan suara maupun membubarkan objek sengketa proses secara langsung."
+            "criticalPerspective": "Istilah satu kesatuan fungsi sering disalahpahami seolah tiga lembaga penyelenggara boleh saling menutup kekurangan atau mencampuri teknis kerja satu sama lain. Secara hukum positif, kesatuan fungsi justru menuntut batas kewenangan yang tegas: Bawaslu tidak boleh mengambil alih kewenangan teknis KPU, dan DKPP tidak mengadili hasil perolehan suara maupun membubarkan objek sengketa proses secara langsung.",
+            "visualBlocks": [
+              {
+                "kind": "comparison",
+                "afterParagraph": 2,
+                "caption": "Satu Kesatuan Fungsi Penyelenggara Pemilu · Bab IV–V & UU Pemilu",
+                "panels": [
+                  {
+                    "title": "KPU — Fungsi Pelayanan Teknis",
+                    "tone": "neutral",
+                    "items": [
+                      "Memfasilitasi seluruh tahapan teknis penyelenggaraan Pemilu",
+                      "Menjamin hak pilih warga terlayani tertib dari daftar pemilih hingga pemungutan suara"
+                    ]
+                  },
+                  {
+                    "title": "Bawaslu — Fungsi Pengawasan & Penyeimbang",
+                    "tone": "success",
+                    "items": [
+                      "Mengawasi hierarkis dari pusat hingga Pengawas TPS",
+                      "Mencegah penyimpangan serta memutus pelanggaran & sengketa proses"
+                    ]
+                  },
+                  {
+                    "title": "DKPP — Fungsi Penegakan & Pemurnian Etik",
+                    "tone": "brass",
+                    "items": [
+                      "Mengawal nilai dasar integritas perilaku seluruh penyelenggara Pemilu",
+                      "Menjaga kehormatan mandat konstitusional ketiga lembaga"
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -316,7 +454,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Potensi terhalangnya hak pilih warga disabilitas luput dari pengawasan preventif hingga berisiko memicu masalah pada hari pemungutan suara.",
                   "sopFeedback": "Kurang tepat. Memisahkan keabsahan DPT dari hakikat aksesibilitas TPS adalah cara pandang formalistis yang gagal melindungi pemilih.",
-                  "clauseIds": ["dkpp-filsafat-2018:bab2-adil-disabilitas"],
+                  "clauseIds": [
+                    "dkpp-filsafat-2018:bab2-adil-disabilitas"
+                  ],
                   "nextNodeId": "node-2b"
                 }
               ]
@@ -344,7 +484,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Tindakan melampaui kewenangan itu memicu konflik kelembagaan dan berpotensi menimbulkan persoalan keabsahan penetapan TPS.",
                   "sopFeedback": "Keliru. Satu kesatuan fungsi menuntut penghormatan batas mandat hukum: Bawaslu mengawasi dan memberi saran perbaikan, sedangkan penetapan TPS adalah wewenang KPU.",
-                  "clauseIds": ["dkpp-filsafat-2018:bab4-bawaslu-kesatuan"],
+                  "clauseIds": [
+                    "dkpp-filsafat-2018:bab4-bawaslu-kesatuan"
+                  ],
                   "nextNodeId": null
                 }
               ]
@@ -371,7 +513,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Keluhan diabaikan saat pencegahan masih mungkin dilakukan, sehingga hambatan fisik benar-benar menghalangi pemilih pada hari H.",
                   "sopFeedback": "Keliru. Menjadikan prosedur internal alasan pembiaran atas hambatan hak pilih bertentangan dengan asas adil dan tujuan pengawasan.",
-                  "clauseIds": ["dkpp-filsafat-2018:bab2-adil-disabilitas"],
+                  "clauseIds": [
+                    "dkpp-filsafat-2018:bab2-adil-disabilitas"
+                  ],
                   "nextNodeId": null
                 }
               ]
@@ -388,7 +532,9 @@
           "frontPrompt": "Apa makna ciri berpikir radikal (radix) dalam Filsafat Hukum Pemilu menurut Bab I?",
           "backHighlight": "Menelusuri persoalan sampai ke akar dan hakikatnya",
           "backContext": "Tidak berhenti pada formalitas teks atau gejala luar, tetapi memeriksa tujuan keadilan serta kedaulatan rakyat.",
-          "clauseIds": ["dkpp-filsafat-2018:bab1-ciri-filsafat"]
+          "clauseIds": [
+            "dkpp-filsafat-2018:bab1-ciri-filsafat"
+          ]
         },
         {
           "id": "w01-fc-02",
@@ -398,7 +544,9 @@
           "frontPrompt": "Bagaimana Teori Keadilan Bermartabat membaca prinsip adil Pasal 3 bersama Pasal 5 UU Pemilu?",
           "backHighlight": "Memanusiakan manusia (nguwongke uwong)",
           "backContext": "Menyediakan akses dan kesempatan sama bagi penyandang disabilitas sebagai pemilih, calon, maupun penyelenggara.",
-          "clauseIds": ["dkpp-filsafat-2018:bab2-adil-disabilitas"]
+          "clauseIds": [
+            "dkpp-filsafat-2018:bab2-adil-disabilitas"
+          ]
         },
         {
           "id": "w01-fc-03",
@@ -408,7 +556,9 @@
           "frontPrompt": "Apa pembagian titik berat filosofis KPU, Bawaslu, dan DKPP dalam satu kesatuan fungsi?",
           "backHighlight": "Pelayanan (KPU), pengawasan (Bawaslu), pemurnian etik (DKPP)",
           "backContext": "Ketiganya saling menjaga tanpa mencampuri batas kewenangan hukum masing-masing lembaga.",
-          "clauseIds": ["dkpp-filsafat-2018:bab4-bawaslu-kesatuan"]
+          "clauseIds": [
+            "dkpp-filsafat-2018:bab4-bawaslu-kesatuan"
+          ]
         }
       ]
     },
@@ -428,7 +578,11 @@
         "id": "dd-w01-u02",
         "title": "Etika Menurut Hukum, 13 Prinsip Kode Etik & Dilema Perilaku Sekretariat",
         "workplaceTrigger": "Sebagai ASN Pejabat Fungsional PKPP di Kesekretariatan Bawaslu, Anda berinteraksi harian dengan berkas perkara, data pengawasan yang belum final, pihak luar kantor, hingga tekanan waktu tahapan. Aturan etik mana yang mengikat Anda secara hukum dan bagaimana menimbang saat dua prinsip tampak berbenturan?",
-        "legalCascadeOrder": ["uu_pemilu", "peraturan_dkpp", "literatur_pemilu"],
+        "legalCascadeOrder": [
+          "uu_pemilu",
+          "peraturan_dkpp",
+          "literatur_pemilu"
+        ],
         "sections": [
           {
             "id": "sec-1-keterikatan-13-prinsip",
@@ -469,7 +623,77 @@
               "Subjek kode etik meliputi penyelenggara Pemilu (termasuk KIP Aceh dan KIP Kab/Kota, PPLN/KPPSLN, Panwaslu LN) serta jajaran [[term:sekretariat KPU dan Bawaslu]].",
               "Penegakan disiplin pegawai sekretariat tetap mengikuti peraturan perundang-undangan kepegawaian ASN, bukan disidangkan sebagai teradu komisioner di majelis DKPP kecuali diatur lain oleh undang-undang."
             ],
-            "criticalPerspective": "Verifikasi atas naskah primer Peraturan DKPP No. 2 Tahun 2017 menunjukkan dua koreksi penting terhadap uraian sekunder di buku Filsafat Pemilu: pertama, pada hal. 160 buku daftar bernomor hanya menyebut 8 butir profesionalitas (butir profesional baru disebut di paragraf hal. 161), padahal Pasal 6 ayat (3) Peraturan DKPP memuat lengkap 9 prinsip; kedua, catatan kaki hal. 159 buku hanya menyinggung sekretariat KPU, padahal Pasal 5 ayat (2) dan ayat (3) mengatur keterikatan serta penegakan hukum ASN bagi jajaran sekretariat KPU maupun Bawaslu."
+            "criticalPerspective": "Verifikasi atas naskah primer Peraturan DKPP No. 2 Tahun 2017 menunjukkan dua koreksi penting terhadap uraian sekunder di buku Filsafat Pemilu: pertama, pada hal. 160 buku daftar bernomor hanya menyebut 8 butir profesionalitas (butir profesional baru disebut di paragraf hal. 161), padahal Pasal 6 ayat (3) Peraturan DKPP memuat lengkap 9 prinsip; kedua, catatan kaki hal. 159 buku hanya menyinggung sekretariat KPU, padahal Pasal 5 ayat (2) dan ayat (3) mengatur keterikatan serta penegakan hukum ASN bagi jajaran sekretariat KPU maupun Bawaslu.",
+            "visualBlocks": [
+              {
+                "kind": "key_metrics",
+                "afterParagraph": 0,
+                "caption": "Arsitektur Norma Peraturan DKPP No. 2 Tahun 2017",
+                "items": [
+                  {
+                    "value": "13 Prinsip",
+                    "label": "Pasal 6 kode etik",
+                    "tone": "brass"
+                  },
+                  {
+                    "value": "4 Integritas",
+                    "label": "Jujur–Akuntabel",
+                    "tone": "success"
+                  },
+                  {
+                    "value": "9 Profesi",
+                    "label": "Kepastian–Kep. Umum",
+                    "tone": "neutral"
+                  }
+                ]
+              },
+              {
+                "kind": "comparison",
+                "afterParagraph": 2,
+                "caption": "13 Prinsip Penyelenggara Pemilu · Pasal 6 Peraturan DKPP 2/2017",
+                "panels": [
+                  {
+                    "title": "4 Prinsip Integritas · Pasal 6 ayat (2)",
+                    "tone": "success",
+                    "items": [
+                      "Jujur — semata-mata demi Pemilu tanpa kepentingan pribadi/golongan",
+                      "Mandiri — bebas dan menolak campur tangan pihak berkepentingan",
+                      "Adil — menempatkan segala sesuatu sesuai hak dan kewajibannya",
+                      "Akuntabel — penuh tanggung jawab sesuai peraturan perundang-undangan"
+                    ]
+                  },
+                  {
+                    "title": "9 Prinsip Profesionalitas · Pasal 6 ayat (3)",
+                    "tone": "brass",
+                    "items": [
+                      "Berkepastian hukum, Aksesibilitas, & Tertib (a–c)",
+                      "Terbuka, Proporsional, & Profesional (d–f)",
+                      "Efektif, Efisien, & Kepentingan Umum (g–i)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "decision_branch",
+                "afterParagraph": 1,
+                "caption": "Jalur Penegakan Kode Etik · Pasal 5 ayat (2)–(3)",
+                "trigger": "Dugaan Pelanggaran Kode Etik di Lingkungan KPU / Bawaslu",
+                "branches": [
+                  {
+                    "condition": "Komisioner / Pengawas",
+                    "target": "Sidang DKPP RI (Pasal 22)",
+                    "detail": "Sanksi teguran tertulis, pemberhentian sementara, hingga pemberhentian tetap.",
+                    "tone": "brass"
+                  },
+                  {
+                    "condition": "Sekretariat (PNS / PKPP)",
+                    "target": "Penegakan Disiplin ASN",
+                    "detail": "Terikat substansi kode etik (Ps. 5 ayat 2), namun ditindak menurut hukum Aparatur Sipil Negara (Ps. 5 ayat 3).",
+                    "tone": "neutral"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-2-pedoman-perilaku-netralitas",
@@ -493,7 +717,35 @@
               "Pengecualian penghasilan bagi penyelenggara dalam Pasal 8 huruf h hanya berasal dari sumber APBN/APBD sesuai ketentuan peraturan perundang-undangan.",
               "Pasal 14 huruf d mewajibkan menjaga rahasia yang dipercayakan, termasuk hasil rapat tertutup hingga batas waktu atau dinyatakan terbuka sesuai hukum."
             ],
-            "criticalPerspective": "Dalam etika jabatan publik modern, standar kehormatan sering lebih ketat daripada pembuktian tindak pidana korupsi. Hukum pidana menuntut pembuktian niat jahat dan transaksi materiil, sedangkan Pasal 8 huruf l Peraturan DKPP cukup menilai apakah suatu pertemuan menimbulkan kesan pemihakan di mata publik (appearance of impropriety)."
+            "criticalPerspective": "Dalam etika jabatan publik modern, standar kehormatan sering lebih ketat daripada pembuktian tindak pidana korupsi. Hukum pidana menuntut pembuktian niat jahat dan transaksi materiil, sedangkan Pasal 8 huruf l Peraturan DKPP cukup menilai apakah suatu pertemuan menimbulkan kesan pemihakan di mata publik (appearance of impropriety).",
+            "visualBlocks": [
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 2,
+                "caption": "Pilar Pedoman Perilaku Etik di Meja Kerja · Bab III Peraturan DKPP 2/2017",
+                "layout": "list",
+                "items": [
+                  {
+                    "code": "Ps. 8",
+                    "label": "12 Ukuran Prinsip Mandiri",
+                    "detail": "Netral terhadap semua peserta, tidak ikut memutus perkara menyangkut diri/keluarga, dan hindari pertemuan informal berpotensi kesan pemihakan (huruf k–l).",
+                    "tone": "danger"
+                  },
+                  {
+                    "code": "Ps. 14",
+                    "label": "Prinsip Proporsional",
+                    "detail": "Menjaga batas relasi pribadi dengan relawan/tim sukses serta menjaga rahasia rapat tertutup.",
+                    "tone": "brass"
+                  },
+                  {
+                    "code": "Ps. 11 & 16",
+                    "label": "Rule of Ethics According to the Law & Akuntabel",
+                    "detail": "Ukuran benar-salah etik berpijak pada yurisdiksi hukum positif, disertai kewajiban menjelaskan koreksi jika ada penyimpangan.",
+                    "tone": "success"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-3-benturan-prinsip-etik",
@@ -517,7 +769,30 @@
               "Prinsip adil dalam Pasal 10 mewajibkan penyelenggara menjamin kesempatan yang sama bagi pelapor dan terlapor serta menyampaikan dugaan secermat mungkin sebelum putusan diterbitkan.",
               "Membocorkan draf hasil kajian awal sebelum pleno resmi pimpinan tidak hanya melanggar Pasal 14 huruf d, tetapi juga mengancam asas praduga netralitas dalam pemeriksaan."
             ],
-            "criticalPerspective": "Ke-13 prinsip Peraturan DKPP No. 2 Tahun 2017 bukan rumus matematis yang dapat dipilih salah satu sambil membuang lainnya. Penerapan etika menurut hukum mensyaratkan harmonisasi dengan UU Keterbukaan Informasi Publik, UU ASN, serta ketentuan kerahasiaan pemeriksaan sengketa dan pelanggaran dalam Perbawaslu."
+            "criticalPerspective": "Ke-13 prinsip Peraturan DKPP No. 2 Tahun 2017 bukan rumus matematis yang dapat dipilih salah satu sambil membuang lainnya. Penerapan etika menurut hukum mensyaratkan harmonisasi dengan UU Keterbukaan Informasi Publik, UU ASN, serta ketentuan kerahasiaan pemeriksaan sengketa dan pelanggaran dalam Perbawaslu.",
+            "visualBlocks": [
+              {
+                "kind": "decision_branch",
+                "afterParagraph": 2,
+                "caption": "Menimbang Benturan Prinsip Terbuka vs Akurasi & Rahasia Rapat",
+                "trigger": "Desakan Publik/Media atas Data Pengawasan yang Masih Diverifikasi",
+                "triggerSublabel": "Benturan Prinsip Terbuka (Ps. 13) vs Jujur (Ps. 9a) & Rahasia Rapat (Ps. 14d)",
+                "branches": [
+                  {
+                    "condition": "Sudah Putusan Pleno Resmi",
+                    "target": "Sampaikan Terbuka & Utuh (Ps. 13)",
+                    "detail": "Akses informasi cepat dan akurat kepada publik serta media massa.",
+                    "tone": "success"
+                  },
+                  {
+                    "condition": "Masih Verifikasi Lapangan",
+                    "target": "Tandai 'Informasi Sementara' (Ps. 9b)",
+                    "detail": "Jujur sampaikan status sementara agar transparan tanpa menyimpulkan prematur; tetap jaga rahasia rapat tertutup (Ps. 14d).",
+                    "tone": "brass"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -684,7 +959,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Foto pertemuan tersebut beredar di grup media lokal dan menimbulkan tuduhan ketidaknetralan staf sekretariat Bawaslu.",
                   "sopFeedback": "Keliru. Pasal 8 melarang menerima barang/pemberian dari peserta/tim kampanye dan melarang pertemuan yang menimbulkan kesan publik adanya pemihakan.",
-                  "clauseIds": ["peraturan-dkpp-2-2017:p8"],
+                  "clauseIds": [
+                    "peraturan-dkpp-2-2017:p8"
+                  ],
                   "nextNodeId": "node-2b"
                 }
               ]
@@ -792,7 +1069,9 @@
           "frontPrompt": "Berapa jumlah prinsip Integritas dan Profesionalitas dalam Pasal 6 Peraturan DKPP No. 2 Tahun 2017?",
           "backHighlight": "4 Integritas + 9 Profesionalitas (13 prinsip)",
           "backContext": "Integritas: jujur, mandiri, adil, akuntabel. Profesionalitas menambahkan prinsip profesional bersama 8 prinsip lainnya.",
-          "clauseIds": ["peraturan-dkpp-2-2017:p6"]
+          "clauseIds": [
+            "peraturan-dkpp-2-2017:p6"
+          ]
         },
         {
           "id": "w01-fc-05",
@@ -815,7 +1094,9 @@
           "frontPrompt": "Bagaimana penegakan Kode Etik DKPP terhadap jajaran sekretariat KPU dan Bawaslu menurut Pasal 5 ayat (2)–(3)?",
           "backHighlight": "Wajib patuh Kode Etik; penegakan lewat aturan ASN",
           "backContext": "Berbeda dengan komisioner/pengawas ad hoc yang dikenai sanksi langsung DKPP berdasarkan Pasal 21–22.",
-          "clauseIds": ["peraturan-dkpp-2-2017:p5"]
+          "clauseIds": [
+            "peraturan-dkpp-2-2017:p5"
+          ]
         }
       ]
     },
@@ -835,7 +1116,11 @@
         "id": "dd-w01-u03",
         "title": "Mengapa Pelanggaran Dipilah & Mengapa Setiap Suara Bermakna Moral",
         "workplaceTrigger": "Di lapangan, satu kejadian pengawasan sering tampak bercampur: misalnya petugas TPS tidak netral sekaligus menghalangi pemilih mencoblos dan memicu keberatan peserta. Anda perlu memahami logika pemilahan jalur pelanggaran serta makna moral di balik perlindungan hak pilih warga.",
-        "legalCascadeOrder": ["uu_pemilu", "literatur_pemilu", "peraturan_dkpp"],
+        "legalCascadeOrder": [
+          "uu_pemilu",
+          "literatur_pemilu",
+          "peraturan_dkpp"
+        ],
         "sections": [
           {
             "id": "sec-1-hakikat-pelanggaran-sengketa",
@@ -877,7 +1162,42 @@
               "Putusan DKPP bersifat [[term:final dan mengikat]] di ranah etik; dalam Bab XIV penulis mencatat bahwa DKPP tidak dapat ditarik menjadi pihak termohon sengketa proses atas putusan etiknya.",
               "Temuan hasil pengawasan aktif jajaran Bawaslu memiliki kekuatan pemicu penindakan setara dengan laporan masyarakat."
             ],
-            "criticalPerspective": "Bab XIV buku menjelaskan arsitektur penegakan hukum UU 7/2017 secara deskriptif-sistemik (termasuk frasa tujuh hari pada kutipan teks UU lama sebelum penyesuaian teknis). Untuk tenggat prosedural operasional terkini—seperti penghitungan Hari sebagai hari kerja dan mekanisme registrasi—PKPP wajib merujuk aturan pelaksana mutakhir di Perbawaslu 7/2022, 8/2022, dan 9/2022."
+            "criticalPerspective": "Bab XIV buku menjelaskan arsitektur penegakan hukum UU 7/2017 secara deskriptif-sistemik (termasuk frasa tujuh hari pada kutipan teks UU lama sebelum penyesuaian teknis). Untuk tenggat prosedural operasional terkini—seperti penghitungan Hari sebagai hari kerja dan mekanisme registrasi—PKPP wajib merujuk aturan pelaksana mutakhir di Perbawaslu 7/2022, 8/2022, dan 9/2022.",
+            "visualBlocks": [
+              {
+                "kind": "decision_branch",
+                "afterParagraph": 2,
+                "caption": "Satu Peristiwa Dapat Memicu Empat Jalur Pemulihan · Buku IV UU Pemilu",
+                "trigger": "Peristiwa Dugaan Penyimpangan di Lapangan (Temuan / Laporan Ps. 454)",
+                "triggerSublabel": "PKPP mengklasifikasikan fakta awal sesuai sasaran pemulihan tiap jalur",
+                "branches": [
+                  {
+                    "condition": "Cacat Prosedur & Tata Cara",
+                    "target": "Pelanggaran Administratif",
+                    "detail": "Memperbaiki tata cara prosedur tahapan yang menyimpang.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "condition": "Kejahatan Kemurnian Suara",
+                    "target": "Tindak Pidana Pemilu",
+                    "detail": "Memberi penjeraan atas kejahatan seperti politik uang atau pemalsuan.",
+                    "tone": "danger"
+                  },
+                  {
+                    "condition": "Hak Peserta vs SK KPU / Peserta",
+                    "target": "Sengketa Proses (Ps. 466)",
+                    "detail": "Memulihkan hak peserta Pemilu yang dirugikan keputusan/tindakan.",
+                    "tone": "brass"
+                  },
+                  {
+                    "condition": "Sumpah & Integritas Penyelenggara",
+                    "target": "Pelanggaran Kode Etik (Ps. 456)",
+                    "detail": "Memurnikan integritas pribadi penyelenggara lewat DKPP atau mekanisme ASN.",
+                    "tone": "success"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-2-demokrasi-substantif-epistemik",
@@ -899,7 +1219,34 @@
               "Mobilisasi pemilih untuk sekadar melampaui ambang angka kehadiran sambil membiarkan politik uang dikritik keras dalam Bab XV karena merusak substansi kedaulatan rakyat.",
               "Pasal 19 huruf g–i Peraturan DKPP 2/2017 mewajibkan penyelenggara membuka akses luas bagi pemilih dan media untuk pendidikan politik yang mencerahkan."
             ],
-            "criticalPerspective": "Gagasan epistemic justification dari Jason Brennan sering menuai kritik dalam teori demokrasi karena oleh sebagian pemikir dipakai untuk membenarkan epistokrasi (pembatasan hak pilih berdasarkan tes pengetahuan). Dalam sistem hukum Indonesia berdasarkan UUD 1945 dan UU Pemilu, hak pilih bersifat universal tanpa syarat tes kepintaran; kewajiban negara justru mencerahkan pemilih (Pasal 19 huruf g), bukan membatasi warga memilih."
+            "criticalPerspective": "Gagasan epistemic justification dari Jason Brennan sering menuai kritik dalam teori demokrasi karena oleh sebagian pemikir dipakai untuk membenarkan epistokrasi (pembatasan hak pilih berdasarkan tes pengetahuan). Dalam sistem hukum Indonesia berdasarkan UUD 1945 dan UU Pemilu, hak pilih bersifat universal tanpa syarat tes kepintaran; kewajiban negara justru mencerahkan pemilih (Pasal 19 huruf g), bukan membatasi warga memilih.",
+            "visualBlocks": [
+              {
+                "kind": "comparison",
+                "afterParagraph": 2,
+                "caption": "Demokrasi Substantif (Vote Well) vs Demokrasi Formalistis · Bab XV",
+                "panels": [
+                  {
+                    "title": "Demokrasi Substantif (Bermartabat)",
+                    "tone": "success",
+                    "items": [
+                      "Warga memilih demi kepentingan bersama berdasar bukti/informasi valid (vote well)",
+                      "Penyelenggara mencerahkan pemilih & menjaga hak pilih bebas paksaan (Ps. 19 DKPP 2/2017)",
+                      "Pengawasan pencegahan merawat ekosistem informasi yang sehat"
+                    ]
+                  },
+                  {
+                    "title": "Demokrasi Formalistis (Rapuh Manipulasi)",
+                    "tone": "danger",
+                    "items": [
+                      "Hanya mengejar angka hadir TPS lewat mobilisasi sambil membiarkan politik uang/intimidasi",
+                      "Pilihan tanpa dasar pengetahuan (without epistemic justification) atau asal untung-untungan",
+                      "Disinformasi masif dibiarkan merusak kualitas kedaulatan rakyat"
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-3-omisi-kolektif",
@@ -921,7 +1268,33 @@
               "Perdebatan Brennan versus Teguh Prasetyo menyorot batas tanggung jawab warga: apakah tidak memilih hanyalah ketiadaan tindakan pasif (omission) atau bagian dari tanggung jawab moral kolektif.",
               "Pasal 17 huruf b Peraturan DKPP 2/2017 mengaitkan prinsip efektif dengan upaya menjamin hak konstitusional setiap penduduk untuk memilih dan dipilih."
             ],
-            "criticalPerspective": "Penting membedakan kewajiban moral-etik (diskursus filsafat Bab XV) dari kewajiban hukum positif di Indonesia. UU Pemilu tidak memberlakukan wajib pilih (compulsory voting) dan tidak memidana warga yang tidak menggunakan hak pilihnya; hak memilih di Indonesia adalah hak konstitusional warga, sedangkan tugas hukum PKPP dan penyelenggara adalah memastikan tidak ada satu pun warga yang terhalangi haknya karena kelalaian negara atau pelanggaran peserta."
+            "criticalPerspective": "Penting membedakan kewajiban moral-etik (diskursus filsafat Bab XV) dari kewajiban hukum positif di Indonesia. UU Pemilu tidak memberlakukan wajib pilih (compulsory voting) dan tidak memidana warga yang tidak menggunakan hak pilihnya; hak memilih di Indonesia adalah hak konstitusional warga, sedangkan tugas hukum PKPP dan penyelenggara adalah memastikan tidak ada satu pun warga yang terhalangi haknya karena kelalaian negara atau pelanggaran peserta.",
+            "visualBlocks": [
+              {
+                "kind": "comparison",
+                "afterParagraph": 2,
+                "caption": "Perdebatan Moral Hak Pilih · Bab XV & Pasal 17b / 19j Per-DKPP 2/2017",
+                "panels": [
+                  {
+                    "title": "Argumen Non-Voting Individual (Brennan)",
+                    "tone": "neutral",
+                    "items": [
+                      "Menganggap pengaruh satu suara nyaris tak terasa (negligible influence)",
+                      "Mengira pemilu tetap baik meski satu individu tidak memilih"
+                    ]
+                  },
+                  {
+                    "title": "Sintesis Must Vote & Bahaya Omisi Kolektif",
+                    "tone": "brass",
+                    "items": [
+                      "Sikap acuh bersama melahirkan omisi kolektif yang merusak HAM & kesejahteraan",
+                      "Warga berkewajiban memilih & memilih secara baik (must vote and vote well)",
+                      "Bagi PKPP: kehilangan 1 nama pemilih di PDPB adalah pengabaian hak konstitusional (Ps. 17b & 19j)"
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -1091,7 +1464,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Bukti lapangan menguap dan praktik politik uang memengaruhi pilihan pemilih secara tidak jujur pada hari pemungutan suara.",
                   "sopFeedback": "Keliru. Menukar ketertiban substantif dengan ketenangan semu berarti mengorbankan keadilan Pemilu dan melanggar kewajiban pengawasan aktif.",
-                  "clauseIds": ["dkpp-filsafat-2018:bab15-demokrasi-substantif-epistemik"],
+                  "clauseIds": [
+                    "dkpp-filsafat-2018:bab15-demokrasi-substantif-epistemik"
+                  ],
                   "nextNodeId": "node-2b"
                 }
               ]
@@ -1119,7 +1494,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Hak pilih memang terbantu di satu kompleks, tetapi penyimpangan netralitas petugas berulang di TPS lain tanpa efek jera.",
                   "sopFeedback": "Keliru. Menghalangi pemilih secara sengaja karena motif politik menyentuh unsur pelanggaran berat dan kode etik Pasal 8/10 Peraturan DKPP.",
-                  "clauseIds": ["uu-7-2017-pemilu:p456"],
+                  "clauseIds": [
+                    "uu-7-2017-pemilu:p456"
+                  ],
                   "nextNodeId": "node-3a"
                 }
               ]
@@ -1146,7 +1523,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "30 warga benar-benar kehilangan hak pilihnya dan pengawas dinilai publik melakukan pembiaran atas politik uang dan keberpihakan PPS.",
                   "sopFeedback": "Keliru. Sikap pasif dalam situasi kritis berarti membiarkan hak konstitusional warga hilang tanpa perlindungan.",
-                  "clauseIds": ["peraturan-dkpp-2-2017:p17"],
+                  "clauseIds": [
+                    "peraturan-dkpp-2-2017:p17"
+                  ],
                   "nextNodeId": "node-3a"
                 }
               ]
@@ -1174,7 +1553,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Kelompok pemilih rentan dan wilayah berjumlah suara kecil terus terabaikan pada periode pemutakhiran data berikutnya.",
                   "sopFeedback": "Keliru. Keadilan Pemilu tidak dihitung dari besar-kecilnya selisih kursi, melainkan perlindungan hak setiap individu warga pemilih.",
-                  "clauseIds": ["dkpp-filsafat-2018:bab15-moralitas-omisi"],
+                  "clauseIds": [
+                    "dkpp-filsafat-2018:bab15-moralitas-omisi"
+                  ],
                   "nextNodeId": null
                 }
               ]
@@ -1204,7 +1585,9 @@
           "frontPrompt": "Apa yang membedakan demokrasi formalistis dengan demokrasi substantif bermartabat di Bab XV?",
           "backHighlight": "Mobilisasi & politik uang vs pilihan sadar bebas",
           "backContext": "Demokrasi formalistis hanya mengejar angka partisipasi tinggi, sedangkan demokrasi substantif menjaga kemurnian suara dan pilihan berdasar bukti.",
-          "clauseIds": ["dkpp-filsafat-2018:bab15-demokrasi-substantif-epistemik"]
+          "clauseIds": [
+            "dkpp-filsafat-2018:bab15-demokrasi-substantif-epistemik"
+          ]
         },
         {
           "id": "w01-fc-09",
@@ -1214,7 +1597,9 @@
           "frontPrompt": "Apa sintesis moral penutup Bab XV atas kritik terhadap argumen negligible influence Brennan?",
           "backHighlight": "Hindari omisi kolektif; must vote and vote well",
           "backContext": "Secara moral tidak memilih di situasi kritis dapat merusak kehidupan bersama; secara hukum di Indonesia hak pilih tetap dijamin tanpa wajib pilih berpidana.",
-          "clauseIds": ["dkpp-filsafat-2018:bab15-moralitas-omisi"]
+          "clauseIds": [
+            "dkpp-filsafat-2018:bab15-moralitas-omisi"
+          ]
         }
       ]
     }
@@ -1223,7 +1608,14 @@
     "id": "w01-check",
     "domainId": "w01-filsafat-pemilu",
     "passScorePercent": 80,
-    "questionIds": ["w01-q01", "w01-q02", "w01-q04", "w01-q05", "w01-q07", "w01-q09"],
+    "questionIds": [
+      "w01-q01",
+      "w01-q02",
+      "w01-q04",
+      "w01-q05",
+      "w01-q07",
+      "w01-q09"
+    ],
     "caseScenarioId": "w01-case-03"
   }
 }

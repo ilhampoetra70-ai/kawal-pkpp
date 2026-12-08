@@ -5,9 +5,15 @@
   "shortSubtitle": "Kajian awal hari kerja, perbaikan Model B.3.1, informasi awal, acara cepat, dan TSM.",
   "stage": "inti_jabatan",
   "workContext": "tahapan_pemilu",
-  "targetRanks": ["ahli_pertama", "ahli_muda"],
+  "targetRanks": [
+    "ahli_pertama",
+    "ahli_muda"
+  ],
   "isCoreForRank": true,
-  "prerequisiteDomainIds": ["d01-fondasi-uu-pemilu", "d02-uraian-tugas-pkpp"],
+  "prerequisiteDomainIds": [
+    "d01-fondasi-uu-pemilu",
+    "d02-uraian-tugas-pkpp"
+  ],
   "order": 4,
   "contentVersion": 4,
   "updatedAt": "2026-12-08",
@@ -59,7 +65,11 @@
         "id": "dd-d04-u01",
         "title": "Alur Penerimaan, Kajian Awal, dan Tindak Lanjut Laporan (Perbawaslu 7/2022)",
         "workplaceTrigger": "Jumat pukul 15.15, warga datang membawa laporan dugaan pelanggaran yang terjadi Senin pekan lalu, tetapi belum melampirkan bukti pendukung. Kapan batas akhir kajian awal, bagaimana perlakuan terhadap perbaikan berkas atau pencabutan, dan kapan laporan dapat diambil alih?",
-        "legalCascadeOrder": ["uu_pemilu", "perbawaslu", "permenpan_pkpp"],
+        "legalCascadeOrder": [
+          "uu_pemilu",
+          "perbawaslu",
+          "permenpan_pkpp"
+        ],
         "sections": [
           {
             "id": "sec-d04-uu",
@@ -84,7 +94,72 @@
               "Karena Hari berarti [[term:hari kerja]], laporan yang diterima Jumat pukul 15.00 memiliki batas akhir kajian awal [[deadline:2 Hari kerja]] hingga hari Selasa pekan berikutnya.",
               "Pada saat hari pemungutan dan penghitungan suara, jam layanan penerimaan laporan di kantor pengawas menyesuaikan waktu selesainya penghitungan suara (Pasal 11)."
             ],
-            "criticalPerspective": "Kekeliruan klasik di daerah terjadi ketika staf layanan menasihati warga pada hari Jumat sore bahwa batas waktu sudah habis di akhir pekan, atau ketika petugas menolak menerima laporan warga di desa tanpa meneruskannya. Pastikan penerusan dari Panwaslu Kelurahan/Desa ke Panwaslu Kecamatan dilakukan segera agar tenggat 7 Hari kerja pelapor tidak terbuang."
+            "criticalPerspective": "Kekeliruan klasik di daerah terjadi ketika staf layanan menasihati warga pada hari Jumat sore bahwa batas waktu sudah habis di akhir pekan, atau ketika petugas menolak menerima laporan warga di desa tanpa meneruskannya. Pastikan penerusan dari Panwaslu Kelurahan/Desa ke Panwaslu Kecamatan dilakukan segera agar tenggat 7 Hari kerja pelapor tidak terbuang.",
+            "visualBlocks": [
+              {
+                "kind": "key_metrics",
+                "afterParagraph": 0,
+                "caption": "Tenggat Kunci Penanganan Pelanggaran · Perbawaslu 7/2022",
+                "items": [
+                  {
+                    "value": "7 HK",
+                    "label": "Batas penyampaian laporan",
+                    "tone": "danger"
+                  },
+                  {
+                    "value": "2 HK",
+                    "label": "Penyusunan kajian awal",
+                    "tone": "brass"
+                  },
+                  {
+                    "value": "7–14 HK",
+                    "label": "Penyelesaian pascaregister",
+                    "tone": "neutral"
+                  }
+                ]
+              },
+              {
+                "kind": "comparison",
+                "afterParagraph": 1,
+                "caption": "Dua Pintu Masuk & Batas Loket Penerimaan · Pasal 454 UU Pemilu",
+                "panels": [
+                  {
+                    "title": "Temuan Pengawas",
+                    "subtitle": "Hasil pengawasan aktif jajaran pengawas",
+                    "tone": "brass",
+                    "items": [
+                      "Bersumber dari Form A pengawasan langsung atau penelusuran",
+                      "Menegaskan sikap aktif pengawas tanpa menunggu laporan warga",
+                      "Ditetapkan melalui rapat pleno pengawas berwenang"
+                    ]
+                  },
+                  {
+                    "title": "Laporan Masyarakat / Peserta",
+                    "subtitle": "WNI berhak pilih, Peserta, atau Pemantau Pemilu",
+                    "tone": "neutral",
+                    "items": [
+                      "Disampaikan maks. 7 Hari kerja sejak diketahui terjadinya dugaan",
+                      "Loket Bawaslu s.d. Panwaslu Kec/LN buka pukul 08.00–16.00",
+                      "Laporan ke PKD wajib diteruskan ke Panwaslu Kecamatan (Ps. 9)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 2,
+                "caption": "Jebakan Kritis Definisi Waktu · Pasal 1 angka 42",
+                "layout": "list",
+                "items": [
+                  {
+                    "code": "Hari",
+                    "label": "Huruf 'H' Kapital = Hari Kerja",
+                    "detail": "Sabtu, Minggu, dan hari libur nasional TIDAK dihitung dalam batas 7 Hari lapor, 2 Hari kajian awal, maupun 2 Hari perbaikan.",
+                    "tone": "danger"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-d04-perbawaslu",
@@ -126,7 +201,67 @@
               "Jangan menolak berkas di meja layanan: kesimpulan tidak memenuhi syarat formal atau materiel diputuskan lewat [[term:rapat pleno]] (Pasal 16).",
               "Penggunaan nomor baru pada Model B.3.1 memutus riwayat berkas awal Model B.3; nomor kedua formulir tersebut wajib sama persis (Pasal 24 ayat 6)."
             ],
-            "criticalPerspective": "Sering muncul pertanyaan apakah laporan kurang bukti harus ditolak langsung agar statistik registrasi terlihat rapi. Pasal 24 ayat (8) justru menjaga fungsi pengawasan aktif: laporan yang cacat syarat formal tetapi kuat syarat materiel tetap dimanfaatkan sebagai informasi awal untuk penelusuran atau temuan, bukan diarsipkan mati."
+            "criticalPerspective": "Sering muncul pertanyaan apakah laporan kurang bukti harus ditolak langsung agar statistik registrasi terlihat rapi. Pasal 24 ayat (8) justru menjaga fungsi pengawasan aktif: laporan yang cacat syarat formal tetapi kuat syarat materiel tetap dimanfaatkan sebagai informasi awal untuk penelusuran atau temuan, bukan diarsipkan mati.",
+            "visualBlocks": [
+              {
+                "kind": "timeline",
+                "afterParagraph": 2,
+                "caption": "Alur Kajian Awal, Registrasi & Masa Perbaikan · Perbawaslu 7/2022",
+                "steps": [
+                  {
+                    "step": "1",
+                    "title": "Penerimaan Berkas Laporan",
+                    "detail": "Pencatatan identitas pelapor, uraian kejadian, dan bukti awal di loket atau laman daring.",
+                    "badge": "Model B.1 / B.3",
+                    "tone": "neutral"
+                  },
+                  {
+                    "step": "2",
+                    "title": "Kajian Awal & Pleno Kelengkapan",
+                    "detail": "Teliti syarat formal (termasuk kedaluwarsa 7 HK) & syarat materiel lalu putuskan di rapat pleno.",
+                    "badge": "Maks. 2 HK · B.7",
+                    "tone": "brass"
+                  },
+                  {
+                    "step": "3",
+                    "title": "Pemberitahuan & Perbaikan Berkas",
+                    "detail": "Diberitahukan maks. 1 HK pascakajian awal; bukti perbaikan wajib memakai nomor B.3 yang sama.",
+                    "badge": "2 HK · Model B.3.1",
+                    "tone": "danger"
+                  },
+                  {
+                    "step": "4",
+                    "title": "Register atau Informasi Awal",
+                    "detail": "Jika lengkap -> buku register; jika hanya syarat formal kurang tetapi materiel lengkap -> informasi awal (Ps. 24 ayat 8).",
+                    "badge": "Ps. 17 & 24",
+                    "tone": "success"
+                  }
+                ]
+              },
+              {
+                "kind": "comparison",
+                "afterParagraph": 3,
+                "caption": "Efek Pencabutan Laporan (Model B.4) · Pasal 14, 17(3), & 23",
+                "panels": [
+                  {
+                    "title": "Dicabut Sebelum Registrasi",
+                    "tone": "brass",
+                    "items": [
+                      "Laporan tidak dicatatkan ke dalam buku register",
+                      "Dapat ditelusuri ulang sebagai informasi awal bila materiel kuat"
+                    ]
+                  },
+                  {
+                    "title": "Dicabut Setelah Registrasi",
+                    "tone": "danger",
+                    "items": [
+                      "Penanganan pelanggaran tetap berlanjut hingga putusan/kajian akhir",
+                      "Pelapor tidak dapat menghentikan perkara yang sudah teregister"
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-d04-pkpp",
@@ -151,7 +286,62 @@
               "Pengambilalihan laporan oleh tingkat di atasnya hanya sah diputuskan dalam rapat pleno paling lambat [[deadline:1 Hari kerja]] setelah kajian awal atau perbaikan laporan selesai (Pasal 41).",
               "Rekomendasi kode etik bagi PPK, PPS, dan KPPS dikirimkan kepada [[term:KPU Kabupaten/Kota]], bukan langsung ke DKPP Jakarta (Pasal 44 ayat 2–3)."
             ],
-            "criticalPerspective": "Jebakan klasik saat pemberkasan tindak lanjut adalah menyamaratakan semua dugaan pelanggaran etik jajaran teknis langsung ke DKPP. Padahal Pasal 44 ayat (2)–(3) Perbawaslu 7/2022 membedakan penerusan Model B.14: komisioner KPU/Bawaslu ke DKPP, sedangkan PPK, PPS, dan KPPS ke KPU Kabupaten/Kota."
+            "criticalPerspective": "Jebakan klasik saat pemberkasan tindak lanjut adalah menyamaratakan semua dugaan pelanggaran etik jajaran teknis langsung ke DKPP. Padahal Pasal 44 ayat (2)–(3) Perbawaslu 7/2022 membedakan penerusan Model B.14: komisioner KPU/Bawaslu ke DKPP, sedangkan PPK, PPS, dan KPPS ke KPU Kabupaten/Kota.",
+            "visualBlocks": [
+              {
+                "kind": "decision_branch",
+                "afterParagraph": 2,
+                "caption": "Percabangan Routing Rekomendasi Dugaan Kode Etik · Model B.14 (Ps. 44)",
+                "trigger": "Dugaan Pelanggaran Kode Etik Penyelenggara Pemilu",
+                "triggerSublabel": "Setelah kajian pembuktian & rapat pleno menyimpulkan indikasi etik",
+                "branches": [
+                  {
+                    "condition": "Terlapor Anggota KPU / Bawaslu",
+                    "target": "Diteruskan ke DKPP RI",
+                    "detail": "Mencakup Ketua dan Anggota KPU, KPU Provinsi/Kab/Kota, serta jajaran Bawaslu/Panwaslu sesuai kewenangan etik.",
+                    "tone": "brass"
+                  },
+                  {
+                    "condition": "Terlapor PPK, PPS, atau KPPS",
+                    "target": "Diteruskan ke KPU Kab/Kota",
+                    "detail": "Penanganan pelanggaran kode etik badan ad hoc penyelenggara teknis menjadi kewenangan KPU Kabupaten/Kota.",
+                    "tone": "neutral"
+                  }
+                ]
+              },
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 3,
+                "caption": "Empat Dukungan Teknis PKPP Ahli Pertama Sepanjang Siklus",
+                "layout": "grid",
+                "items": [
+                  {
+                    "code": "01",
+                    "label": "Kontrol Kedaluwarsa",
+                    "detail": "Hitung hari kerja tepat sejak kejadian diketahui agar kajian awal presisi.",
+                    "tone": "danger"
+                  },
+                  {
+                    "code": "02",
+                    "label": "Peta Syarat Formal-Materiel",
+                    "detail": "Pisahkan kekurangan fotokopi/tanda tangan (bisa diperbaiki) vs daluwarsa.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "03",
+                    "label": "Berita Acara Klarifikasi",
+                    "detail": "Dukung penjadwalan panggilan dan dokumentasi tatap muka/daring (Ps. 28–31).",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "04",
+                    "label": "Berkas Pengambilalihan",
+                    "detail": "Siapkan kronologi lintas wilayah untuk pleno pengambilalihan maks. 1 HK (Ps. 41).",
+                    "tone": "brass"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -164,10 +354,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Seorang warga menyampaikan Laporan dugaan pelanggaran pada hari Jumat pukul 15.00 WIB. Mengacu Pasal 1 angka 42 dan Pasal 15 ayat (1) Perbawaslu 7/2022, kapan batas terakhir penyusunan kajian awal?",
           "options": [
-            { "key": "A", "text": "Hari Minggu pada pekan yang sama pukul 16.00 WIB." },
-            { "key": "B", "text": "Hari Senin pekan berikutnya karena hari Sabtu dihitung libur." },
-            { "key": "C", "text": "Hari Selasa pekan berikutnya karena 2 Hari berarti 2 hari kerja." },
-            { "key": "D", "text": "Hari Jumat pekan berikutnya mengikuti batas 7 hari laporan." }
+            {
+              "key": "A",
+              "text": "Hari Minggu pada pekan yang sama pukul 16.00 WIB."
+            },
+            {
+              "key": "B",
+              "text": "Hari Senin pekan berikutnya karena hari Sabtu dihitung libur."
+            },
+            {
+              "key": "C",
+              "text": "Hari Selasa pekan berikutnya karena 2 Hari berarti 2 hari kerja."
+            },
+            {
+              "key": "D",
+              "text": "Hari Jumat pekan berikutnya mengikuti batas 7 hari laporan."
+            }
           ],
           "correctKey": "C",
           "optionFeedback": {
@@ -176,7 +378,10 @@
             "D": "Tujuh hari kerja adalah batas penyampaian laporan oleh Pelapor atau batas penanganan pascaregistrasi, bukan batas kajian awal."
           },
           "explanation": "Pasal 1 angka 42 Perbawaslu 7/2022 menetapkan Hari adalah [[term:hari kerja]], sehingga tenggat [[deadline:2 Hari kerja]] sejak Jumat jatuh pada hari Selasa pekan berikutnya.",
-          "clauseIds": ["perbawaslu-7-2022:p1", "perbawaslu-7-2022:p15"],
+          "clauseIds": [
+            "perbawaslu-7-2022:p1",
+            "perbawaslu-7-2022:p15"
+          ],
           "linkedFlashcardId": "fc-d04-u01-01"
         },
         {
@@ -187,10 +392,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Sebuah berkas laporan yang masuk tidak memenuhi syarat formal identitas Pelapor, tetapi uraian kejadian, tempat, dan bukti materielnya sangat lengkap. Apa statusnya menurut Pasal 24 ayat (8) Perbawaslu 7/2022?",
           "options": [
-            { "key": "A", "text": "Langsung diregistrasi sebagai laporan resmi karena bukti materiel sudah kuat." },
-            { "key": "B", "text": "Dijadikan sebagai informasi awal adanya dugaan Pelanggaran Pemilu." },
-            { "key": "C", "text": "Dimusnahkan dari arsip layanan karena cacat syarat formal tidak bisa diperiksa." },
-            { "key": "D", "text": "Dilimpahkan ke kepolisian tanpa perlu pembahasan rapat pleno." }
+            {
+              "key": "A",
+              "text": "Langsung diregistrasi sebagai laporan resmi karena bukti materiel sudah kuat."
+            },
+            {
+              "key": "B",
+              "text": "Dijadikan sebagai informasi awal adanya dugaan Pelanggaran Pemilu."
+            },
+            {
+              "key": "C",
+              "text": "Dimusnahkan dari arsip layanan karena cacat syarat formal tidak bisa diperiksa."
+            },
+            {
+              "key": "D",
+              "text": "Dilimpahkan ke kepolisian tanpa perlu pembahasan rapat pleno."
+            }
           ],
           "correctKey": "B",
           "optionFeedback": {
@@ -199,7 +416,9 @@
             "D": "Pelimpahan tindak pidana melalui Gakkumdu hanya dilakukan setelah proses registrasi atau kajian sesuai ketentuan."
           },
           "explanation": "Pasal 24 ayat (8) menetapkan laporan yang tidak memenuhi syarat formal namun memenuhi syarat materiel dijadikan sebagai [[term:informasi awal]] adanya dugaan Pelanggaran Pemilu.",
-          "clauseIds": ["perbawaslu-7-2022:p24"],
+          "clauseIds": [
+            "perbawaslu-7-2022:p24"
+          ],
           "linkedFlashcardId": "fc-d04-u01-03"
         },
         {
@@ -210,10 +429,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Setelah Laporan dicatatkan dalam buku register dan diberi nomor registrasi, Pelapor datang menyerahkan surat pencabutan tertulis (Model B.4) karena sudah berdamai. Apa implikasi hukumnya?",
           "options": [
-            { "key": "A", "text": "Registrasi laporan otomatis gugur dan berkas diarsipkan tanpa tindak lanjut." },
-            { "key": "B", "text": "Proses penanganan pelanggaran tetap dilanjutkan oleh Bawaslu." },
-            { "key": "C", "text": "Penanganan dihentikan sementara selama 2 hari kerja untuk mediasi ulang." },
-            { "key": "D", "text": "Pelapor dikenakan denda administrasi karena mencabut laporan terdaftar." }
+            {
+              "key": "A",
+              "text": "Registrasi laporan otomatis gugur dan berkas diarsipkan tanpa tindak lanjut."
+            },
+            {
+              "key": "B",
+              "text": "Proses penanganan pelanggaran tetap dilanjutkan oleh Bawaslu."
+            },
+            {
+              "key": "C",
+              "text": "Penanganan dihentikan sementara selama 2 hari kerja untuk mediasi ulang."
+            },
+            {
+              "key": "D",
+              "text": "Pelapor dikenakan denda administrasi karena mencabut laporan terdaftar."
+            }
           ],
           "correctKey": "B",
           "optionFeedback": {
@@ -222,7 +453,10 @@
             "D": "Perbawaslu 7/2022 tidak mengatur denda bagi pelapor; konsekuensinya adalah proses perkara tetap berjalan."
           },
           "explanation": "Pasal 17 ayat (3) menegaskan apabila terdapat pencabutan setelah dilakukan registrasi, [[exception:proses penanganan pelanggaran tetap dilanjutkan]].",
-          "clauseIds": ["perbawaslu-7-2022:p17", "perbawaslu-7-2022:p14"],
+          "clauseIds": [
+            "perbawaslu-7-2022:p17",
+            "perbawaslu-7-2022:p14"
+          ],
           "linkedFlashcardId": "fc-d04-u01-02"
         },
         {
@@ -233,14 +467,37 @@
           "targetRank": "ahli_pertama",
           "prompt": "Urutkan tahapan penanganan laporan yang telah lengkap hingga tindak lanjut sesuai Perbawaslu 7/2022.",
           "steps": [
-            { "id": "step-2", "label": "Penyusunan kajian awal oleh pengawas (paling lama 2 Hari kerja setelah laporan disampaikan)" },
-            { "id": "step-4", "label": "Penanganan dan penetapan tindak lanjut (paling lama 7 Hari kerja setelah diregistrasi)" },
-            { "id": "step-1", "label": "Penyampaian laporan oleh Pelapor (paling lama 7 Hari kerja sejak diketahui)" },
-            { "id": "step-3", "label": "Rapat pleno hasil kajian awal (Model B.7) dan pencatatan di buku register" }
+            {
+              "id": "step-2",
+              "label": "Penyusunan kajian awal oleh pengawas (paling lama 2 Hari kerja setelah laporan disampaikan)"
+            },
+            {
+              "id": "step-4",
+              "label": "Penanganan dan penetapan tindak lanjut (paling lama 7 Hari kerja setelah diregistrasi)"
+            },
+            {
+              "id": "step-1",
+              "label": "Penyampaian laporan oleh Pelapor (paling lama 7 Hari kerja sejak diketahui)"
+            },
+            {
+              "id": "step-3",
+              "label": "Rapat pleno hasil kajian awal (Model B.7) dan pencatatan di buku register"
+            }
           ],
-          "correctStepOrder": ["step-1", "step-2", "step-3", "step-4"],
+          "correctStepOrder": [
+            "step-1",
+            "step-2",
+            "step-3",
+            "step-4"
+          ],
           "explanation": "Alur resmi berjalan dari penyampaian laporan (Pasal 8), kajian awal 2 Hari kerja (Pasal 15), rapat pleno Model B.7 dan pencatatan buku register (Pasal 16–17), hingga penanganan pascaregistrasi (Pasal 26).",
-          "clauseIds": ["perbawaslu-7-2022:p8", "perbawaslu-7-2022:p15", "perbawaslu-7-2022:p16", "perbawaslu-7-2022:p17", "perbawaslu-7-2022:p26"],
+          "clauseIds": [
+            "perbawaslu-7-2022:p8",
+            "perbawaslu-7-2022:p15",
+            "perbawaslu-7-2022:p16",
+            "perbawaslu-7-2022:p17",
+            "perbawaslu-7-2022:p26"
+          ],
           "linkedFlashcardId": "fc-d04-u01-02"
         },
         {
@@ -251,10 +508,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Hasil penanganan laporan yang dilakukan Bawaslu Kabupaten/Kota menyimpulkan adanya dugaan Pelanggaran Kode Etik Penyelenggara Pemilu yang dilakukan oleh anggota PPK dan KPPS. Ke instansi mana rekomendasi Formulir Model B.14 disampaikan menurut Pasal 44 ayat (3) Perbawaslu 7/2022?",
           "options": [
-            { "key": "A", "text": "Disampaikan langsung ke DKPP RI di Jakarta tanpa melalui KPU Kabupaten/Kota." },
-            { "key": "B", "text": "Direkomendasikan kepada KPU Kabupaten/Kota menggunakan Formulir Model B.14 dengan melampirkan salinan berkas pelanggaran." },
-            { "key": "C", "text": "Diteruskan kepada Sentra Gakkumdu tingkat kabupaten sebagai dugaan tindak pidana." },
-            { "key": "D", "text": "Diputus sendiri oleh Panwaslu Kecamatan melalui rapat pleno kecamatan." }
+            {
+              "key": "A",
+              "text": "Disampaikan langsung ke DKPP RI di Jakarta tanpa melalui KPU Kabupaten/Kota."
+            },
+            {
+              "key": "B",
+              "text": "Direkomendasikan kepada KPU Kabupaten/Kota menggunakan Formulir Model B.14 dengan melampirkan salinan berkas pelanggaran."
+            },
+            {
+              "key": "C",
+              "text": "Diteruskan kepada Sentra Gakkumdu tingkat kabupaten sebagai dugaan tindak pidana."
+            },
+            {
+              "key": "D",
+              "text": "Diputus sendiri oleh Panwaslu Kecamatan melalui rapat pleno kecamatan."
+            }
           ],
           "correctKey": "B",
           "optionFeedback": {
@@ -263,7 +532,9 @@
             "D": "Panwaslu Kecamatan tidak berwenang menjatuhkan sanksi kode etik terhadap PPK dan KPPS."
           },
           "explanation": "Pasal 44 ayat (3)–(4) Perbawaslu 7/2022 menetapkan Bawaslu Kabupaten/Kota merekomendasikan pelanggaran kode etik PPK, PPS, atau KPPS kepada [[term:KPU Kabupaten/Kota]] dengan Model B.14.",
-          "clauseIds": ["perbawaslu-7-2022:p44"],
+          "clauseIds": [
+            "perbawaslu-7-2022:p44"
+          ],
           "linkedFlashcardId": "fc-d04-u01-04"
         }
       ],
@@ -304,7 +575,11 @@
                   "isSopCompliant": true,
                   "consequenceText": "Laporan resmi tercatat pada Jumat sehingga pleno kajian awal berlangsung tepat waktu dalam 2 Hari kerja dan memutuskan pemberian masa perbaikan.",
                   "sopFeedback": "Tepat. Sesuai Pasal 1 angka 42 (Hari adalah hari kerja), Pasal 15 ayat (1), dan mekanisme pleno kajian awal Pasal 16 Perbawaslu 7/2022.",
-                  "clauseIds": ["perbawaslu-7-2022:p1", "perbawaslu-7-2022:p15", "perbawaslu-7-2022:p16"],
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p1",
+                    "perbawaslu-7-2022:p15",
+                    "perbawaslu-7-2022:p16"
+                  ],
                   "nextNodeId": "node-2-ideal"
                 },
                 {
@@ -313,7 +588,10 @@
                   "isSopCompliant": false,
                   "consequenceText": "Penghitungan hari kalender membuat jadwal pleno tergesa pada hari libur dan berisiko keliru saat menghitung tenggat perbaikan berikutnya.",
                   "sopFeedback": "Kurang tepat. Pasal 1 angka 42 Perbawaslu 7/2022 menetapkan Hari berarti hari kerja, sehingga Sabtu dan Minggu tidak dihitung.",
-                  "clauseIds": ["perbawaslu-7-2022:p1", "perbawaslu-7-2022:p15"],
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p1",
+                    "perbawaslu-7-2022:p15"
+                  ],
                   "nextNodeId": "node-2-recovery"
                 },
                 {
@@ -322,7 +600,10 @@
                   "isSopCompliant": false,
                   "consequenceText": "Warga pulang tanpa tanda bukti penerimaan Jumat; ketika kembali minggu depan, laporan melewati batas 7 Hari kerja sehingga hak lapor gugur.",
                   "sopFeedback": "Keliru. Kekurangan syarat materiel diputuskan lewat kajian awal dan pemberitahuan perbaikan (Pasal 24), bukan ditolak pencatatannya di awal.",
-                  "clauseIds": ["perbawaslu-7-2022:p16", "perbawaslu-7-2022:p24"],
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p16",
+                    "perbawaslu-7-2022:p24"
+                  ],
                   "nextNodeId": "node-2-recovery"
                 }
               ]
@@ -345,7 +626,9 @@
                   "isSopCompliant": true,
                   "consequenceText": "Jejak administrasi perbaikan terhubung ke berkas awal sehingga laporan langsung dicatat di buku register dan diberi nomor registrasi.",
                   "sopFeedback": "Tepat. Pasal 24 ayat (5)–(6) mewajibkan penomoran Formulir Model B.3.1 sama dengan tanda bukti penyampaian awal Model B.3.",
-                  "clauseIds": ["perbawaslu-7-2022:p24"],
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p24"
+                  ],
                   "nextNodeId": "node-3-final"
                 },
                 {
@@ -354,7 +637,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Nomor baru memutus tautan riwayat laporan awal sehingga berpotensi dianggap laporan baru yang melewati batas 7 Hari kerja.",
                   "sopFeedback": "Keliru. Penomoran Formulir Model B.3.1 wajib menggunakan nomor yang sama dengan Formulir Model B.3 awal (Pasal 24 ayat 6).",
-                  "clauseIds": ["perbawaslu-7-2022:p24"],
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p24"
+                  ],
                   "nextNodeId": "node-3-final"
                 }
               ]
@@ -377,7 +662,9 @@
                   "isSopCompliant": true,
                   "consequenceText": "Kesalahan penjadwalan sebelumnya berhasil dikoreksi dan berkas siap dicatat dalam buku register laporan.",
                   "sopFeedback": "Tepat. Sesuai Pasal 24 ayat (5)–(6) Perbawaslu 7/2022.",
-                  "clauseIds": ["perbawaslu-7-2022:p24"],
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p24"
+                  ],
                   "nextNodeId": "node-3-final"
                 },
                 {
@@ -386,7 +673,9 @@
                   "isSopCompliant": false,
                   "consequenceText": "Nomor baru memutus tautan ke berkas awal dan mengacaukan penghitungan masa perbaikan 2 Hari kerja.",
                   "sopFeedback": "Keliru. Pasal 24 ayat (6) mengatur penomoran Formulir Model B.3.1 menggunakan nomor yang sama dengan Model B.3.",
-                  "clauseIds": ["perbawaslu-7-2022:p24"],
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p24"
+                  ],
                   "nextNodeId": "node-3-final"
                 }
               ]
@@ -409,7 +698,10 @@
                   "isSopCompliant": true,
                   "consequenceText": "Penanganan pelanggaran tetap berjalan sesuai tenggat 7 Hari kerja pascaregistrasi tanpa mengabaikan dugaan pelanggaran Pemilu.",
                   "sopFeedback": "Tepat. Pasal 17 ayat (3) Perbawaslu 7/2022 menegaskan bahwa pencabutan setelah registrasi tidak menghentikan penanganan pelanggaran.",
-                  "clauseIds": ["perbawaslu-7-2022:p17", "perbawaslu-7-2022:p26"],
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p17",
+                    "perbawaslu-7-2022:p26"
+                  ],
                   "nextNodeId": null
                 },
                 {
@@ -418,7 +710,10 @@
                   "isSopCompliant": false,
                   "consequenceText": "Draf keliru karena menghentikan perkara yang sudah masuk buku register, berisiko menjadi temuan maladministrasi penanganan pelanggaran.",
                   "sopFeedback": "Keliru. Hak pencabutan yang menghentikan registrasi (Pasal 14 & Pasal 23) hanya berlaku sebelum laporan diregistrasi.",
-                  "clauseIds": ["perbawaslu-7-2022:p14", "perbawaslu-7-2022:p17"],
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p14",
+                    "perbawaslu-7-2022:p17"
+                  ],
                   "nextNodeId": null
                 }
               ]
@@ -435,7 +730,10 @@
           "frontPrompt": "Apa arti istilah 'Hari' pada batas waktu kajian awal (2 Hari) dan perbaikan (2 Hari) di Perbawaslu 7/2022?",
           "backHighlight": "Hari adalah hari kerja",
           "backContext": "Ditetapkan di Pasal 1 angka 42 Perbawaslu 7/2022; hari Sabtu, Minggu, dan libur nasional tidak dihitung.",
-          "clauseIds": ["perbawaslu-7-2022:p1", "perbawaslu-7-2022:p15"]
+          "clauseIds": [
+            "perbawaslu-7-2022:p1",
+            "perbawaslu-7-2022:p15"
+          ]
         },
         {
           "id": "fc-d04-u01-02",
@@ -445,7 +743,10 @@
           "frontPrompt": "Apa akibat hukum jika Pelapor mencabut Laporan setelah dicatatkan dalam buku register?",
           "backHighlight": "Penanganan tetap dilanjutkan",
           "backContext": "Pencabutan (Model B.4) hanya menghentikan proses bila dilakukan sebelum registrasi (Pasal 14 vs Pasal 17 ayat 3).",
-          "clauseIds": ["perbawaslu-7-2022:p14", "perbawaslu-7-2022:p17"]
+          "clauseIds": [
+            "perbawaslu-7-2022:p14",
+            "perbawaslu-7-2022:p17"
+          ]
         },
         {
           "id": "fc-d04-u01-03",
@@ -455,7 +756,9 @@
           "frontPrompt": "Apa status laporan yang tidak memenuhi syarat formal tetapi memenuhi syarat materiel menurut Pasal 24 ayat (8)?",
           "backHighlight": "Dijadikan informasi awal",
           "backContext": "Selain itu, tanda bukti perbaikan (Model B.3.1) wajib memakai nomor yang sama dengan Model B.3 (Pasal 24 ayat 6).",
-          "clauseIds": ["perbawaslu-7-2022:p24"]
+          "clauseIds": [
+            "perbawaslu-7-2022:p24"
+          ]
         },
         {
           "id": "fc-d04-u01-04",
@@ -465,7 +768,9 @@
           "frontPrompt": "Ke mana rekomendasi Pelanggaran Kode Etik (Model B.14) atas PPK, PPS, atau KPPS disampaikan menurut Pasal 44?",
           "backHighlight": "Kepada KPU Kabupaten/Kota (bukan DKPP)",
           "backContext": "DKPP menerima rekomendasi Model B.14 untuk pelanggaran kode etik komisioner KPU dan Bawaslu (Pasal 44 ayat 1–3).",
-          "clauseIds": ["perbawaslu-7-2022:p44"]
+          "clauseIds": [
+            "perbawaslu-7-2022:p44"
+          ]
         }
       ]
     },
@@ -485,7 +790,10 @@
         "id": "dd-d04-u02",
         "title": "Sidang Pelanggaran Administratif, Acara Cepat, Koreksi & TSM",
         "workplaceTrigger": "Saat rekapitulasi kabupaten berlangsung muncul dugaan pelanggaran tata cara administrasi PPK, sementara di tempat lain ada laporan dugaan politik uang terstruktur oleh calon. Mana yang masuk sidang biasa, acara cepat, atau TSM, dan bagaimana kewenangan Panwaslu Kecamatan serta pengajuan koreksi?",
-        "legalCascadeOrder": ["perbawaslu", "permenpan_pkpp"],
+        "legalCascadeOrder": [
+          "perbawaslu",
+          "permenpan_pkpp"
+        ],
         "sections": [
           {
             "id": "sec-d04-u02-wewenang",
@@ -522,7 +830,36 @@
               "Pengawas TPS menyampaikan keberatan langsung atas kesalahan tata cara pemungutan/penghitungan suara kepada KPPS (Pasal 4 ayat 4).",
               "Sidang pemeriksaan pelanggaran administratif tidak dipungut biaya apa pun dari para pihak (Pasal 3)."
             ],
-            "criticalPerspective": "Ketika laporan administratif masuk di tingkat kecamatan dengan batas waktu tahapan yang sempit, staf sering tergoda menyiapkan draf putusan kecamatan supaya cepat. Padahal putusan yang ditandatangani di tingkat kecamatan cacat kewenangan menurut Pasal 4; peran kecamatan adalah merumuskan rekomendasi hasil kajian ke Bawaslu Kabupaten/Kota."
+            "criticalPerspective": "Ketika laporan administratif masuk di tingkat kecamatan dengan batas waktu tahapan yang sempit, staf sering tergoda menyiapkan draf putusan kecamatan supaya cepat. Padahal putusan yang ditandatangani di tingkat kecamatan cacat kewenangan menurut Pasal 4; peran kecamatan adalah merumuskan rekomendasi hasil kajian ke Bawaslu Kabupaten/Kota.",
+            "visualBlocks": [
+              {
+                "kind": "comparison",
+                "afterParagraph": 2,
+                "caption": "Kewenangan Memutus vs Membuat Rekomendasi · Pasal 4 Perbawaslu 8/2022",
+                "panels": [
+                  {
+                    "title": "Berwenang Memutus",
+                    "subtitle": "Bawaslu RI, Provinsi, Kab/Kota, & Panwaslu LN",
+                    "tone": "success",
+                    "items": [
+                      "Menerima, memeriksa, mengkaji, dan memutus perkara di wilayahnya",
+                      "Amar putusan sidang biasa: terbukti atau tidak terbukti (Ps. 37)",
+                      "Menjatuhkan perintah sanksi administratif ke KPU sesuai tingkat"
+                    ]
+                  },
+                  {
+                    "title": "Rekomendasi & Penerusan",
+                    "subtitle": "Panwaslu Kecamatan, PKD, & PTPS",
+                    "tone": "brass",
+                    "items": [
+                      "Panwaslu Kecamatan hanya membuat rekomendasi berjenjang ke Bawaslu Kab/Kota",
+                      "PKD meneruskan bahan dugaan ke Panwaslu Kecamatan",
+                      "Pengawas TPS menyampaikan keberatan langsung ke KPPS di TPS"
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-d04-u02-acaracepat",
@@ -547,7 +884,56 @@
               "Putusan pemeriksaan acara cepat bersifat final di tingkat pemeriksa dan [[exception:tidak dapat]] diajukan permintaan koreksi ke Bawaslu RI (Pasal 45 ayat 1).",
               "Putusan koreksi Bawaslu RI dapat berupa menerima, menolak, atau menyatakan permintaan koreksi tidak dapat diterima (Pasal 52)."
             ],
-            "criticalPerspective": "Banyak pihak salah mengira bahwa seluruh putusan Bawaslu Kabupaten/Kota bisa dimintakan koreksi ke Bawaslu RI, atau sebaliknya menganggap putusan biasa langsung dieksekusi KPU meski sudah ada permohonan koreksi. Pasal 45 dan Pasal 54 memisahkan keduanya dengan tajam: acara cepat tertutup koreksi, sementara koreksi sidang biasa menunda eksekusi putusan."
+            "criticalPerspective": "Banyak pihak salah mengira bahwa seluruh putusan Bawaslu Kabupaten/Kota bisa dimintakan koreksi ke Bawaslu RI, atau sebaliknya menganggap putusan biasa langsung dieksekusi KPU meski sudah ada permohonan koreksi. Pasal 45 dan Pasal 54 memisahkan keduanya dengan tajam: acara cepat tertutup koreksi, sementara koreksi sidang biasa menunda eksekusi putusan.",
+            "visualBlocks": [
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 0,
+                "caption": "Tiga Kondisi Terbatas Pemeriksaan Acara Cepat · Pasal 41",
+                "layout": "grid",
+                "items": [
+                  {
+                    "code": "01",
+                    "label": "Pelaksanaan Kampanye",
+                    "detail": "Penyimpangan tata cara administratif di lokasi kegiatan kampanye.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "02",
+                    "label": "Rekapitulasi Suara",
+                    "detail": "Kekeliruan prosedur penghitungan/rekapitulasi suara berjenjang.",
+                    "tone": "brass"
+                  },
+                  {
+                    "code": "03",
+                    "label": "Pemungutan di TPSLN",
+                    "detail": "Pelaksanaan pemungutan dan penghitungan suara di TPS luar negeri.",
+                    "tone": "neutral"
+                  }
+                ]
+              },
+              {
+                "kind": "decision_branch",
+                "afterParagraph": 3,
+                "caption": "Mekanisme Permintaan Koreksi ADM.KOREKSI ke Bawaslu RI · Pasal 44–54",
+                "trigger": "Putusan Pelanggaran Administratif oleh Bawaslu Provinsi / Kab/Kota",
+                "triggerSublabel": "Batas pengajuan koreksi paling lama 3 Hari kerja sejak putusan dibacakan",
+                "branches": [
+                  {
+                    "condition": "Putusan Sidang Pemeriksaan Biasa",
+                    "target": "Dapat Diajukan Koreksi (ADM.KOREKSI)",
+                    "detail": "Wajib diajukan <= 3 HK; selama proses koreksi sah berjalan, eksekusi putusan asal ditunda (Pasal 54).",
+                    "tone": "brass"
+                  },
+                  {
+                    "condition": "Putusan Pemeriksaan Acara Cepat",
+                    "target": "Dikecualikan (Tidak Dapat Dikoreksi)",
+                    "detail": "Pasal 45 ayat (1) mengecualikan putusan acara cepat dari mekanisme koreksi ke Bawaslu RI.",
+                    "tone": "danger"
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": "sec-d04-u02-tsm",
@@ -571,7 +957,55 @@
               "Putusan TSM oleh Bawaslu RI wajib dibacakan dalam sidang terbuka paling lama [[deadline:14 Hari kerja]] setelah Temuan atau Laporan diregistrasi (Pasal 68–69).",
               "Salinan putusan TSM disampaikan kepada Pelapor/penemu, Terlapor, dan KPU paling lama [[deadline:1 Hari kerja]] setelah dibacakan (Pasal 70)."
             ],
-            "criticalPerspective": "Kesalahan strategis di daerah adalah langsung meregistrasi dan menyidangkan sendiri laporan politik uang berskala TSM sebagai pelanggaran administratif kabupaten biasa. Pasal 55 dan Pasal 64 menegaskan bahwa pemeriksaan dan pemutusan TSM berada pada Bawaslu RI (atau majelis yang dibentuknya di provinsi), sedangkan daerah bertindak sebagai penemu yang menyampaikan bahan temuan ke pusat."
+            "criticalPerspective": "Kesalahan strategis di daerah adalah langsung meregistrasi dan menyidangkan sendiri laporan politik uang berskala TSM sebagai pelanggaran administratif kabupaten biasa. Pasal 55 dan Pasal 64 menegaskan bahwa pemeriksaan dan pemutusan TSM berada pada Bawaslu RI (atau majelis yang dibentuknya di provinsi), sedangkan daerah bertindak sebagai penemu yang menyampaikan bahan temuan ke pusat.",
+            "visualBlocks": [
+              {
+                "kind": "key_metrics",
+                "afterParagraph": 0,
+                "caption": "Parameter Khusus Pelanggaran Administratif TSM · Pasal 55–71",
+                "items": [
+                  {
+                    "value": "Bawaslu RI",
+                    "label": "Pemutus eksklusif",
+                    "tone": "brass"
+                  },
+                  {
+                    "value": "14 HK",
+                    "label": "Batas putus TSM",
+                    "tone": "danger"
+                  },
+                  {
+                    "value": "DCT–Hasil",
+                    "label": "Rentang pelaporan",
+                    "tone": "neutral"
+                  }
+                ]
+              },
+              {
+                "kind": "comparison",
+                "afterParagraph": 1,
+                "caption": "Dua Kelompok Objek TSM & Sanksi Administratif · Pasal 56 & 69",
+                "panels": [
+                  {
+                    "title": "Objek Pelanggaran TSM (Ps. 56)",
+                    "tone": "danger",
+                    "items": [
+                      "Melanggar tata cara/prosedur administratif Pemilu secara terstruktur, sistematis, dan masif",
+                      "Menjanjikan dan/atau memberi uang atau materi untuk memengaruhi penyelenggara/pemilih secara TSM"
+                    ]
+                  },
+                  {
+                    "title": "Subjek, Pintu & Sanksi (Ps. 57–71)",
+                    "tone": "brass",
+                    "items": [
+                      "Terlapor: calon DPR, DPD, DPRD, hingga Paslon Presiden/Wapres",
+                      "Temuan dari Bawaslu Prov/Kab/Kota atau Laporan warga/peserta/pemantau",
+                      "Jika terbukti: rekomendasi pembatalan calon/paslon ke KPU (Ps. 69)"
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -584,10 +1018,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Panwaslu Kecamatan menerima laporan dugaan pelanggaran administratif tata cara kampanye di wilayahnya. Apa batas kewenangan Panwaslu Kecamatan menurut Pasal 4 ayat (2) Perbawaslu 8/2022?",
           "options": [
-            { "key": "A", "text": "Memutus perkara dan menjatuhkan sanksi teguran tertulis secara langsung." },
-            { "key": "B", "text": "Menerima, memeriksa, mengkaji, dan membuat rekomendasi berjenjang ke Bawaslu Kabupaten/Kota." },
-            { "key": "C", "text": "Menggelar sidang pemeriksaan acara cepat dan menolak permintaan koreksi ke pusat." },
-            { "key": "D", "text": "Melimpahkan berkas langsung ke Mahkamah Konstitusi tanpa kajian awal." }
+            {
+              "key": "A",
+              "text": "Memutus perkara dan menjatuhkan sanksi teguran tertulis secara langsung."
+            },
+            {
+              "key": "B",
+              "text": "Menerima, memeriksa, mengkaji, dan membuat rekomendasi berjenjang ke Bawaslu Kabupaten/Kota."
+            },
+            {
+              "key": "C",
+              "text": "Menggelar sidang pemeriksaan acara cepat dan menolak permintaan koreksi ke pusat."
+            },
+            {
+              "key": "D",
+              "text": "Melimpahkan berkas langsung ke Mahkamah Konstitusi tanpa kajian awal."
+            }
           ],
           "correctKey": "B",
           "optionFeedback": {
@@ -596,7 +1042,9 @@
             "D": "Mahkamah Konstitusi memeriksa perselisihan hasil Pemilu, bukan laporan pelanggaran administratif di kecamatan."
           },
           "explanation": "Pasal 4 ayat (2) menetapkan Panwaslu Kecamatan hanya berwenang mengkaji dan membuat [[term:rekomendasi]] secara berjenjang.",
-          "clauseIds": ["perbawaslu-8-2022:p4"],
+          "clauseIds": [
+            "perbawaslu-8-2022:p4"
+          ],
           "linkedFlashcardId": "fc-d04-u02-01"
         },
         {
@@ -607,10 +1055,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Manakah objek dugaan Pelanggaran Administratif Pemilu yang dapat diselesaikan melalui pemeriksaan acara cepat menurut Pasal 41 ayat (1) Perbawaslu 8/2022?",
           "options": [
-            { "key": "A", "text": "Pelanggaran administratif pada verifikasi administrasi partai politik tingkat pusat." },
-            { "key": "B", "text": "Pelanggaran administratif pada ketentuan kampanye, rekapitulasi hasil suara, atau pungut hitung di TPS luar negeri." },
-            { "key": "C", "text": "Dugaan pelanggaran kode etik penyelenggara pemilu oleh Panwaslu Kelurahan/Desa." },
-            { "key": "D", "text": "Pelanggaran administratif terstruktur, sistematis, dan masif (TSM) oleh pasangan calon." }
+            {
+              "key": "A",
+              "text": "Pelanggaran administratif pada verifikasi administrasi partai politik tingkat pusat."
+            },
+            {
+              "key": "B",
+              "text": "Pelanggaran administratif pada ketentuan kampanye, rekapitulasi hasil suara, atau pungut hitung di TPS luar negeri."
+            },
+            {
+              "key": "C",
+              "text": "Dugaan pelanggaran kode etik penyelenggara pemilu oleh Panwaslu Kelurahan/Desa."
+            },
+            {
+              "key": "D",
+              "text": "Pelanggaran administratif terstruktur, sistematis, dan masif (TSM) oleh pasangan calon."
+            }
           ],
           "correctKey": "B",
           "optionFeedback": {
@@ -619,7 +1079,9 @@
             "D": "Pelanggaran administratif TSM memiliki mekanisme pemeriksaan khusus tersendiri, bukan acara cepat."
           },
           "explanation": "Pasal 41 ayat (1) membatasi acara cepat pada 3 objek: kampanye Pemilu, rekapitulasi hasil penghitungan suara, dan pungut hitung TPS luar negeri.",
-          "clauseIds": ["perbawaslu-8-2022:p41"],
+          "clauseIds": [
+            "perbawaslu-8-2022:p41"
+          ],
           "linkedFlashcardId": "fc-d04-u02-02"
         },
         {
@@ -630,10 +1092,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Terlapor merasa keberatan atas putusan Bawaslu Kabupaten/Kota yang dijatuhkan melalui pemeriksaan acara cepat rekapitulasi, lalu menyerahkan Formulir Model ADM.KOREKSI untuk Bawaslu RI. Bagaimana status hukum permohonan koreksi tersebut?",
           "options": [
-            { "key": "A", "text": "Diterima otomatis oleh Bawaslu RI untuk disidangkan ulang maksimal 1 hari kerja." },
-            { "key": "B", "text": "Dikecualikan, karena putusan pemeriksaan acara cepat tidak dapat diajukan permintaan koreksi ke Bawaslu RI." },
-            { "key": "C", "text": "Dialihkan menjadi permohonan sengketa proses Pemilu dengan batas 12 hari." },
-            { "key": "D", "text": "Ditangani langsung oleh Panwaslu Kecamatan sebagai majelis koreksi tingkat pertama." }
+            {
+              "key": "A",
+              "text": "Diterima otomatis oleh Bawaslu RI untuk disidangkan ulang maksimal 1 hari kerja."
+            },
+            {
+              "key": "B",
+              "text": "Dikecualikan, karena putusan pemeriksaan acara cepat tidak dapat diajukan permintaan koreksi ke Bawaslu RI."
+            },
+            {
+              "key": "C",
+              "text": "Dialihkan menjadi permohonan sengketa proses Pemilu dengan batas 12 hari."
+            },
+            {
+              "key": "D",
+              "text": "Ditangani langsung oleh Panwaslu Kecamatan sebagai majelis koreksi tingkat pertama."
+            }
           ],
           "correctKey": "B",
           "optionFeedback": {
@@ -642,7 +1116,10 @@
             "D": "Kewenangan koreksi hanya dimiliki Bawaslu RI atas putusan sidang biasa Bawaslu Provinsi/Kabupaten/Kota (Pasal 44)."
           },
           "explanation": "Pasal 45 ayat (1) Perbawaslu 8/2022 menegaskan permintaan koreksi (ADM.KOREKSI) [[exception:dikecualikan]] terhadap putusan pemeriksaan acara cepat.",
-          "clauseIds": ["perbawaslu-8-2022:p44", "perbawaslu-8-2022:p45"],
+          "clauseIds": [
+            "perbawaslu-8-2022:p44",
+            "perbawaslu-8-2022:p45"
+          ],
           "linkedFlashcardId": "fc-d04-u02-03"
         },
         {
@@ -653,10 +1130,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Terlapor mengajukan permintaan koreksi yang sah dalam batas 3 Hari kerja terhadap putusan sidang biasa pelanggaran administratif Bawaslu Provinsi. KPU Provinsi menanyakan apakah sanksi administratif pada putusan Provinsi tersebut langsung dijalankan besok sementara koreksi belum diputus Bawaslu RI. Bagaimana ketentuannya menurut Pasal 54 Perbawaslu 8/2022?",
           "options": [
-            { "key": "A", "text": "Pelaksanaan putusan Bawaslu Provinsi ditunda sampai diterbitkannya putusan koreksi oleh Bawaslu RI." },
-            { "key": "B", "text": "Putusan Bawaslu Provinsi tetap wajib dijalankan seketika karena koreksi tidak menunda eksekusi." },
-            { "key": "C", "text": "Putusan dibatalkan otomatis demi hukum segera setelah ADM.KOREKSI diterima loket." },
-            { "key": "D", "text": "Eksekusi diserahkan kepada Panwaslu Kecamatan untuk memilih menunda atau menjalankan." }
+            {
+              "key": "A",
+              "text": "Pelaksanaan putusan Bawaslu Provinsi ditunda sampai diterbitkannya putusan koreksi oleh Bawaslu RI."
+            },
+            {
+              "key": "B",
+              "text": "Putusan Bawaslu Provinsi tetap wajib dijalankan seketika karena koreksi tidak menunda eksekusi."
+            },
+            {
+              "key": "C",
+              "text": "Putusan dibatalkan otomatis demi hukum segera setelah ADM.KOREKSI diterima loket."
+            },
+            {
+              "key": "D",
+              "text": "Eksekusi diserahkan kepada Panwaslu Kecamatan untuk memilih menunda atau menjalankan."
+            }
           ],
           "correctKey": "A",
           "optionFeedback": {
@@ -665,7 +1154,10 @@
             "D": "Panwaslu Kecamatan tidak berwenang mengeksekusi atau menunda putusan pelanggaran administratif tingkat provinsi."
           },
           "explanation": "Pasal 54 Perbawaslu 8/2022 mengatur bahwa apabila terdapat permintaan koreksi, pelaksanaan putusan Bawaslu Provinsi/Kabupaten/Kota [[term:ditunda]] sampai terbitnya putusan koreksi Bawaslu.",
-          "clauseIds": ["perbawaslu-8-2022:p54", "perbawaslu-8-2022:p45"],
+          "clauseIds": [
+            "perbawaslu-8-2022:p54",
+            "perbawaslu-8-2022:p45"
+          ],
           "linkedFlashcardId": "fc-d04-u02-04"
         },
         {
@@ -676,10 +1168,22 @@
           "targetRank": "ahli_pertama",
           "prompt": "Tim pengawas kabupaten menemukan bukti kuat dugaan pembagian uang secara terstruktur, sistematis, dan masif (TSM) oleh calon anggota DPRD Kabupaten lintas seluruh kecamatan. Lembaga mana yang berwenang memutus dan berapa tenggat putusannya menurut Pasal 55, 64, dan 68 Perbawaslu 8/2022?",
           "options": [
-            { "key": "A", "text": "Bawaslu Kabupaten/Kota memutus langsung melalui acara cepat maksimal 3 Hari kerja." },
-            { "key": "B", "text": "Temuan TSM disampaikan kepada Bawaslu RI yang berwenang memeriksa dan memutus paling lama 14 Hari kerja setelah diregistrasi." },
-            { "key": "C", "text": "Panwaslu Kecamatan memutus di lokasi dengan disaksikan oleh Bawaslu Kabupaten/Kota dalam 7 Hari kerja." },
-            { "key": "D", "text": "DKPP RI memeriksa sebagai pelanggaran etik calon peserta Pemilu maksimal 12 hari." }
+            {
+              "key": "A",
+              "text": "Bawaslu Kabupaten/Kota memutus langsung melalui acara cepat maksimal 3 Hari kerja."
+            },
+            {
+              "key": "B",
+              "text": "Temuan TSM disampaikan kepada Bawaslu RI yang berwenang memeriksa dan memutus paling lama 14 Hari kerja setelah diregistrasi."
+            },
+            {
+              "key": "C",
+              "text": "Panwaslu Kecamatan memutus di lokasi dengan disaksikan oleh Bawaslu Kabupaten/Kota dalam 7 Hari kerja."
+            },
+            {
+              "key": "D",
+              "text": "DKPP RI memeriksa sebagai pelanggaran etik calon peserta Pemilu maksimal 12 hari."
+            }
           ],
           "correctKey": "B",
           "optionFeedback": {
@@ -688,7 +1192,11 @@
             "D": "DKPP memeriksa dugaan pelanggaran kode etik Penyelenggara Pemilu, bukan calon peserta Pemilu dalam perkara TSM."
           },
           "explanation": "Temuan TSM oleh Bawaslu Provinsi/Kabupaten/Kota disampaikan kepada [[term:Bawaslu RI]] (Pasal 64) dan diputus paling lama [[deadline:14 Hari kerja]] setelah diregistrasi (Pasal 68).",
-          "clauseIds": ["perbawaslu-8-2022:p55", "perbawaslu-8-2022:p64", "perbawaslu-8-2022:p68"],
+          "clauseIds": [
+            "perbawaslu-8-2022:p55",
+            "perbawaslu-8-2022:p64",
+            "perbawaslu-8-2022:p68"
+          ],
           "linkedFlashcardId": "fc-d04-u02-05"
         }
       ],
@@ -702,7 +1210,11 @@
           "title": "Pemeriksaan Acara Cepat Rekapitulasi & Permohonan Koreksi",
           "isFictionalized": true,
           "entryNodeId": "node-1",
-          "clauseIds": ["perbawaslu-8-2022:p4", "perbawaslu-8-2022:p41", "perbawaslu-8-2022:p45"],
+          "clauseIds": [
+            "perbawaslu-8-2022:p4",
+            "perbawaslu-8-2022:p41",
+            "perbawaslu-8-2022:p45"
+          ],
           "nodes": {
             "node-1": {
               "stepNumber": 1,
@@ -714,7 +1226,10 @@
                   "isSopCompliant": true,
                   "consequenceText": "Majelis memeriksa cepat dugaan pelanggaran tata cara rekapitulasi sebelum pleno penetapan hasil berakhir.",
                   "sopFeedback": "Tepat. Rekapitulasi hasil penghitungan suara termasuk 3 objek pemeriksaan acara cepat (Pasal 41 ayat 1 huruf b Perbawaslu 8/2022).",
-                  "clauseIds": ["perbawaslu-8-2022:p41", "perbawaslu-8-2022:p4"],
+                  "clauseIds": [
+                    "perbawaslu-8-2022:p41",
+                    "perbawaslu-8-2022:p4"
+                  ],
                   "nextNodeId": "node-2"
                 },
                 {
@@ -723,7 +1238,10 @@
                   "isSopCompliant": false,
                   "consequenceText": "Panwaslu Kecamatan tidak berwenang memutus pelanggaran administratif dan penundaan 14 hari melewati jadwal rekapitulasi.",
                   "sopFeedback": "Keliru. Panwaslu Kecamatan hanya membuat rekomendasi (Pasal 4 ayat 2), dan pelanggaran saat rekapitulasi diselesaikan dengan acara cepat.",
-                  "clauseIds": ["perbawaslu-8-2022:p4", "perbawaslu-8-2022:p41"],
+                  "clauseIds": [
+                    "perbawaslu-8-2022:p4",
+                    "perbawaslu-8-2022:p41"
+                  ],
                   "nextNodeId": "node-2"
                 }
               ]
@@ -738,7 +1256,9 @@
                   "isSopCompliant": true,
                   "consequenceText": "Pimpinan memperoleh bahan hukum tepat bahwa putusan pemeriksaan acara cepat tidak dapat diajukan permintaan koreksi ke Bawaslu RI.",
                   "sopFeedback": "Tepat. Sesuai Pasal 45 ayat (1) Perbawaslu 8/2022.",
-                  "clauseIds": ["perbawaslu-8-2022:p45"],
+                  "clauseIds": [
+                    "perbawaslu-8-2022:p45"
+                  ],
                   "nextNodeId": null
                 },
                 {
@@ -747,7 +1267,10 @@
                   "isSopCompliant": false,
                   "consequenceText": "Berkas keliru diproses sebagai koreksi reguler padahal Pasal 45 ayat (1) mengecualikan putusan pemeriksaan acara cepat.",
                   "sopFeedback": "Keliru. Prosedur koreksi Pasal 45–48 hanya berlaku atas putusan pemeriksaan biasa, bukan putusan acara cepat.",
-                  "clauseIds": ["perbawaslu-8-2022:p45", "perbawaslu-8-2022:p48"],
+                  "clauseIds": [
+                    "perbawaslu-8-2022:p45",
+                    "perbawaslu-8-2022:p48"
+                  ],
                   "nextNodeId": null
                 }
               ]
@@ -764,7 +1287,9 @@
           "frontPrompt": "Apa batas kewenangan Panwaslu Kecamatan pada dugaan Pelanggaran Administratif Pemilu menurut Pasal 4 ayat (2)?",
           "backHighlight": "Mengkaji & membuat rekomendasi berjenjang",
           "backContext": "Kewenangan memutus berada di Bawaslu, Bawaslu Provinsi, Bawaslu Kab/Kota, dan Panwaslu LN (ayat 1).",
-          "clauseIds": ["perbawaslu-8-2022:p4"]
+          "clauseIds": [
+            "perbawaslu-8-2022:p4"
+          ]
         },
         {
           "id": "fc-d04-u02-02",
@@ -774,7 +1299,9 @@
           "frontPrompt": "Apa 3 objek Pelanggaran Administratif Pemilu yang diselesaikan melalui pemeriksaan acara cepat (Pasal 41)?",
           "backHighlight": "Kampanye, rekapitulasi, pungut hitung TPSLN",
           "backContext": "Di luar 3 objek tersebut diselesaikan melalui sidang pemeriksaan biasa.",
-          "clauseIds": ["perbawaslu-8-2022:p41"]
+          "clauseIds": [
+            "perbawaslu-8-2022:p41"
+          ]
         },
         {
           "id": "fc-d04-u02-03",
@@ -784,7 +1311,9 @@
           "frontPrompt": "Putusan pelanggaran administratif apa yang dikecualikan dari permintaan koreksi (Model ADM.KOREKSI) ke Bawaslu RI?",
           "backHighlight": "Putusan pemeriksaan acara cepat",
           "backContext": "Diatur tegas dalam Pasal 45 ayat (1) Perbawaslu No. 8 Tahun 2022.",
-          "clauseIds": ["perbawaslu-8-2022:p45"]
+          "clauseIds": [
+            "perbawaslu-8-2022:p45"
+          ]
         },
         {
           "id": "fc-d04-u02-04",
@@ -794,7 +1323,10 @@
           "frontPrompt": "Berapa batas waktu pengajuan koreksi ADM.KOREKSI dan bagaimana dampaknya terhadap eksekusi putusan daerah?",
           "backHighlight": "Maks. 3 Hari kerja · Eksekusi putusan ditunda",
           "backContext": "Diajukan maksimal 3 Hari kerja sejak putusan dibacakan; pelaksanaan putusan daerah ditunda hingga putusan koreksi terbit (Pasal 45 & 54).",
-          "clauseIds": ["perbawaslu-8-2022:p45", "perbawaslu-8-2022:p54"]
+          "clauseIds": [
+            "perbawaslu-8-2022:p45",
+            "perbawaslu-8-2022:p54"
+          ]
         },
         {
           "id": "fc-d04-u02-05",
@@ -804,7 +1336,10 @@
           "frontPrompt": "Siapa yang berwenang memutus Pelanggaran Administratif TSM dan berapa batas waktu putusannya?",
           "backHighlight": "Bawaslu RI · Maks. 14 Hari kerja",
           "backContext": "Bawaslu Prov/Kab/Kota hanya bertindak sebagai penemu yang menyampaikan bahan ke Bawaslu RI (Pasal 55, 64, 68).",
-          "clauseIds": ["perbawaslu-8-2022:p55", "perbawaslu-8-2022:p68"]
+          "clauseIds": [
+            "perbawaslu-8-2022:p55",
+            "perbawaslu-8-2022:p68"
+          ]
         }
       ]
     }

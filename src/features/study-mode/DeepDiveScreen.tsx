@@ -1,11 +1,16 @@
 import React, { useEffect, useState } from "react";
-import type { LegalCascadeLayer, StudyUnit } from "../../../schemas/types";
+import type {
+  DeepDiveVisualBlock,
+  LegalCascadeLayer,
+  StudyUnit,
+} from "../../../schemas/types";
 import {
   getClauseByIdSync,
   isRegistryLoaded,
   loadAllRegulations,
 } from "../../core/regulation-registry";
 import { SemanticText } from "../../components/SemanticText";
+import { VisualBlockRenderer } from "../../components/DeepDiveVisuals";
 import { BottomSheet } from "../../components/BottomSheet";
 import { IconChevronRight, IconClose, IconDoc } from "../../components/Icons";
 
@@ -68,6 +73,15 @@ export const DeepDiveScreen: React.FC<DeepDiveScreenProps> = ({
   const total = deepDive.sections.length;
   const isLast = secIdx >= total - 1;
   const progressPct = Math.round(((secIdx + 1) / total) * 100);
+
+  const visualBlocks = section.visualBlocks ?? [];
+  const getBlockSlot = (b: DeepDiveVisualBlock) =>
+    b.afterParagraph ?? (b.kind === "key_metrics" ? 0 : 1);
+  const blocksAt = (slot: number) =>
+    visualBlocks.filter((b) => getBlockSlot(b) === slot);
+  const trailingBlocks = visualBlocks.filter(
+    (b) => getBlockSlot(b) > section.paragraphs.length
+  );
 
   return (
     <div className="min-h-dvh flex flex-col">
@@ -193,14 +207,26 @@ export const DeepDiveScreen: React.FC<DeepDiveScreenProps> = ({
             {section.heading}
           </h2>
 
+          {blocksAt(0).map((block, bIdx) => (
+            <VisualBlockRenderer key={`v0-${bIdx}`} block={block} />
+          ))}
+
           {section.paragraphs.map((p, idx) => (
-            <p
-              key={idx}
-              className="reading-prose m-0"
-              style={{ color: "var(--text-primary)" }}
-            >
-              <SemanticText text={p} />
-            </p>
+            <React.Fragment key={idx}>
+              <p
+                className="reading-prose m-0"
+                style={{ color: "var(--text-primary)" }}
+              >
+                <SemanticText text={p} />
+              </p>
+              {blocksAt(idx + 1).map((block, bIdx) => (
+                <VisualBlockRenderer key={`v${idx + 1}-${bIdx}`} block={block} />
+              ))}
+            </React.Fragment>
+          ))}
+
+          {trailingBlocks.map((block, bIdx) => (
+            <VisualBlockRenderer key={`vt-${bIdx}`} block={block} />
           ))}
         </section>
 
