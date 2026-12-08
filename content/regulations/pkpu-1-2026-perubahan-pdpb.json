@@ -1,0 +1,52 @@
+{
+  "id": "pkpu-1-2026",
+  "shortTitle": "PKPU No. 1 Tahun 2026 (Perubahan PDPB)",
+  "officialTitle": "Peraturan Komisi Pemilihan Umum Nomor 1 Tahun 2026 tentang Perubahan atas Peraturan Komisi Pemilihan Umum Nomor 1 Tahun 2025 tentang Pemutakhiran Data Pemilih Berkelanjutan",
+  "layer": "pkpu",
+  "number": "1",
+  "year": 2026,
+  "effectiveDate": "2026-07-01",
+  "status": "berlaku",
+  "sourceUrl": "https://peraturan.bpk.go.id/Details/354327/peraturan-kpu-no-1-tahun-2026",
+  "verificationStatus": "draft",
+  "notes": "Mengubah sebagian ketentuan PKPU No. 1 Tahun 2025 tentang PDPB (BN 2026 No. 470).",
+  "clauses": [
+    {
+      "id": "pkpu-1-2026:pi",
+      "documentId": "pkpu-1-2026",
+      "articleLabel": "Pasal I",
+      "sectionTitle": "Pasal I",
+      "verbatimText": "Beberapa ketentuan dalam Peraturan Komisi Pemilihan Umum Nomor 1 Tahun 2025 tentang Pemutakhiran Data Pemilih Berkelanjutan (Berita Negara Republik Indonesia Tahun 2025 Nomor 200) diubah sebagai berikut:\n1. Ketentuan formulir Model A-Rekap Perubahan Provinsi-PDPB sebagaimana tercantum dalam Lampiran X Peraturan Komisi Pemilihan Umum Nomor 1 Tahun 2025 tentang Pemutakhiran Data Pemilih Berkelanjutan diubah, sehingga menjadi sebagaimana tercantum dalam Lampiran X yang merupakan bagian tidak terpisahkan dari Peraturan Komisi ini.\n2. Ketentuan formulir Model A-Daftar Perubahan Pemilih LN-PDPB sebagaimana tercantum dalam Lampiran XII Peraturan Komisi Pemilihan Umum Nomor 1 Tahun 2025 tentang Pemutakhiran Data Pemilih Berkelanjutan diubah, sehingga menjadi sebagaimana tercantum dalam Lampiran XII yang merupakan bagian tidak terpisahkan dari Peraturan Komisi ini.",
+      "steSummary": "Beberapa ketentuan dalam Peraturan Komisi Pemilihan Umum Nomor 1 Tahun 2025 tentang Pemutakhiran Data Pemilih Berkelanjutan (Berita Negara Republik Indonesia Tahun 2025 Nomor...",
+      "keywords": [
+        "komisi",
+        "lampiran",
+        "pemilih",
+        "tercantum",
+        "berkelanjutan",
+        "data",
+        "diubah",
+        "pemilihan"
+      ],
+      "effectiveDate": "2026-07-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2026:pii",
+      "documentId": "pkpu-1-2026",
+      "articleLabel": "Pasal II",
+      "sectionTitle": "Pasal II",
+      "verbatimText": "Peraturan Komisi ini mulai berlaku pada tanggal diundangkan.",
+      "steSummary": "Peraturan Komisi ini mulai berlaku pada tanggal diundangkan.",
+      "keywords": [
+        "berlaku",
+        "diundangkan",
+        "komisi",
+        "mulai",
+        "tanggal"
+      ],
+      "effectiveDate": "2026-07-01",
+      "status": "berlaku"
+    }
+  ]
+}

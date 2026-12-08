@@ -1,0 +1,333 @@
+{
+  "id": "perbawaslu-1-2025",
+  "shortTitle": "Perbawaslu No. 1 Tahun 2025 (Pengawasan PDPB)",
+  "officialTitle": "Peraturan Badan Pengawas Pemilihan Umum Republik Indonesia Nomor 1 Tahun 2025 tentang Pengawasan Pemutakhiran Data Pemilih Berkelanjutan",
+  "layer": "perbawaslu",
+  "number": "1",
+  "year": 2025,
+  "effectiveDate": "2025-09-01",
+  "status": "berlaku",
+  "sourceUrl": "https://peraturan.bpk.go.id/Details/328882/peraturan-bawaslu-no-1-tahun-2025",
+  "verificationStatus": "draft",
+  "notes": "Pedoman pengawasan Pemutakhiran Data Pemilih Berkelanjutan (PDPB) pada masa non-tahapan.",
+  "clauses": [
+    {
+      "id": "perbawaslu-1-2025:p1",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 1",
+      "sectionTitle": "BAB I: KETENTUAN UMUM",
+      "verbatimText": "Dalam Peraturan Badan ini yang dimaksud dengan:\n1. Pemilihan Umum yang selanjutnya disebut Pemilu adalah sarana kedaulatan rakyat untuk memilih anggota Dewan Perwakilan Rakyat, anggota Dewan Perwakilan Daerah, Presiden dan Wakil Presiden, dan untuk memilih anggota Dewan Perwakilan Rakyat Daerah, yang dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil dalam Negara Kesatuan Republik Indonesia berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\n2. Pemilihan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota yang selanjutnya disebut Pemilihan adalah pelaksanaan kedaulatan rakyat di wilayah provinsi dan kabupaten/kota untuk memilih Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota secara langsung dan demokratis.\n3. Badan Pengawas Pemilu yang selanjutnya disebut Bawaslu adalah lembaga penyelenggara Pemilu yang bertugas mengawasi penyelenggaraan Pemilu di seluruh wilayah Negara Kesatuan Republik Indonesia sebagaimana dimaksud dalam undang-undang yang mengatur mengenai Pemilu yang diberikan tugas dan wewenang dalam pengawasan penyelenggaraan Pemilihan berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur mengenai Pemilihan.\n4. Bawaslu Provinsi adalah lembaga penyelenggara Pemilu yang bertugas mengawasi penyelenggaraan Pemilu di wilayah provinsi sebagaimana dimaksud dalam undang-undang yang mengatur mengenai Pemilu yang diberikan tugas dan wewenang dalam pengawasan penyelenggaraan Pemilihan Gubernur dan Wakil Gubernur berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur mengenai Pemilihan, termasuk panitia pengawas Pemilihan Aceh.\n5. Bawaslu Kabupaten/Kota adalah lembaga penyelenggara Pemilu yang bertugas mengawasi penyelenggaraan Pemilu di wilayah kabupaten/kota sebagaimana dimaksud dalam undang-undang yang mengatur mengenai penyelenggara Pemilu yang diberikan tugas dan wewenang dalam pengawasan penyelenggaraan Pemilihan Bupati dan Wakil Bupati serta Walikota dan Wakil Walikota berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur mengenai Pemilihan, termasuk panitia pengawas kabupaten/kota di Provinsi Aceh.\n6. Komisi Pemilihan Umum yang selanjutnya disingkat KPU adalah lembaga penyelenggara Pemilu yang bersifat nasional, tetap, dan mandiri dalam melaksanakan Pemilu sebagaimana dimaksud dalam undang-undang yang mengatur mengenai penyelenggara Pemilu yang diberikan tugas dan wewenang dalam penyelenggaraan Pemilihan berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur mengenai Pemilihan.\n7. Komisi Pemilihan Umum Provinsi yang selanjutnya disebut KPU Provinsi adalah penyelenggara Pemilu di provinsi sebagaimana dimaksud dalam undang-undang yang mengatur mengenai penyelenggara Pemilu yang diberikan tugas dan wewenang dalam penyelenggaraan Pemilihan berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur tentang Pemilihan.\n8. Komisi Pemilihan Umum Kabupaten/Kota yang selanjutnya disebut KPU Kabupaten/Kota adalah penyelenggara Pemilu di kabupaten/kota sebagaimana dimaksud dalam undang-undang yang mengatur mengenai penyelenggara Pemilu yang diberikan tugas menyelenggarakan Pemilihan berdasarkan ketentuan yang diatur dalam undang-undang tentang Pemilihan.\n9. Warga Negara Indonesia yang selanjutnya disingkat WNI adalah orang-orang bangsa Indonesia asli dan orang-orang bangsa lain yang disahkan dengan undang-undang sebagai warga negara.\n10. Pemilih adalah WNI yang pada saat pemutakhiran data pemilih berkelanjutan sudah berumur 17 (tujuh belas) tahun atau lebih, sudah kawin atau sudah pernah kawin.\n11. Data Pemilih adalah data perseorangan dan/atau data agregat penduduk yang terstruktur yang memenuhi persyaratan sebagai Pemilih.\n12. Daftar Pemilih Tetap yang selanjutnya disingkat DPT adalah daftar Pemilih sementara hasil perbaikan akhir yang telah diperbaiki oleh panitia pemungutan suara dan panitia Pemilihan luar negeri, direkapitulasi oleh panitia Pemilihan kecamatan, dan ditetapkan oleh KPU Kabupaten/Kota dan panitia Pemilihan luar negeri serta direkapitulasi di tingkat provinsi dan nasional.\n13. Pemutakhiran Data Pemilih Berkelanjutan yang selanjutnya disingkat PDPB adalah kegiatan untuk memperbaharui Data Pemilih berdasarkan DPT Pemilu atau Pemilihan terakhir dan telah disinkronisasikan dengan data kependudukan secara nasional termasuk luar negeri.\n14. Kartu Tanda Penduduk Elektronik yang selanjutnya disebut KTP-el adalah kartu tanda penduduk yang dilengkapi cip yang merupakan identitas resmi penduduk sebagai bukti diri yang diterbitkan oleh dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil kabupaten/kota.\n15. Uji Petik adalah metode pengawasan yang dilakukan oleh Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota secara langsung di lapangan terhadap sebagian data pemilih untuk memastikan akurasi data dalam penyusunan PDPB.",
+      "steSummary": "Dalam Peraturan Badan ini yang dimaksud dengan: 1. Pemilihan Umum yang selanjutnya disebut Pemilu adalah sarana kedaulatan rakyat untuk memilih anggota Dewan Perwakilan...",
+      "keywords": [
+        "undang",
+        "pemilihan",
+        "pemilu",
+        "mengatur",
+        "kabupaten",
+        "kota",
+        "mengenai",
+        "penyelenggara"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p2",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 2",
+      "sectionTitle": "BAB II: LINGKUP PENGAWASAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan pengawasan PDPB yang dilakukan oleh KPU, KPU Provinsi, dan KPU Kabupaten/Kota.\n(2) Dalam melakukan pengawasan PDPB sebagaimana dimaksud pada ayat (1) Bawaslu, Bawaslu Provinsi, dan/atau Bawaslu Kabupaten/Kota melakukan:\na. perencanaan dan penyusunan program pengawasan PDPB;\nb. pengawasan terhadap penyelenggaraan PDPB sesuai dengan ketentuan peraturan perundang-undangan;\nc. penerimaan pengaduan masyarakat;\nd. tindak lanjut terhadap hasil pengawasan dan pengaduan masyarakat;\ne. pelaporan hasil pengawasan PDPB secara berjenjang; dan\nf. publikasi hasil pengawasan PDPB.\n(3) Pengawasan sebagaimana dimaksud pada ayat (1) bersifat hierarki serta dilakukan sesuai dengan kewenangan masing-masing.",
+      "steSummary": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan pengawasan PDPB yang dilakukan oleh KPU, KPU Provinsi, dan KPU Kabupaten/Kota.",
+      "keywords": [
+        "pengawasan",
+        "bawaslu",
+        "pdpb",
+        "hasil",
+        "kabupaten",
+        "kota",
+        "provinsi",
+        "masing"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p3",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 3",
+      "sectionTitle": "BAB III: MEKANISME PENGAWASAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "Bawaslu, Bawaslu Provinsi, dan/atau Bawaslu Kabupaten/Kota melakukan pengawasan PDPB melalui:\na. pencegahan;\nb. pengawasan langsung;\nc. Uji Petik; dan\nd. pengawasan partisipatif.",
+      "steSummary": "Bawaslu, Bawaslu Provinsi, dan/atau Bawaslu Kabupaten/Kota melakukan pengawasan PDPB melalui: a. pencegahan;",
+      "keywords": [
+        "bawaslu",
+        "pengawasan",
+        "kabupaten",
+        "kota",
+        "langsung",
+        "melalui",
+        "partisipatif",
+        "pdpb"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p4",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 4",
+      "sectionTitle": "BAB III: MEKANISME PENGAWASAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan pencegahan sebagaimana dimaksud dalam\nPasal 3 huruf a sesuai dengan kewenangan masing-masing.\n(2) Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (1) Bawaslu melakukan:\na. penetapan kebijakan mengenai pengawasan PDPB;\nb. konsolidasi data Pemilih hasil pengawasan Pemilu dan Pemilihan terakhir sebagai bahan dalam melakukan pengawasan PDPB;\nc. penyusunan indikator wilayah rawan PDPB berdasarkan variabel hak pilih;\nd. koordinasi dengan KPU terkait pelaksanaan PDPB;\ne. koordinasi dengan kementerian, lembaga pemerintah non kementerian atau lembaga lain yang terkait;\nf. penyampaian imbauan kepada KPU untuk melaksanakan PDPB sesuai dengan ketentuan peraturan perundang-undangan;\ng. pembukaan posko pengaduan masyarakat;\nh. publikasi pengawasan PDPB melalui laman atau media resmi yang dimiliki Bawaslu; dan/atau\ni. supervisi dan monitoring pencegahan pelanggaran dan pengawasan PDPB.\n(3) Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (1) Bawaslu Provinsi melakukan:\na. konsolidasi data Pemilih hasil pengawasan Pemilu dan Pemilihan terakhir di wilayah provinsi sebagai bahan dalam melakukan pengawasan PDPB;\nb. penyusunan peta wilayah rawan PDPB berdasarkan variabel hak pilih;\nc. koordinasi dengan KPU tingkat Provinsi terkait pelaksanaan PDPB;\nd. koordinasi dengan dinas atau instansi terkait ditingkat Provinsi;\ne. penyampaian imbauan kepada KPU Provinsi untuk melaksanakan PDPB sesuai dengan ketentuan peraturan perundang-undangan;\nf. membuka posko pengaduan masyarakat;\ng. publikasi pengawasan PDPB melalui laman atau media resmi yang dimiliki Bawaslu Provinsi; dan/atau\nh. supervisi dan monitoring pencegahan pelanggaran dan pengawasan PDPB.\n(4) Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (1) Bawaslu Kabupaten/Kota melakukan:\na. inventarisasi data Pemilih hasil pengawasan Pemilu dan Pemilihan terakhir sebagai bahan melakukan pengawasan PDPB;\nb. penyusunan peta pemetaan Kelurahan/Desa yang rawan pada dimensi hak pilih; wilayah rawan PDPB berdasarkan variabel hak pilih;\nc. koordinasi dengan dinas atau instansi terkait ditingkat kabupaten/kota antara lain:\n1. KPU Kabupaten/Kota;\n2. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil kabupaten/kota;\n3. Pengadilan Negeri;\n4. lembaga pemasyarakatan dan/atau rumah tahanan negara;\n5. Tentara Nasional Indonesia;\n6. Kepolisian Negara Republik Indonesia;\n7. pemerintahan tingkat kecamatan atau nama lain;\n8. pemerintahan tingkat desa/kelurahan atau nama lain;\n9. rukun tetangga/rukun warga atau sebutan lain; dan/atau\n10. instansi terkait lainnya;\nd. penyampaian imbauan kepada KPU Kabupaten/Kota untuk melaksanakan PDPB sesuai dengan ketentuan peraturan perundang-undangan;\ne. pembukaan membuka posko pengaduan masyarakat, baik secara offline maupun online; dan/atau\nf. publikasi pengawasan PDPB melalui laman atau media resmi yang dimiliki Bawaslu Kabupaten/Kota.\n(5) Koordinasi dengan dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil kabupaten/kota dilakukan untuk mendapatkan informasi mengenai:\na. data penduduk yang melakukan perekaman KTP-el sejak Pemilu atau Pemilihan terakhir;\nb. data penduduk meninggal dunia;\nc. data penduduk beralih status dari penduduk sipil menjadi prajurit Tentara Nasional Indonesia atau anggota Kepolisian Negara Republik Indonesia;\nd. data prajurit Tentara Nasional Indonesia atau anggota Kepolisian Negara Republik Indonesia yang beralih status menjadi penduduk sipil;\ne. data penduduk yang belum genap berumur 17 (tujuh belas) tahun dan sudah kawin atau sudah pernah kawin pada saat dilakukan PDPB; dan\nf. data penduduk yang secara administrasi kependudukan telah melakukan perubahan alamat domisili.\n(6) Koordinasi dengan Pengadilan Negeri dilakukan untuk mendapatkan informasi mengenai putusan Pengadilan Negeri, Pengadilan Tinggi, dan/atau Mahkamah Agung yang mencabut hak politik Pemilih di kabupaten/kota pada Pemilu dan/atau Pemilihan berikutnya.\n(7) Koordinasi dengan lembaga pemasyarakatan dan/atau rumah tahanan negara dilakukan untuk mendapatkan informasi mengenai warga binaan yang dicabut hak politiknya pada Pemilu dan/atau Pemilihan berikutnya.\n(8) Koordinasi dengan Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia dilakukan untuk mendapatkan informasi prajurit TNI/anggota Polri yang telah pensiun pada Pemilu berikutnya atau Pemilih yang telah menjadi prajurit Tentara Nasional Indonesia atau anggota Kepolisian Negara Republik Indonesia pasca penetapan DPT pada Pemilu dan/atau Pemilihan terakhir.\n(9) Koordinasi dengan pemerintahan tingkat kecamatan atau nama lain, pemerintahan tingkat desa/kelurahan atau nama lain, rukun tetangga/rukun warga atau sebutan lain untuk mendapatkan informasi mengenai Pemilih yang sudah tidak memenuhi syarat pada Pemilu dan/atau Pemilihan terakhir.",
+      "steSummary": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan pencegahan sebagaimana dimaksud dalam Pasal 3 huruf a sesuai dengan kewenangan masing-masing.",
+      "keywords": [
+        "pdpb",
+        "pengawasan",
+        "indonesia",
+        "koordinasi",
+        "bawaslu",
+        "data",
+        "kabupaten",
+        "kota"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p5",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 5",
+      "sectionTitle": "BAB III: MEKANISME PENGAWASAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan pengawasan langsung sebagaimana dimaksud dalam Pasal 3 huruf b sesuai dengan kewenangan masing-masing.\n(2) Bawaslu melakukan pengawasan langsung sebagaimana dimaksud pada ayat (1) dengan memastikan:\na. KPU melakukan sinkronisasi Data Pemilih dalam negeri dan luar negeri sebagai bahan PDPB dengan menggunakan sumber data yang diperoleh dari:\n1. DPT Pemilu atau Pemilihan terakhir;\n2. data kependudukan yang dikonsolidasikan setiap 6 (enam) bulan sekali oleh kementerian yang menyelenggarakan urusan di bidang pemerintahan dalam negeri;\n3. data penduduk di luar negeri yang diperoleh dari: a) kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri; b) kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan; c) Kementerian/Lembaga pemerintah nonkementerian yang menyelenggarakan urusan/tugas pemerintahan di bidang pelindungan pekerja migran di Indonesia; dan/atau d) kementerian atau lembaga lain yang terkait;\n4. data Pemilih atau penduduk yang bersumber dari instansi atau lembaga terkait; dan\n5. laporan masyarakat;\nb. KPU melakukan PDPB luar negeri;\nc. KPU melakukan rekapitulasi hasil PDPB luar negeri dan dalam negeri paling sedikit setiap 6 (enam) bulan sekali dalam rapat pleno terbuka;\nd. rapat pleno terbuka penetapan rekapitulasi PDPB yang diselenggarakan KPU melibatkan:\n1. Bawaslu;\n2. kementerian yang menyelenggarakan urusan pemerintahan di bidang dalam negeri;\n3. kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri;\n4. kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan;\n5. bidang imigrasi dan kementerian/lembaga pemerintah nonkementerian yang menyelenggarakan urusan/tugas pemerintahan di bidang pelindungan pekerja migran di Indonesia; dan/atau\n6. kementerian atau lembaga lain yang terkait;\ne. dalam hal pada rapat pleno terbuka terdapat masukan dan tanggapan terkait adanya kekeliruan pada proses dan hasil rekapitulasi PDPB, KPU melakukan tindak lanjut;\nf. KPU menetapkan hasil rekapitulasi PDPB secara nasional dalam Keputusan KPU;\ng. KPU menyampaikan berita acara pleno rekapitulasi kepada:\n1. Bawaslu;\n2. kementerian yang menyelenggarakan urusan pemerintahan di bidang dalam negeri;\n3. kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri;\n4. kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan;\n5. kementerian/lembaga pemerintah nonkementerian yang menyelenggarakan urusan/tugas pemerintahan di bidang pelindungan pekerja migran di Indonesia; dan/atau\n6. kementerian atau lembaga lain yang terkait.; dan/atau\nh. KPU mengumumkan hasil rekapitulasi PDPB tingkat nasional melalui:\n1. laman KPU;\n2. media sosial resmi KPU; dan/atau\n3. aplikasi berbasis teknologi informasi.\n(3) Bawaslu Provinsi melakukan pengawasan langsung sebagaimana pada ayat (1) dengan memastikan:\na. KPU Provinsi melakukan koordinasi dalam proses penyusunan data hasil PDPB;\nb. koordinasi sebagaimana dimaksud pada poin a dilakukan kepada:\n1. Bawaslu Provinsi;\n2. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil provinsi;\n3. instansi vertikal pada kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan;\n4. Tentara Nasional Indonesia;\n5. Kepolisian Negara Republik Indonesia; dan/atau\n6. Instansi terkait lainnya;\nc. koordinasi dilakukan paling singkat setiap 6 (enam) bulan sekali;\nd. KPU Provinsi melakukan rekapitulasi terhadap data hasil PDPB;\ne. rekapitulasi dilakukan dalam rapat pleno terbuka paling singkat setiap 6 (enam) bulan sekali;\nf. rapat pleno terbuka mengundang:\n1. KPU Kabupaten/Kota;\n2. Bawaslu Provinsi;\n3. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil provinsi; dan/atau\n4. instansi terkait lainnya;\ng. dalam hal pada rapat pleno terbuka terdapat masukan dan tanggapan terkait adanya kekeliruan pada proses dan hasil rekapitulasi PDPB, KPU Provinsi melakukan tindak lanjut;\nh. KPU Provinsi menetapkan hasil rekapitulasi PDPB tingkat Provinsi dalam Keputusan KPU Provinsi;\ni. KPU Provinsi menyampaikan Berita Acara pleno rekapitulasi kepada:\n1. Bawaslu Provinsi;\n2. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil provinsi; dan/atau\n3. instansi terkait lainnya;\nj. KPU Provinsi mengumumkan hasil rekapitulasi PDPB tingkat Provinsi melalui:\n1. laman KPU Provinsi;\n2. media sosial resmi KPU Provinsi; atau\n3. aplikasi berbasis teknologi informasi; dan/atau\nk. dalam hal terdapat masukan dan tanggapan masyarakat terhadap penetapan PDPB di tingkat Provinsi, KPU Provinsi melakukan tindak lanjut.\n(4) Bawaslu Kabupaten/Kota melakukan pengawasan langsung sebagaimana dimaksud pada ayat (1) dengan memastikan:\na. KPU Kabupaten/Kota melakukan pengolahan data yang bersumber dari data hasil sinkronisasi sebagaimana dimaksud pada ayat (2) huruf a;\nb. KPU Kabupaten/Kota melakukan koordinasi dengan:\n1. Bawaslu Kabupaten/Kota;\n2. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil kabupaten/kota;\n3. lembaga pemasyarakatan dan/atau rumah tahanan negara;\n4. Tentara Nasional Indonesia;\n5. Kepolisian Negara Republik Indonesia;\n6. pemerintahan tingkat kecamatan atau nama lain;\n7. pemerintahan tingkat desa/kelurahan atau nama lain;\n8. rukun tetangga/rukun warga atau sebutan lain; dan/atau\n9. instansi terkait lainnya;\nc. koordinasi sebagaimana dimaksud dalam huruf b dilakukan paling singkat 3 (tiga) bulan sekali;\nd. KPU Kabupaten/Kota menandai Pemilih yang tidak memenuhi syarat dan menambahkan Pemilih baru;\ne. Pemilih yang tidak memenuhi syarat sebagaimana dimaksud dalam huruf d, yakni Pemilih dengan kriteria:\n1. meninggal dunia;\n2. Pemilih ganda;\n3. belum genap berumur 17 (tujuh belas) tahun dan belum kawin/menikah pada saat dilakukan PDPB;\n4. Pemilih pindah domisili;\n5. Pemilih menjadi prajurit Tentara Nasional Indonesia;\n6. Pemilih menjadi anggota Kepolisian Negara Republik Indonesia;\n7. warga negara asing; dan\n8. Pemilih yang telah dicabut hak politiknya oleh pengadilan yang telah berkekuatan hukum tetap;\nf. Pemilih baru sebagaimana dimaksud dalam huruf d, meliputi:\n1. Pemilih yang genap berumur 17 (tujuh belas) tahun pada saat dilakukan PDPB, sudah kawin atau sudah pernah kawin;\n2. Pemilih yang telah berubah status dari prajurit Tentara Nasional Indonesia atau anggota Kepolisian Negara Republik Indonesia menjadi sipil;\n3. mantan terpidana yang telah selesai menjalani pidana tambahan pencabutan hak politik; dan\n4. Pemilih pindah masuk;\ng. Pemilih sebagaimana dimaksud dalam huruf e dan huruf f dibuktikan dengan dokumen administrasi kependudukan atau dokumen pendukung lain yang sah;\nh. KPU Kabupaten/Kota menyusun daftar pemilih hasil PDPB dan melakukan rekapitulasi;\ni. rekapitulasi sebagaimana dimaksud dalam huruf h dilakukan pada rapat pleno terbuka paling singkat 3 (tiga) bulan sekali;\nj. rapat pleno terbuka sebagaimana dimaksud dalam huruf i mengundang:\n1. Bawaslu Kabupaten/Kota;\n2. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil kabupaten/kota; dan/atau\n3. instansi terkait lainnya;\nk. dalam hal pada rapat pleno terbuka terdapat masukan dan tanggapan terkait adanya kekeliruan pada proses dan hasil rekapitulasi PDPB, KPU Kabupaten/Kota melakukan tindak lanjut;\nl. KPU Kabupaten/Kota menetapkan hasil rekapitulasi PDPB tingkat Kabupaten/Kota dalam Keputusan KPU Kabupaten/Kota;\nm. KPU Kabupaten/Kota menyampaikan Berita acara pleno rekapitulasi kepada:\n1. Bawaslu Kabupaten/Kota;\n2. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil Kabupaten/Kota; dan/atau\n3. instansi terkait lainnya;\nn. KPU Kabupaten/Kota mengumumkan hasil rekapitulasi PDPB tingkat Kabupaten/Kota melalui:\n1. laman KPU Kabupaten/Kota;\n2. media sosial resmi KPU Kabupaten/Kota; atau\n3. aplikasi berbasis teknologi informasi; dan/atau\no. dalam hal terdapat masukan dan tanggapan masyarakat terhadap penetapan PDPB di tingkat Kabupaten/Kota, KPU Kabupaten/Kota melakukan tindak lanjut.",
+      "steSummary": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan pengawasan langsung sebagaimana dimaksud dalam Pasal 3 huruf b sesuai dengan kewenangan masing-masing.",
+      "keywords": [
+        "kabupaten",
+        "kota",
+        "provinsi",
+        "bidang",
+        "pdpb",
+        "menyelenggarakan",
+        "urusan",
+        "rekapitulasi"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p6",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 6",
+      "sectionTitle": "BAB III: MEKANISME PENGAWASAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan Uji Petik sebagaimana dimaksud dalam Pasal 3 huruf c sesuai dengan kewenangan masing-masing.\n(2) Bawaslu Kabupaten/Kota melakukan Uji Petik sebagaimana dimaksud pada ayat (1) dengan cara:\na. mendapatkan bahan Uji Petik yang bersumber dari:\n1. data Pemilih yang bersumber dari hasil pengawasan pada Pemilu atau Pemilihan terakhir;\n2. data Pemilih yang bersumber dari KPU, KPU Provinsi, dan KPU Kabupaten/Kota atau bersumber dari lembaga/instansi lain yang berwenang;\n3. data Pemilih berkelanjutan hasil pemutakhiran yang sudah ditetapkan oleh KPU, KPU Provinsi, dan KPU Kabupaten/Kota; dan/atau\n4. pengaduan masyarakat yang disampaikan kepada Bawaslu;\nb. melakukan koordinasi dengan:\n1. dinas yang menyelenggarakan urusan di bidang Pendidikan;\n2. lembaga pemasyarakatan dan/atau rumah tahanan negara;\n3. Tentara Nasional Indonesia;\n4. Kepolisian Negara Republik Indonesia;\n5. pemerintahan tingkat kecamatan atau nama lain, pemerintahan tingkat desa/kelurahan atau nama lain, rukun tetangga/rukun warga atau sebutan lain;\n6. panti sosial; dan/atau\n7. instansi terkait lainnya;\nc. melakukan langkah kegiatan Uji Petik sebagai berikut:\n1. menentukan sampel data yang akan divalidasi atau dilakukan pengujian;\n2. sampel data dapat berupa varian atau kombinasi data yang merupakan: a) data Pemilih yang tidak memenuhi syarat sebagai Pemilih; b) data Pemilih baru, dan/atau c) data Pemilih yang sudah ditetapkan oleh KPU sebagai hasil PDPB;\n3. menguji validitas data dengan melakukan: a) verifikasi faktual; dan/atau b) penyandingan dokumen;\n4. menyusun laporan hasil Uji Petik; dan\n5. dalam hal ditemukan adanya ketidaksesuaian data berdasarkan Uji Petik, Bawaslu Kabupaten/Kota melakukan tindak lanjut dengan menyampaikan kepada KPU Kabupaten/Kota untuk dilakukan perbaikan; dan\nd. menyampaikan laporan hasil Uji Petik kepada Bawaslu Provinsi.\n(3) Dalam pelaksanaan Uji Petik yang dilakukan Bawaslu Kabupaten/Kota sebagaimana dimaksud pada ayat (2), Bawaslu Provinsi melakukan:\na. konsolidasi laporan hasil Uji Petik sebagaimana dimaksud pada ayat (2) huruf d yang dilakukan oleh Bawaslu Kabupaten/Kota;\nb. pengawasan pemutakhiran data Pemilih ditingkat Provinsi berdasarkan bahan konsolidasi data hasil Uji Petik ditingkat Provinsi;\nc. meneruskan kepada KPU Provinsi dalam hal terdapat saran perbaikan Bawaslu Kabupaten/Kota dari hasil Uji Petik yang tidak ditindaklanjuti oleh KPU Kabupaten/Kota; dan\nd. menyampaikan laporan hasil konsolidasi data Uji Petik di wilayah Provinsi kepada Bawaslu.\n(4) Dalam pelaksanaan Uji Petik yang dilakukan Bawaslu Kabupaten/Kota sebagaimana dimaksud pada ayat (2), Bawaslu melakukan:\na. konsolidasi data terhadap laporan hasil Uji Petik sebagaimana dimaksud pada ayat (3) huruf d yang dilakukan oleh Bawaslu Provinsi; dan\nb. pengawasan pemutakhiran data Pemilih ditingkat nasional berdasarkan bahan laporan hasil Uji Petik yang dikonsolidasi oleh Bawaslu.",
+      "steSummary": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan Uji Petik sebagaimana dimaksud dalam Pasal 3 huruf c sesuai dengan kewenangan masing-masing.",
+      "keywords": [
+        "bawaslu",
+        "data",
+        "petik",
+        "hasil",
+        "kabupaten",
+        "kota",
+        "provinsi",
+        "pemilih"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p7",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 7",
+      "sectionTitle": "BAB III: MEKANISME PENGAWASAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "Kegiatan pengawasan partisipatif sebagaimana dimaksud dalam Pasal 3 huruf d dilaksanakan sesuai dengan ketentuan dalam peraturan Bawaslu yang mengatur mengenai pengawasan partisipatif.",
+      "steSummary": "Kegiatan pengawasan partisipatif sebagaimana dimaksud dalam Pasal 3 huruf d dilaksanakan sesuai dengan ketentuan dalam peraturan Bawaslu yang mengatur mengenai pengawasan partisipatif.",
+      "keywords": [
+        "partisipatif",
+        "pengawasan",
+        "bawaslu",
+        "kegiatan",
+        "mengatur",
+        "mengenai"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p8",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 8",
+      "sectionTitle": "BAB IV: LAPORAN HASIL PENGAWASAN DAN TINDAK LANJUT HASIL PENGAWASAN",
+      "verbatimText": "Dalam melakukan pengawasan PDPB sebagaimana dimaksud dalam Pasal 3 huruf b dan huruf c, Bawaslu, Bawaslu Provinsi dan Bawaslu Kabupaten/Kota menuangkan hasil pengawasan dalam Formulir Model A laporan hasil pengawasan yang tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Badan ini.",
+      "steSummary": "Dalam melakukan pengawasan PDPB sebagaimana dimaksud dalam Pasal 3 huruf b dan huruf c, Bawaslu, Bawaslu Provinsi dan Bawaslu Kabupaten/Kota menuangkan hasil pengawasan dalam...",
+      "keywords": [
+        "bawaslu",
+        "pengawasan",
+        "hasil",
+        "badan",
+        "bagian",
+        "formulir",
+        "kabupaten",
+        "kota"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p9",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 9",
+      "sectionTitle": "BAB IV: LAPORAN HASIL PENGAWASAN DAN TINDAK LANJUT HASIL PENGAWASAN",
+      "verbatimText": "(1) Dalam hal terdapat kekeliruan terhadap penyelenggaraan PDPB, Bawaslu, Bawaslu Provinsi, atau Bawaslu Kabupaten/Kota menindaklanjuti dengan menyampaikan saran perbaikan secara tertulis kepada KPU, KPU Provinsi, atau KPU Kabupaten/Kota sesuai tingkatan.\n(2) Bawaslu, Bawaslu Provinsi, atau Bawaslu Kabupaten/Kota melakukan pengawasan terhadap tindak lanjut penyampaian saran perbaikan sebagaimana dimaksud pada ayat (1) yang dilakukan oleh KPU, KPU Provinsi, atau KPU Kabupaten/Kota.\n(3) Bawaslu, Bawaslu Provinsi, atau Bawaslu Kabupaten/Kota menuangkan hasil pengawasan sebagaimana dimaksud pada ayat (2) dalam Formulir Model A.",
+      "steSummary": "(1) Dalam hal terdapat kekeliruan terhadap penyelenggaraan PDPB, Bawaslu, Bawaslu Provinsi, atau Bawaslu Kabupaten/Kota menindaklanjuti dengan menyampaikan saran perbaikan...",
+      "keywords": [
+        "bawaslu",
+        "kabupaten",
+        "kota",
+        "provinsi",
+        "pengawasan",
+        "perbaikan",
+        "saran",
+        "terhadap"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p10",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 10",
+      "sectionTitle": "BAB V: PENGAWASAN SISTEM INFORMASI DATA PEMILIH",
+      "verbatimText": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan pengawasan terhadap penggunaan sistem informasi data Pemilih dalam penyelenggaraan PDPB yang dilakukan oleh KPU, KPU Provinsi, dan KPU Kabupaten/Kota sesuai dengan kewenangan masing-masing.\n(2) Pengawasan sebagaimana dimaksud pada ayat (1) dilakukan dengan cara:\na. berkoordinasi dengan KPU terkait dengan akses pembacaan data pada sistem informasi data Pemilih dalam penyelenggaraan PDPB;\nb. mencermati hasil rekapitulasi dan penetapan PDPB dan/atau hasil rekapitulasi dan penetapan PDPB dengan sistem informasi data Pemilih; dan\nc. memastikan proses penyelenggaraan PDPB melalui sistem informasi data Pemilih tidak menghilangkan dan/atau merugikan hak pilih WNI.",
+      "steSummary": "(1) Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota melakukan pengawasan terhadap penggunaan sistem informasi data Pemilih dalam penyelenggaraan PDPB yang dilakukan...",
+      "keywords": [
+        "data",
+        "pdpb",
+        "informasi",
+        "pemilih",
+        "sistem",
+        "bawaslu",
+        "penyelenggaraan",
+        "hasil"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p11",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 11",
+      "sectionTitle": "BAB V: PENGAWASAN SISTEM INFORMASI DATA PEMILIH",
+      "verbatimText": "(1) Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota, wajib menjaga kerahasiaan data setelah mendapatkan akses pembacaan data pada sistem informasi data Pemilih sebagaimana dimaksud dalam Pasal 10.\n(2) Dalam hal terdapat permasalahan hukum terkait dengan kerahasiaan data sebagaimana dimaksud pada ayat (1), diselesaikan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "(1) Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota, wajib menjaga kerahasiaan data setelah mendapatkan akses pembacaan data pada sistem informasi data Pemilih sebagaimana...",
+      "keywords": [
+        "data",
+        "bawaslu",
+        "kerahasiaan",
+        "akses",
+        "diselesaikan",
+        "hukum",
+        "informasi",
+        "kabupaten"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p12",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 12",
+      "sectionTitle": "BAB V: PENGAWASAN SISTEM INFORMASI DATA PEMILIH",
+      "verbatimText": "Pengawasan terhadap penggunaan sistem informasi data Pemilih sebagaimana dimaksud dalam Pasal 10 ditetapkan oleh Bawaslu.",
+      "steSummary": "Pengawasan terhadap penggunaan sistem informasi data Pemilih sebagaimana dimaksud dalam Pasal 10 ditetapkan oleh Bawaslu.",
+      "keywords": [
+        "bawaslu",
+        "data",
+        "ditetapkan",
+        "informasi",
+        "pemilih",
+        "pengawasan",
+        "penggunaan",
+        "sistem"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p13",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 13",
+      "sectionTitle": "BAB VI: PELAPORAN HASIL PENGAWASAN",
+      "verbatimText": "(1) Bawaslu Provinsi dan Bawaslu Kabupaten/Kota melaporkan hasil pengawasan PDPB kepada Bawaslu secara berjenjang sesuai dengan tingkatannya.\n(2) Laporan sebagaimana dimaksud pada ayat (1) terdiri atas:\na. laporan periodik; dan\nb. laporan akhir.\n(3) Laporan periodik sebagaimana dimaksud pada ayat (2) huruf a merupakan laporan yang disampaikan secara berkala yakni setiap 6 (enam) bulan sekali.\n(4) Laporan akhir sebagaimana dimaksud pada ayat (2) huruf b merupakan laporan yang disampaikan pada akhir tahun.\n(5) Selain laporan hasil pengawasan sebagaimana dimaksud pada ayat (2), Bawaslu Provinsi dan Bawaslu Kabupaten/Kota memberikan laporan sewaktu-waktu sesuai kebutuhan secara berjenjang.",
+      "steSummary": "(1) Bawaslu Provinsi dan Bawaslu Kabupaten/Kota melaporkan hasil pengawasan PDPB kepada Bawaslu secara berjenjang sesuai dengan tingkatannya.",
+      "keywords": [
+        "laporan",
+        "bawaslu",
+        "akhir",
+        "berjenjang",
+        "disampaikan",
+        "hasil",
+        "kabupaten",
+        "kota"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p14",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 14",
+      "sectionTitle": "BAB VII: PEMBINAAN",
+      "verbatimText": "(1) Bawaslu melakukan pembinaan kepada Bawaslu Provinsi dan Bawaslu Kabupaten/Kota terhadap pelaksanaan pengawasan PDPB.\n(2) Bawaslu Provinsi melakukan pembinaan kepada Bawaslu Kabupaten/Kota terhadap pelaksanaan pengawasan PDPB.\n(3) Pembinaan oleh Bawaslu dan Bawaslu Provinsi dilakukan dengan cara:\na. supervisi;\nb. koordinasi;\nc. monitoring; dan\nd. asistensi.",
+      "steSummary": "(1) Bawaslu melakukan pembinaan kepada Bawaslu Provinsi dan Bawaslu Kabupaten/Kota terhadap pelaksanaan pengawasan PDPB.",
+      "keywords": [
+        "bawaslu",
+        "pembinaan",
+        "provinsi",
+        "kabupaten",
+        "kepada",
+        "kota",
+        "pdpb",
+        "pelaksanaan"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p15",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 15",
+      "sectionTitle": "BAB VIII: KERJA SAMA PENGAWASAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota dapat melakukan kerja sama dengan pihak mitra dalam Pengawasan PDPB sesuai Peraturan Bawaslu yang mengatur mengenai kerja sama.",
+      "steSummary": "Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota dapat melakukan kerja sama dengan pihak mitra dalam Pengawasan PDPB sesuai Peraturan Bawaslu yang mengatur mengenai kerja sama.",
+      "keywords": [
+        "bawaslu",
+        "kerja",
+        "sama",
+        "kabupaten",
+        "kota",
+        "mengatur",
+        "mengenai",
+        "mitra"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-1-2025:p16",
+      "documentId": "perbawaslu-1-2025",
+      "articleLabel": "Pasal 16",
+      "sectionTitle": "BAB IX: KETENTUAN PENUTUP",
+      "verbatimText": "Peraturan Badan ini mulai berlaku pada tanggal diundangkan. LAMPIRAN PERATURAN BADAN PENGAWAS PEMILIHAN UMUM REPUBLIK INDONESIA NOMOR 1 TAHUN 2025 TENTANG PENGAWASAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN FORMULIR MODEL A LAPORAN HASIL PENGAWASAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN NOMOR …/LHP/PM.../…/202… I. Data Pengawas Pemilu\na. Nama Pelaksana Tugas Pengawasan : ..........................................................\nb. Jabatan : ..........................................................\nc. Nomor Surat Perintah Tugas : ..........................................................\nd. Tanggal Surat Perintah Tugas : ..........................................................\ne. Alamat : .......................................................... II. Kegiatan Pengawasan Kegiatan :\na. Bentuk : .............................................................................\nb. Tujuan : .............................................................................\nc. Sasaran : .............................................................................\nd. Waktu dan Tempat : ............................................................................. III. Uraian Singkat Hasil Pengawasan ................................................................................................................................ ................................................................................................................................ ................................................................................................................................ ................................................................................................................................ ................................................................................................................................ ................................................................................................................................ ................................................................................................................................ ……………,…………..,20…. Pengawas Pemilu ........................................ Ketua/Anggota Pengawas Pemilu KETUA BADAN PENGAWAS PEMILIHAN UMUM REPUBLIK INDONESIA, ttd. RAHMAT BAGJA",
+      "steSummary": "Peraturan Badan ini mulai berlaku pada tanggal diundangkan.",
+      "keywords": [
+        "pengawas",
+        "pengawasan",
+        "badan",
+        "data",
+        "pemilu",
+        "tugas",
+        "berkelanjutan",
+        "hasil"
+      ],
+      "effectiveDate": "2025-09-01",
+      "status": "berlaku"
+    }
+  ]
+}

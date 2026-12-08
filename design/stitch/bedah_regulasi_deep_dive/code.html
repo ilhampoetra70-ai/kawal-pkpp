@@ -1,0 +1,272 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bedah Regulasi — Deep Dive — Kawal PKPP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F7F3EB',
+        'on-background': '#1B2230',
+        'surface': '#FDFBF7',
+        'on-surface': '#1B2230',
+        'surface-subtle': '#F4F0E8',
+        'on-surface-subtle': '#404756',
+        'on-surface-muted': '#575E6F',
+        'primary': '#1B2230',
+        'on-primary': '#FDFBF7',
+        'primary-container': '#DCE2F6',
+        'on-primary-container': '#151C29',
+        'secondary': '#1E4D40',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#C9FBE9',
+        'on-secondary-container': '#002018',
+        'error': '#A63D2F',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#410000',
+        'accent-brass': '#A88339',
+        'accent-brass-container': '#FFEFD7',
+        'on-accent-brass-container': '#271900',
+        'outline': '#E2DDD2',
+        'outline-strong': '#C9C6BF',
+        'highlight-sand': '#EFE4C8',
+      },
+      borderRadius: {
+        'xs': '3px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Source Serif 4"', 'sans-serif'],
+        'title': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <!-- Focus Mode Root: No bottom nav, no desktop rail, no XP, no timer -->
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="w-full max-w-xl mx-auto px-page-margin pt-gutter-md pb-gutter-sm flex items-center gap-gutter-sm">
+      <!-- Close Icon (X) -->
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tutup bedah regulasi" class="-ml-2 inline-flex items-center justify-center w-11 h-11 shrink-0 rounded text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <!-- Thin Reading Progress Bar -->
+      <div class="flex-1 h-1.5 bg-surface-subtle rounded-full overflow-hidden" role="progressbar" aria-label="Kemajuan bacaan" aria-valuenow="1" aria-valuemin="0" aria-valuemax="3">
+        <div class="h-full w-1/3 bg-primary rounded-full"></div>
+      </div>
+
+      <!-- Compact Outline Button: Daftar isi -->
+      <button id="open-toc-btn" type="button" class="shrink-0 inline-flex items-center justify-center min-h-[44px] px-3 py-1.5 rounded border border-outline bg-surface text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span data-design-text-token="label-md">Daftar isi</span>
+      </button>
+    </header>
+
+    <!-- Legal Cascade Breadcrumb Strip -->
+    <nav aria-label="Hierarki regulasi" class="w-full max-w-xl mx-auto px-page-margin py-gutter-xs flex items-center gap-1.5 flex-wrap">
+      <span class="inline-flex items-center px-2.5 py-1 rounded-sm bg-primary text-on-primary font-label text-label-md" data-design-text-token="label-md">
+        UU Pemilu
+      </span>
+      <svg class="w-3.5 h-3.5 shrink-0 text-on-surface-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+      <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">
+        Perbawaslu
+      </span>
+      <svg class="w-3.5 h-3.5 shrink-0 text-on-surface-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+      <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">
+        Tugas PKPP
+      </span>
+    </nav>
+
+    <!-- Main Editorial Reading Column -->
+    <main class="flex-1 w-full max-w-xl mx-auto px-page-margin pt-gutter-md pb-28 flex flex-col gap-gutter-lg">
+
+      <!-- Serif Title -->
+      <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+        Kewenangan Pengawasan Bawaslu dalam UU Pemilu
+      </h1>
+
+      <!-- Structured Lecture Body -->
+      <section class="flex flex-col gap-gutter-sm max-w-prose">
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+          1. Batas Waktu Penanganan
+        </h2>
+        <p class="font-body text-body-md leading-relaxed text-on-surface text-pretty" data-design-text-token="body-md">
+          Pengawas memeriksa kelengkapan <strong class="font-semibold text-primary">syarat formil</strong> dan <strong class="font-semibold text-primary">syarat materil</strong> sebelum registrasi. Batas waktu penanganan temuan dan laporan adalah <span class="inline-block px-1.5 py-0.5 rounded-xs bg-highlight-sand text-on-surface font-semibold tabular-nums">7 hari</span> sejak diterima dan diregistrasi. Laporan yang melewati batas waktu <span class="font-semibold text-on-surface border-b border-error">tidak dapat</span> diregistrasi, <span class="font-semibold text-on-surface border-b border-error">kecuali</span> ditentukan lain oleh peraturan.
+        </p>
+      </section>
+
+      <!-- Verbatim Law Box -->
+      <aside aria-label="Bunyi pasal asli UU Pemilu" class="bg-surface border border-outline border-l-2 border-l-primary rounded p-gutter-md flex flex-col gap-gutter-sm">
+        <span class="font-mono text-mono-sm uppercase text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">
+          BUNYI PASAL ASLI · UU PEMILU
+        </span>
+        <blockquote class="pl-3 border-l border-outline font-headline text-body-md leading-relaxed text-on-surface text-pretty" data-design-text-token="body-md">
+          “Bawaslu bertugas menyusun standar tata laksana pengawasan Penyelenggaraan Pemilu dan mengawasi pelaksanaan tahapan yang meliputi pemutakhiran data pemilih, pencalonan, kampanye, serta pemungutan dan penghitungan suara.”
+        </blockquote>
+        <div id="pasal-utuh-extra" class="hidden pl-3 border-l border-outline font-body text-body-sm leading-relaxed text-on-surface-subtle text-pretty">
+          Pasal 93 huruf b dan c UU No. 7 Tahun 2017 menegaskan bahwa hasil pengawasan wajib dituangkan dalam laporan resmi sebelum diteruskan sebagai temuan atau bahan kajian dugaan pelanggaran.
+        </div>
+        <div>
+          <button id="toggle-pasal-btn" type="button" aria-expanded="false" class="inline-flex items-center min-h-[44px] text-primary font-label text-label-md underline underline-offset-4 decoration-outline-strong hover:decoration-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="label-md">Buka pasal utuh</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Critical Note Box -->
+      <aside aria-label="Detail dan pengecualian" class="bg-surface border border-outline border-l-2 border-l-error rounded p-gutter-md flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase text-error" data-design-text-token="label-sm">
+          PERHATIKAN DETAIL &amp; PENGECUALIAN
+        </span>
+        <ul class="flex flex-col gap-2.5 pl-4 list-disc font-body text-body-sm leading-relaxed text-on-surface-subtle tabular-nums">
+          <li data-design-text-token="body-sm">
+            Batas waktu penanganan temuan dan laporan pelanggaran adalah <span class="inline-block px-1.5 py-0.5 rounded-xs bg-highlight-sand text-on-surface font-semibold tabular-nums">7 hari kerja</span> setelah registrasi, dan dapat diperpanjang paling lama 7 hari kerja untuk klarifikasi tambahan.
+          </li>
+          <li data-design-text-token="body-sm">
+            Kewenangan memutus pelanggaran administrasi berada pada <strong class="font-semibold text-primary">pleno Bawaslu</strong>, <span class="font-semibold text-on-surface border-b border-error">bukan pada petugas penerima</span> laporan atau PKPP Ahli Pertama.
+          </li>
+        </ul>
+      </aside>
+
+    </main>
+
+    <!-- Bottom Sticky Bar -->
+    <footer class="fixed bottom-0 inset-x-0 z-20 bg-surface border-t border-outline">
+      <div class="w-full max-w-xl mx-auto px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <span class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">
+          Bagian 1 dari 3
+        </span>
+
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center min-h-[48px] px-5 py-3 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+          <span data-design-text-token="label-lg">Lanjut: Perbawaslu</span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Chapter Jump Bottom Sheet (Daftar isi, hidden by default) -->
+  <div id="toc-sheet" class="hidden fixed inset-0 z-30 flex items-end justify-center bg-on-surface/30" role="dialog" aria-modal="true" aria-labelledby="toc-title">
+    <div class="w-full max-w-xl bg-surface border-t border-outline rounded-t p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-4">
+        <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">DAFTAR ISI · BEDAH REGULASI</span>
+        <button id="close-toc-btn" type="button" aria-label="Tutup daftar isi" class="-mr-2 inline-flex items-center justify-center w-11 h-11 rounded text-on-surface hover:bg-surface-subtle">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h2 id="toc-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+        Hierarki Materi Unit 1
+      </h2>
+      <ol class="flex flex-col divide-y divide-outline border-t border-outline">
+        <li class="py-3 flex items-center justify-between gap-3">
+          <span class="font-body text-body-md font-medium text-primary" data-design-text-token="body-md">1. UU Pemilu: Lingkup Kewenangan</span>
+          <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Aktif</span>
+        </li>
+        <li class="py-3 flex items-center justify-between gap-3">
+          <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">2. Perbawaslu: Alur Penanganan</span>
+          <span class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">4 mnt</span>
+        </li>
+        <li class="py-3 flex items-center justify-between gap-3">
+          <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">3. PermenPAN-RB: Tugas PKPP</span>
+          <span class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">4 mnt</span>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var openToc = document.getElementById('open-toc-btn');
+      var closeToc = document.getElementById('close-toc-btn');
+      var tocSheet = document.getElementById('toc-sheet');
+      if (openToc && closeToc && tocSheet) {
+        openToc.addEventListener('click', function () {
+          tocSheet.classList.remove('hidden');
+        });
+        closeToc.addEventListener('click', function () {
+          tocSheet.classList.add('hidden');
+        });
+        tocSheet.addEventListener('click', function (e) {
+          if (e.target === tocSheet) tocSheet.classList.add('hidden');
+        });
+      }
+
+      var togglePasal = document.getElementById('toggle-pasal-btn');
+      var extraPasal = document.getElementById('pasal-utuh-extra');
+      if (togglePasal && extraPasal) {
+        togglePasal.addEventListener('click', function () {
+          var isHidden = extraPasal.classList.contains('hidden');
+          extraPasal.classList.toggle('hidden');
+          togglePasal.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          togglePasal.querySelector('span').textContent = isHidden ? 'Tutup pasal utuh' : 'Buka pasal utuh';
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

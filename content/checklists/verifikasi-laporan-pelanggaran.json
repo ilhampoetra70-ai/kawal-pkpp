@@ -1,0 +1,64 @@
+{
+  "id": "verifikasi-laporan-pelanggaran",
+  "title": "Checklist Verifikasi Laporan Pelanggaran",
+  "shortTitle": "Verifikasi Laporan",
+  "workContext": "tahapan_pemilu",
+  "relatedDomainIds": ["d04-penanganan-pelanggaran"],
+  "contentVersion": 1,
+  "verificationStatus": "draft",
+  "sections": [
+    {
+      "id": "sec-formal-laporan",
+      "heading": "SYARAT FORMAL (PASAL 15 AYAT 3)",
+      "items": [
+        {
+          "id": "vl-01",
+          "label": "Nama dan alamat Pelapor tercatat lengkap sesuai identitas",
+          "required": true,
+          "clauseIds": ["perbawaslu-7-2022:p15"]
+        },
+        {
+          "id": "vl-02",
+          "label": "Pihak Terlapor diidentifikasi jelas pada berkas laporan",
+          "required": true,
+          "clauseIds": ["perbawaslu-7-2022:p15"]
+        },
+        {
+          "id": "vl-03",
+          "label": "Waktu penyampaian laporan tidak melebihi batas 7 hari kerja sejak diketahui",
+          "required": true,
+          "clauseIds": ["perbawaslu-7-2022:p15", "uu-7-2017-pemilu:p454"]
+        }
+      ]
+    },
+    {
+      "id": "sec-materiel-laporan",
+      "heading": "SYARAT MATERIEL & BUKTI (PASAL 15 AYAT 4 & PASAL 13)",
+      "items": [
+        {
+          "id": "vl-04",
+          "label": "Waktu dan tempat kejadian dugaan pelanggaran tercantum spesifik",
+          "required": true,
+          "clauseIds": ["perbawaslu-7-2022:p15"]
+        },
+        {
+          "id": "vl-05",
+          "label": "Uraian kejadian dugaan pelanggaran disusun kronologis dan jelas",
+          "required": true,
+          "clauseIds": ["perbawaslu-7-2022:p15"],
+          "exampleComparison": {
+            "goodExample": "Pada Minggu 12 Oktober pukul 19.30 WIB di Lapangan Desa X, terlapor membagikan bahan kampanye di luar jadwal yang ditetapkan KPU.",
+            "badExample": "Terlapor sering melanggar aturan kampanye di desa kami sejak beberapa hari yang lalu.",
+            "whyItMatters": "Kejelasan waktu, tempat, dan kronologi menjadi syarat materiel agar laporan dapat diregistrasi dan ditindaklanjuti."
+          }
+        },
+        {
+          "id": "vl-06",
+          "label": "Bukti pendukung tersedia (surat 3 rangkap atau media elektronik)",
+          "required": true,
+          "clauseIds": ["perbawaslu-7-2022:p13", "perbawaslu-7-2022:p15"]
+        }
+      ]
+    }
+  ]
+}

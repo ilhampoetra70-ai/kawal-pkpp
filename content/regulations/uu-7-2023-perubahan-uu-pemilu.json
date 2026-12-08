@@ -1,0 +1,52 @@
+{
+  "id": "uu-7-2023-pemilu",
+  "shortTitle": "UU No. 7 Tahun 2023 (Perubahan UU Pemilu)",
+  "officialTitle": "Undang-Undang Republik Indonesia Nomor 7 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2022 tentang Perubahan atas Undang-Undang Nomor 7 Tahun 2017 tentang Pemilihan Umum Menjadi Undang-Undang",
+  "layer": "uu_pemilu",
+  "number": "7",
+  "year": 2023,
+  "effectiveDate": "2023-05-04",
+  "status": "berlaku",
+  "sourceUrl": "https://peraturan.bpk.go.id/Details/249312/uu-no-7-tahun-2023-penetapan-peraturan-pemerintah-pengganti-undang-undang-nomor",
+  "verificationStatus": "draft",
+  "notes": "Menetapkan Perppu No. 1 Tahun 2022 menjadi UU. Catatan: lapisan teks PDF sumber mengandung OCR ringan; verifikasi manual wajib sebelum dipakai pada soal.",
+  "clauses": [
+    {
+      "id": "uu-7-2023-pemilu:p1",
+      "documentId": "uu-7-2023-pemilu",
+      "articleLabel": "Pasal 1",
+      "sectionTitle": "Pasal 1",
+      "verbatimText": "Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2022 tentang Perubahan atas Undang-Undang Nomor 7 Tahun 2Ol7 tentang Pemilihan Umum (Lembaran Negara Republik Indonesia Tal:un 2022 Nomor 224, Tambahan Lembaran Negara Republik Indonesia Nomor 6832) ditetapkan menjadi Undang-Undang dan melampirkannya sebagai bagian yang tidak terpisahkan dari Undang-Undang ini. Undang-Undang diundangkan. lnl",
+      "steSummary": "Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2022 tentang Perubahan atas Undang-Undang Nomor 7 Tahun 2Ol7 tentang Pemilihan Umum (Lembaran Negara Republik...",
+      "keywords": [
+        "undang",
+        "indonesia",
+        "lembaran",
+        "negara",
+        "republik",
+        "bagian",
+        "ditetapkan",
+        "diundangkan"
+      ],
+      "effectiveDate": "2023-05-04",
+      "status": "berlaku"
+    },
+    {
+      "id": "uu-7-2023-pemilu:p2",
+      "documentId": "uu-7-2023-pemilu",
+      "articleLabel": "Pasal 2",
+      "sectionTitle": "Pasal 2",
+      "verbatimText": "mulai berlaku pada tanggal SK No 145749A Agar REPUBUK INDONRIIA",
+      "steSummary": "mulai berlaku pada tanggal SK No 145749A Agar REPUBUK INDONRIIA",
+      "keywords": [
+        "berlaku",
+        "indonriia",
+        "mulai",
+        "repubuk",
+        "tanggal"
+      ],
+      "effectiveDate": "2023-05-04",
+      "status": "berlaku"
+    }
+  ]
+}

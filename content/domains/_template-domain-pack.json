@@ -1,0 +1,167 @@
+{
+  "id": "template-d04-penanganan-pelanggaran",
+  "code": "D04",
+  "title": "[TEMPLATE] Penanganan Pelanggaran Pemilu",
+  "shortSubtitle": "Alur penerimaan laporan, syarat formil-materil, dan batas waktu.",
+  "stage": "inti_jabatan",
+  "workContext": "tahapan_pemilu",
+  "targetRanks": ["ahli_pertama"],
+  "isCoreForRank": true,
+  "prerequisiteDomainIds": ["d01-fondasi-uu-pemilu", "d02-uraian-tugas-pkpp"],
+  "order": 4,
+  "contentVersion": 1,
+  "updatedAt": "2026-12-07",
+  "verificationStatus": "placeholder_template",
+  "primaryClauseIds": ["template-uu-pemilu:p-contoh-1"],
+  "units": [
+    {
+      "id": "d04-u01-penerimaan-laporan",
+      "domainId": "template-d04-penanganan-pelanggaran",
+      "order": 1,
+      "title": "Penerimaan Laporan & Verifikasi Awal",
+      "estimatedMinutes": {
+        "deepDive": 10,
+        "quiz": 5,
+        "caseSim": 5
+      },
+      "contentVersion": 1,
+      "requireDeepDiveBeforeQuiz": true,
+      "deepDive": {
+        "id": "dd-d04-u01",
+        "title": "Alur Penerimaan Laporan Dugaan Pelanggaran",
+        "legalCascadeOrder": ["uu_pemilu", "perbawaslu", "permenpan_pkpp"],
+        "sections": [
+          {
+            "id": "sec-1-uu",
+            "order": 1,
+            "layer": "uu_pemilu",
+            "heading": "1. Payung Hukum dalam UU Pemilu",
+            "paragraphs": [
+              "[CONTOH FORMAT] Pengawas menerima laporan dugaan pelanggaran sesuai kewenangan [[term:Bawaslu]]. Batas waktu penanganan mengikuti ketentuan [[deadline:X hari]] sejak diregistrasi.",
+              "Laporan yang melewati batas waktu [[exception:tidak dapat]] diregistrasi, [[exception:kecuali]] memenuhi syarat temuan sesuai ketentuan."
+            ],
+            "verbatimClauseIds": ["template-uu-pemilu:p-contoh-1"],
+            "criticalNotes": [
+              "[Ganti angka X hari dengan ketentuan pasti dari UU Pemilu & Perbawaslu resmi JDIH.]",
+              "Bedakan sejak awal antara [[term:Temuan]] dan [[term:Laporan]] karena alur pencatatannya berbeda."
+            ]
+          },
+          {
+            "id": "sec-2-pkpp",
+            "order": 2,
+            "layer": "permenpan_pkpp",
+            "heading": "2. Batas Peran PKPP Ahli Pertama",
+            "paragraphs": [
+              "[[term:Ahli Pertama]] mencatat berkas awal dan memeriksa kelengkapan dokumen sesuai [[term:SOP]].",
+              "Penelaahan kajian lanjutan atau pengambilan keputusan pleno [[exception:bukan]] kewenangan Ahli Pertama."
+            ],
+            "verbatimClauseIds": ["template-uu-pemilu:p-contoh-1"],
+            "comparisonTable": {
+              "leftHeader": "Ahli Pertama",
+              "rightHeader": "Ahli Muda",
+              "rows": [
+                {
+                  "left": "Identifikasi dan verifikasi kelengkapan berkas awal",
+                  "right": "Analisis lanjutan dan penelaahan kajian"
+                },
+                {
+                  "left": "Penyiapan bahan administrasi laporan",
+                  "right": "Penyusunan rekomendasi teknis lanjutan"
+                }
+              ]
+            },
+            "criticalNotes": [
+              "[Verifikasi uraian butir kegiatan ini dengan lampiran resmi PermenPAN-RB jabatan PKPP.]"
+            ]
+          }
+        ]
+      },
+      "quizQuestions": [
+        {
+          "id": "q-d04-u01-01",
+          "unitId": "d04-u01-penerimaan-laporan",
+          "domainId": "template-d04-penanganan-pelanggaran",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "[CONTOH] Pelapor menyerahkan berkas tanpa lampiran identitas. Apa langkah pertama PKPP Ahli Pertama?",
+          "options": [
+            { "key": "A", "text": "Tolak laporan secara lisan." },
+            { "key": "B", "text": "Catat penerimaan dan verifikasi kelengkapan syarat formil." },
+            { "key": "C", "text": "Teruskan langsung ke rapat pleno." },
+            { "key": "D", "text": "Panggil terlapor untuk klarifikasi." }
+          ],
+          "correctKey": "B",
+          "explanation": "Ahli Pertama mencatat laporan dan memeriksa [[term:syarat formil]] lebih dulu sesuai alur registrasi.",
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"],
+          "linkedFlashcardId": "fc-d04-u01-01"
+        }
+      ],
+      "caseScenarios": [
+        {
+          "id": "case-d04-u01-01",
+          "caseCode": "KASUS-TEMPLATE-01",
+          "domainId": "template-d04-penanganan-pelanggaran",
+          "unitId": "d04-u01-penerimaan-laporan",
+          "targetRank": "ahli_pertama",
+          "title": "[CONTOH FIKTIF] Penerimaan Berkas Dugaan Pelanggaran",
+          "isFictionalized": true,
+          "entryNodeId": "node-1",
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"],
+          "nodes": {
+            "node-1": {
+              "stepNumber": 1,
+              "situationText": "Seorang warga fiktif datang membawa dokumentasi dugaan pelanggaran. Berkas belum menyertakan salinan identitas pelapor.",
+              "attachments": [
+                {
+                  "id": "att-1",
+                  "title": "Catatan penerimaan awal",
+                  "kind": "catatan",
+                  "summary": "Waktu terima tercatat. Identitas pelapor belum terlampir."
+                }
+              ],
+              "choices": [
+                {
+                  "id": "ch-1a",
+                  "label": "Catat penerimaan dan periksa kelengkapan syarat formil.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Kekurangan syarat formil tercatat rapi pada tanda terima berkas.",
+                  "sopFeedback": "Sesuai prosedur awal penerimaan laporan dan batas peran Ahli Pertama.",
+                  "clauseIds": ["template-uu-pemilu:p-contoh-1"],
+                  "nextNodeId": null
+                },
+                {
+                  "id": "ch-1b",
+                  "label": "Minta warga pulang tanpa mencatat kedatangan.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Tidak ada bukti penerimaan bila pelapor melengkapi berkas di hari berikutnya.",
+                  "sopFeedback": "Keliru. Penerimaan informasi tetap dicatat sesuai SOP layanan laporan.",
+                  "clauseIds": ["template-uu-pemilu:p-contoh-1"],
+                  "nextNodeId": null
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-d04-u01-01",
+          "domainId": "template-d04-penanganan-pelanggaran",
+          "unitId": "d04-u01-penerimaan-laporan",
+          "factType": "authority",
+          "frontPrompt": "[CONTOH] Apa langkah awal PKPP Ahli Pertama saat menerima berkas laporan?",
+          "backHighlight": "Verifikasi syarat formil",
+          "backContext": "Catat penerimaan dan periksa kelengkapan syarat formil sebelum kajian lanjutan.",
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"]
+        }
+      ]
+    }
+  ],
+  "moduleMasteryCheck": {
+    "id": "check-d04",
+    "domainId": "template-d04-penanganan-pelanggaran",
+    "passScorePercent": 80,
+    "questionIds": ["q-d04-u01-01"],
+    "caseScenarioId": "case-d04-u01-01"
+  }
+}

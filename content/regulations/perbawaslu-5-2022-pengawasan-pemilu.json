@@ -1,0 +1,492 @@
+{
+  "id": "perbawaslu-5-2022",
+  "shortTitle": "Perbawaslu No. 5 Tahun 2022 (Pengawasan Pemilu)",
+  "officialTitle": "Peraturan Badan Pengawas Pemilihan Umum Republik Indonesia Nomor 5 Tahun 2022 tentang Pengawasan Penyelenggaraan Pemilihan Umum",
+  "layer": "perbawaslu",
+  "number": "5",
+  "year": 2022,
+  "effectiveDate": "2022-10-12",
+  "status": "diubah",
+  "sourceUrl": "https://peraturan.bpk.go.id/Details/254603/peraturan-bawaslu-no-5-tahun-2022",
+  "verificationStatus": "draft",
+  "notes": "Diubah sebagian oleh Perbawaslu No. 2 Tahun 2024 (lihat perbawaslu-2-2024-perubahan-pengawasan-pemilu.json). Mencabut Perbawaslu 21/2018.",
+  "clauses": [
+    {
+      "id": "perbawaslu-5-2022:p1",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 1",
+      "sectionTitle": "BAB I: KETENTUAN UMUM",
+      "verbatimText": "Dalam Peraturan Badan ini yang dimaksud dengan:\n1. Pemilihan Umum yang selanjutnya disebut Pemilu adalah sarana kedaulatan rakyat untuk memilih anggota Dewan Perwakilan Rakyat, anggota Dewan Perwakilan Daerah, Presiden dan Wakil Presiden, dan untuk memilih anggota Dewan Perwakilan Rakyat Daerah, yang dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil dalam Negara Kesatuan Republik Indonesia berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\n2. Presiden dan Wakil Presiden adalah Presiden dan Wakil Presiden sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\n3. Dewan Perwakilan Rakyat yang selanjutnya disingkat DPR adalah Dewan Perwakilan Rakyat sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\n4. Dewan Perwakilan Daerah yang selanjutnya disingkat DPD adalah Dewan Perwakilan Daerah sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\n5. Dewan Perwakilan Rakyat Daerah yang selanjutnya disingkat DPRD adalah Dewan Perwakilan Rakyat Daerah provinsi dan Dewan Perwakilan Rakyat Daerah kabupaten/kota sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\n6. Peserta Pemilu adalah partai politik untuk Pemilu anggota DPR, anggota DPRD provinsi, anggota DPRD kabupaten/kota, perseorangan untuk Pemilu anggota DPD, dan pasangan calon yang diusulkan oleh partai politik atau gabungan partai politik untuk Pemilu presiden dan Wakil Presiden.\n7. Badan Pengawas Pemilu yang selanjutnya disebut Bawaslu adalah lembaga penyelenggara Pemilu yang mengawasi penyelenggaraan Pemilu di seluruh wilayah Negara Kesatuan Republik Indonesia.\n8. Badan Pengawas Pemilu Provinsi yang selanjutnya disebut Bawaslu Provinsi adalah badan yang mengawasi penyelenggaraan Pemilu di wilayah provinsi.\n9. Badan Pengawas Pemilu Kabupaten/Kota yang selanjutnya disebut Bawaslu Kabupaten/Kota adalah badan untuk mengawasi penyelenggaraan Pemilu di wilayah kabupaten/kota.\n10. Panitia Pengawas Pemilu Kecamatan yang selanjutnya disebut Panwaslu Kecamatan adalah panitia yang dibentuk oleh Bawaslu Kabupaten/Kota untuk mengawasi penyelenggaraan Pemilu di wilayah kecamatan atau nama lain.\n11. Panitia Pengawas Pemilu Kelurahan/Desa yang selanjutnya disebut Panwaslu Kelurahan/Desa adalah petugas untuk mengawasi penyelenggaraan Pemilu di kelurahan/desa atau nama lain.\n12. Panitia Pengawas Pemilu Luar Negeri yang selanjutnya disebut Panwaslu LN adalah petugas yang dibentuk oleh Bawaslu untuk mengawasi penyelenggaraan Pemilu di luar negeri.\n13. Pengawas Tempat Pemungutan Suara yang selanjutnya disebut Pengawas TPS adalah petugas yang dibentuk oleh Panwaslu Kecamatan untuk membantu Panwaslu Kelurahan/Desa.\n14. Pengawas Pemilu adalah Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota, Panwaslu Kecamatan, Panwaslu Kelurahan/Desa, Pengawas TPS, dan Panwaslu LN.\n15. Komisi Pemilihan Umum yang selanjutnya disingkat KPU adalah lembaga penyelenggara Pemilu yang bersifat nasional, tetap, dan mandiri dalam melaksanakan Pemilu.\n16. Komisi Pemilihan Umum Provinsi yang selanjutnya disebut KPU Provinsi adalah penyelenggara Pemilu di provinsi.\n17. Komisi Pemilihan Umum Kabupaten/Kota yang selanjutnya disingkat KPU Kabupaten/Kota adalah penyelenggara Pemilu di kabupaten/kota.\n18. Panitia Pemilihan Kecamatan yang selanjutnya disingkat PPK adalah panitia yang dibentuk oleh KPU Kabupaten/Kota untuk melaksanakan Pemilu di tingkat kecamatan atau nama lain.\n19. Panitia Pemungutan Suara yang selanjutnya disingkat PPS adalah panitia yang dibentuk oleh KPU Kabupaten/Kota untuk melaksanakan Pemilu di tingkat kelurahan/desa atau nama lain.\n20. Dewan Kehormatan Penyelenggara Pemilu yang selanjutnya disingkat DKPP adalah lembaga yang bertugas menangani pelanggaran kode etik penyelenggara Pemilu.\n21. Pengawasan adalah segala upaya untuk melakukan pencegahan serta penindakan terhadap pelanggaran Pemilu dan sengketa proses Pemilu yang bertujuan untuk memastikan persiapan dan pelaksanaan Pemilu sesuai dengan ketentuan perundang-undangan.\n22. Pencegahan adalah segala upaya mencegah terjadinya pelanggaran Pemilu dan sengketa proses Pemilu melalui tugas Pengawasan oleh Pengawas Pemilu maupun dengan melibatkan partisipasi masyarakat serta publikasi media.\n23. Temuan adalah dugaan pelanggaran Pemilu yang ditemukan dari hasil pengawasan Pengawas Pemilu pada setiap tahapan penyelenggaraan Pemilu atau hasil investigasi Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota, dan Panwaslu Kecamatan.\n24. Laporan adalah dugaan pelanggaran Pemilu yang disampaikan secara resmi kepada Pengawas Pemilu oleh warga negara Indonesia yang mempunyai hak pilih, peserta Pemilu, dan/atau pemantau Pemilu.",
+      "steSummary": "Dalam Peraturan Badan ini yang dimaksud dengan: 1. Pemilihan Umum yang selanjutnya disebut Pemilu adalah sarana kedaulatan rakyat untuk memilih anggota Dewan Perwakilan...",
+      "keywords": [
+        "pemilu",
+        "selanjutnya",
+        "kabupaten",
+        "kota",
+        "pengawas",
+        "bawaslu",
+        "dewan",
+        "perwakilan"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p2",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 2",
+      "sectionTitle": "BAB I: KETENTUAN UMUM",
+      "verbatimText": "(1) Pengawasan penyelenggaraan Pemilu menjadi tanggung jawab bersama Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota dibantu oleh Panwaslu Kecamatan, Panwaslu Kelurahan/Desa, dan Pengawas TPS serta Panwaslu LN.\n(2) Pelaksanaan Pengawasan penyelenggaraan Pemilu sebagaimana dimaksud pada ayat (1) dilakukan dengan berbasis ramah lingkungan.\n(3) Pelaksanaan Pengawasan sebagaimana dimaksud pada ayat (2) dilakukan dengan memperhatikan pelindungan fungsi lingkungan hidup dan prinsip pelindungan dan pengelolaan lingkungan hidup sesuai dengan ketentuan peraturan perundang-undangan.\n(4) Pelaksanaan Pengawasan sebagaimana dimaksud pada ayat (1) dapat didukung dengan menggunakan sistem teknologi informasi dan komunikasi.",
+      "steSummary": "(1) Pengawasan penyelenggaraan Pemilu menjadi tanggung jawab bersama Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota dibantu oleh Panwaslu Kecamatan, Panwaslu...",
+      "keywords": [
+        "pengawasan",
+        "bawaslu",
+        "lingkungan",
+        "panwaslu",
+        "pelaksanaan",
+        "hidup",
+        "pelindungan",
+        "pemilu"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p3",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 3",
+      "sectionTitle": "BAB II: PELAKSANA DAN LINGKUP PENGAWASAN",
+      "verbatimText": "(1) Bawaslu melakukan Pengawasan terhadap:\na. persiapan penyelenggaraan Pemilu yang meliputi:\n1. perencanaan dan penetapan jadwal tahapan Pemilu;\n2. perencanaan pengadaan logistik oleh KPU;\n3. sosialisasi penyelenggaraan Pemilu; dan\n4. pelaksanaan persiapan lainnya dalam penyelenggaraan Pemilu sesuai dengan ketentuan peraturan perundang-undangan;\nb. pelaksanaan tahapan penyelenggaraan Pemilu yang meliputi:\n1. pemutakhiran data pemilih dan penetapan daftar pemilih sementara serta daftar pemilih tetap;\n2. penataan dan penetapan daerah pemilihan DPRD kabupaten/kota;\n3. penetapan Peserta Pemilu;\n4. pencalonan sampai dengan penetapan pasangan calon Presiden dan Wakil Presiden, calon anggota DPR, calon anggota DPD, dan calon anggota DPRD sesuai dengan ketentuan peraturan perundang-undangan;\n5. pelaksanaan kampanye dan dana kampanye;\n6. pengadaan logistik Pemilu dan pendistribusiannya;\n7. pelaksanaan pemungutan suara dan penghitungan suara hasil Pemilu di TPS;\n8. pergerakan surat suara, berita acara penghitungan suara, dan sertifikat hasil penghitungan suara dari tingkat TPS sampai ke PPK;\n9. proses rekapitulasi hasil penghitungan perolehan suara di PPS, PPK, KPU Kabupaten/Kota, KPU Provinsi, dan KPU;\n10. pelaksanaan penghitungan dan pemungutan suara ulang, Pemilu lanjutan, dan Pemilu susulan; dan\n11. proses penetapan hasil Pemilu;\nc. netralitas aparatur sipil negara, netralitas anggota Tentara Nasional Indonesia, dan netralitas anggota Kepolisian Republik Indonesia;\nd. pelaksanaan putusan/keputusan, yang terdiri atas:\n1. putusan DKPP;\n2. putusan pengadilan mengenai pelanggaran dan sengketa Pemilu;\n3. putusan/keputusan Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/ Kota;\n4. keputusan KPU, KPU Provinsi, dan KPU Kabupaten/Kota; dan\n5. keputusan pejabat yang berwenang atas pelanggaran netralitas aparatur sipil negara, netralitas anggota Tentara Nasional Indonesia, dan netralitas anggota Kepolisian Republik Indonesia;\ne. pelaksanaan Peraturan KPU; dan\nf. pelaksanaan tindak lanjut rekomendasi Pengawas Pemilu.\n(2) Penataan dan penetapan daerah pemilihan DPRD kabupaten/kota sebagaimana dimaksud pada ayat (1) huruf b angka 2 juga mencakup penetapan jumlah kursi.\n(3) Penetapan Peserta Pemilu sebagaimana dimaksud pada ayat (1) huruf b angka 3 meliputi pendaftaran, verifikasi, dan penetapan:\na. partai politik calon Peserta Pemilu;\nb. calon anggota DPR dan DPRD;\nc. calon anggota DPD; dan\nd. pasangan calon pada Pemilu Presiden dan Wakil Presiden.\n(4) Pelaksanaan kampanye dan dana kampanye sebagaimana dimaksud pada ayat (1) huruf b angka 5 juga mencakup masa tenang.\n(5) Proses penetapan hasil Pemilu sebagaimana dimaksud pada ayat (1) huruf b angka 11 juga mencakup pengucapan sumpah/janji Presiden dan Wakil Presiden serta anggota DPR, anggota DPD, dan anggota DPRD.",
+      "steSummary": "(1) Bawaslu melakukan Pengawasan terhadap: a. persiapan penyelenggaraan Pemilu yang meliputi: 1. perencanaan dan penetapan jadwal tahapan Pemilu;",
+      "keywords": [
+        "pemilu",
+        "anggota",
+        "penetapan",
+        "pelaksanaan",
+        "calon",
+        "suara",
+        "netralitas",
+        "presiden"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p4",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 4",
+      "sectionTitle": "BAB II: PELAKSANA DAN LINGKUP PENGAWASAN",
+      "verbatimText": "(1) Bawaslu Provinsi melakukan Pengawasan terhadap:\na. tahapan penyelenggaraan Pemilu di wilayah provinsi yang meliputi:\n1. pelaksanaan verifikasi partai politik calon Peserta Pemilu;\n2. pemutakhiran data pemilih, penetapan daftar pemilih sementara, dan daftar pemilih tetap;\n3. pencalonan yang berkaitan dengan persyaratan dan tata cara pencalonan anggota DPRD provinsi;\n4. proses penetapan calon anggota DPD dan calon anggota DPRD provinsi;\n5. pelaksanaan kampanye dan dana kampanye;\n6. pengadaan logistik Pemilu dan pendistribusiannya;\n7. pelaksanaan pemungutan suara dan penghitungan suara hasil Pemilu;\n8. pelaksanaan seluruh proses penghitungan suara di wilayah kerjanya;\n9. pergerakan surat suara, berita acara penghitungan suara, dan sertifikat hasil penghitungan suara dari tingkat TPS sampai ke PPK;\n10. proses rekapitulasi suara dari semua kabupaten/kota yang dilakukan oleh KPU provinsi;\n11. pelaksanaan penghitungan dan pemungutan suara ulang, Pemilu lanjutan dan Pemilu susulan; dan\n12. proses penetapan hasil Pemilu anggota DPRD provinsi;\nb. pelaksanaan tindak lanjut rekomendasi Pengawas Pemilu;\nc. netralitas semua pihak yang dilarang ikut serta dalam kegiatan kampanye sebagaimana diatur dalam Undang-Undang mengenai Pemilu;\nd. pelaksanaan putusan/keputusan di wilayah provinsi, yang terdiri atas:\n1. putusan DKPP;\n2. putusan pengadilan mengenai pelanggaran dan sengketa Pemilu;\n3. putusan/keputusan Bawaslu, Bawaslu Provinsi dan Bawaslu Kabupaten/Kota;\n4. keputusan KPU, KPU Provinsi dan KPU Kabupaten/Kota; dan\n5. keputusan pejabat yang berwenang atas pelanggaran netralitas aparatur sipil negara, netralitas anggota Tentara Nasional Indonesia, dan netralitas anggota Kepolisian Republik Indonesia; dan\ne. pelaksanaan sosialisasi penyelenggaraan Pemilu di wilayah provinsi.\n(2) Pelaksanaan kampanye dan dana kampanye sebagaimana dimaksud pada ayat (1) huruf a angka 5 juga mencakup masa tenang.",
+      "steSummary": "(1) Bawaslu Provinsi melakukan Pengawasan terhadap: a. tahapan penyelenggaraan Pemilu di wilayah provinsi yang meliputi: 1. pelaksanaan verifikasi partai politik calon Peserta Pemilu;",
+      "keywords": [
+        "pemilu",
+        "provinsi",
+        "pelaksanaan",
+        "suara",
+        "anggota",
+        "kampanye",
+        "penghitungan",
+        "bawaslu"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p5",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 5",
+      "sectionTitle": "BAB II: PELAKSANA DAN LINGKUP PENGAWASAN",
+      "verbatimText": "(1) Bawaslu Kabupaten/Kota melakukan pengawasan terhadap:\na. tahapan penyelenggaraan Pemilu di wilayah kabupaten/kota yang meliputi:\n1. pemutakhiran data pemilih, penetapan daftar pemilih sementara, dan daftar pemilih tetap;\n2. pencalonan yang berkaitan dengan persyaratan dan tata cara pencalonan anggota DPRD kabupaten/kota;\n3. proses penetapan calon anggota DPRD kabupaten/kota;\n4. pelaksanaan kampanye dan dana kampanye;\n5. pengadaan logistik Pemilu dan pendistribusiannya;\n6. pelaksanaan pemungutan suara dan penghitungan suara hasil Pemilu;\n7. pengawasan seluruh proses penghitungan suara di wilayah kerjanya;\n8. pergerakan surat suara, berita acara penghitungan suara, dan sertifikat hasil penghitungan suara dari tingkat TPS sampai ke PPK;\n9. proses rekapitulasi suara yang dilakukan oleh KPU Kabupaten/Kota dari seluruh kecamatan;\n10. pelaksanaan pemungutan dan penghitungan suara ulang, Pemilu lanjutan, dan Pemilu susulan; dan\n11. proses penetapan hasil Pemilu anggota DPRD kabupaten/kota;\nb. pelaksanaan tindak lanjut rekomendasi Pengawas Pemilu;\nc. netralitas semua pihak yang dilarang ikut serta dalam kegiatan kampanye sebagaimana diatur dalam Undang-Undang mengenai Pemilu;\nd. pelaksanaan putusan/keputusan di wilayah kabupaten/kota, yang terdiri atas:\n1. putusan DKPP;\n2. putusan pengadilan mengenai pelanggaran dan sengketa Pemilu;\n3. putusan/keputusan Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota;\n4. keputusan KPU, KPU Provinsi, dan KPU Kabupaten/Kota; dan\n5. keputusan pejabat yang berwenang atas pelanggaran netralitas aparatur sipil negara, netralitas anggota Tentara Nasional Indonesia, dan netralitas anggota Kepolisian Republik Indonesia; dan\ne. pelaksanaan sosialisasi penyelenggaraan Pemilu di wilayah kabupaten/kota.\n(2) Pelaksanaan kampanye dan dana kampanye sebagaimana dimaksud pada ayat (1) huruf a angka 4 juga mencakup masa tenang.\n(3) Selain melaksanakan pengawasan sebagaimana dimaksud pada ayat (1) dan ayat (2), Bawaslu kabupaten/kota juga melakukan pengawasan terhadap pelaksanaan rekrutmen PPK, PPS dan KPPS.",
+      "steSummary": "(1) Bawaslu Kabupaten/Kota melakukan pengawasan terhadap: a. tahapan penyelenggaraan Pemilu di wilayah kabupaten/kota yang meliputi: 1. pemutakhiran data pemilih, penetapan...",
+      "keywords": [
+        "kabupaten",
+        "kota",
+        "pemilu",
+        "pelaksanaan",
+        "suara",
+        "anggota",
+        "bawaslu",
+        "kampanye"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p6",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 6",
+      "sectionTitle": "BAB II: PELAKSANA DAN LINGKUP PENGAWASAN",
+      "verbatimText": "(1) Panwaslu Kecamatan melakukan pengawasan terhadap:\na. tahapan penyelenggaraan Pemilu di wilayah kecamatan atau nama lain yang meliputi:\n1. pemutakhiran data pemilih, penetapan daftar pemilih sementara, dan daftar pemilih tetap;\n2. pelaksanaan kampanye;\n3. logistik Pemilu dan pendistribusiannya;\n4. pelaksanaan pemungutan suara dan proses penghitungan suara di setiap TPS;\n5. pergerakan surat suara, berita acara penghitungan suara, dan sertifikat hasil penghitungan suara dari TPS sampai ke PPK;\n6. pengawasan rekapitulasi suara di tingkat kecamatan;\n7. pergerakan surat tabulasi penghitungan suara dari tingkat TPS dan PPK; dan\n8. pelaksanaan penghitungan dan pemungutan suara ulang, Pemilu lanjutan, dan Pemilu susulan;\nb. pelaksanaan tindak lanjut rekomendasi Pengawas Pemilu;\nc. netralitas semua pihak yang dilarang ikut serta dalam kegiatan kampanye sebagaimana diatur dalam Undang-Undang mengenai Pemilu di wilayah kecamatan;\nd. pelaksanaan putusan/keputusan di wilayah kabupaten/kota, yang terdiri atas:\n1. putusan DKPP;\n2. putusan pengadilan mengenai pelanggaran dan sengketa Pemilu;\n3. putusan/keputusan Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/ Kota;\n4. keputusan KPU, KPU Provinsi, dan KPU Kabupaten/Kota; dan\n5. keputusan pejabat yang berwenang atas pelanggaran netralitas aparatur sipil negara, netralitas anggota Tentara Nasional Indonesia, dan netralitas anggota Kepolisian Republik Indonesia; dan\ne. pelaksanaan sosialisasi penyelenggaraan Pemilu.\n(2) Pelaksanaan kampanye sebagaimana dimaksud pada ayat\n(1) huruf a angka 2 juga mencakup masa tenang.\n(3) Selain melakukan pengawasan sebagaimana dimaksud pada ayat (1), Panwaslu Kecamatan melakukan pengawasan terhadap:\na. proses rekapitulasi suara yang dilakukan oleh PPK dari hasil rekapitulasi di seluruh PPS; dan\nb. pergerakan berita acara rekapitulasi hasil dari tingkat PPK sampai ke KPU Kabupaten/Kota.",
+      "steSummary": "(1) Panwaslu Kecamatan melakukan pengawasan terhadap: a. tahapan penyelenggaraan Pemilu di wilayah kecamatan atau nama lain yang meliputi: 1. pemutakhiran data pemilih,...",
+      "keywords": [
+        "suara",
+        "pemilu",
+        "pelaksanaan",
+        "kecamatan",
+        "penghitungan",
+        "kabupaten",
+        "keputusan",
+        "kota"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p7",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 7",
+      "sectionTitle": "BAB II: PELAKSANA DAN LINGKUP PENGAWASAN",
+      "verbatimText": "(1) Panwaslu Kelurahan/Desa melakukan pengawasan terhadap:\na. tahapan penyelenggaraan Pemilu di tingkat kelurahan/desa atau nama lain yang meliputi:\n1. pelaksanaan pemutakhiran data pemilih, penetapan daftar pemilih sementara, daftar pemilih hasil perbaikan, dan daftar pemilih tetap;\n2. pelaksanaan kampanye;\n3. pendistribusian logistik Pemilu;\n4. pelaksanaan pemungutan suara dan proses penghitungan suara di setiap TPS;\n5. pengumuman hasil penghitungan suara di setiap TPS;\n6. pengumuman hasil penghitungan suara dari TPS yang ditempelkan di sekretariat PPS;\n7. pergerakan surat suara, berita acara penghitungan suara, dan sertifikat hasil penghitungan suara dari TPS sampai ke PPK;\n8. pergerakan surat tabulasi penghitungan suara dari tingkat TPS dan PPK; dan\n9. pelaksanaan penghitungan dan pemungutan suara ulang, Pemilu lanjutan, dan Pemilu susulan;\nb. pelaksanaan tindak lanjut rekomendasi Pengawas Pemilu;\nc. netralitas semua pihak yang dilarang ikut serta dalam kegiatan kampanye sebagaimana diatur dalam Undang-Undang mengenai Pemilu di wilayah kelurahan/desa; dan\nd. pelaksanaan sosialisasi penyelenggaraan Pemilu di wilayah kelurahan/desa.\n(2) Pelaksanaan kampanye sebagaimana dimaksud pada ayat\n(1) huruf a angka 2 juga mencakup masa tenang.",
+      "steSummary": "(1) Panwaslu Kelurahan/Desa melakukan pengawasan terhadap: a. tahapan penyelenggaraan Pemilu di tingkat kelurahan/desa atau nama lain yang meliputi: 1. pelaksanaan...",
+      "keywords": [
+        "suara",
+        "pelaksanaan",
+        "pemilu",
+        "penghitungan",
+        "desa",
+        "hasil",
+        "kelurahan",
+        "pemilih"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p8",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 8",
+      "sectionTitle": "BAB II: PELAKSANA DAN LINGKUP PENGAWASAN",
+      "verbatimText": "(1) Panwaslu LN melakukan pengawasan terhadap:\na. tahapan penyelenggaraan Pemilu di luar negeri yang meliputi:\n1. pelaksanaan pemutakhiran data pemilih, penetapan daftar pemilih sementara, daftar pemilih hasil perbaikan, dan daftar pemilih tetap;\n2. pelaksanaan kampanye di luar negeri;\n3. logistik Pemilu dan pendistribusiannya di luar negeri;\n4. pelaksanaan pemungutan suara dan proses penghitungan suara di setiap TPS luar negeri;\n5. pengawasan terhadap berita acara penghitungan suara dan sertifikat hasil penghitungan suara;\n6. proses rekapitulasi suara yang dilakukan oleh PPLN dari seluruh TPS luar negeri;\n7. pengumuman hasil penghitungan suara di setiap TPS luar negeri;\n8. pengumuman hasil penghitungan suara dari TPS luar negeri yang ditempelkan di sekretariat Panwaslu LN;\n9. pergerakan surat suara dari TPS luar negeri sampai ke penyelenggara Pemilu Luar Negeri; dan\n10. pelaksanaan penghitungan dan pemungutan suara ulang, Pemilu lanjutan, dan Pemilu susulan;\nb. pelaksanaan tindak lanjut rekomendasi Pengawas Pemilu;\nc. netralitas semua pihak yang dilarang ikut serta dalam kegiatan kampanye di luar negeri sebagaimana diatur dalam Undang-Undang mengenai Pemilu; dan\nd. pelaksanaan sosialisasi penyelenggaraan Pemilu di luar negeri.\n(2) Pelaksanaan kampanye sebagaimana dimaksud pada ayat\n(1) huruf a angka 2 juga mencakup masa tenang.",
+      "steSummary": "(1) Panwaslu LN melakukan pengawasan terhadap: a. tahapan penyelenggaraan Pemilu di luar negeri yang meliputi: 1. pelaksanaan pemutakhiran data pemilih, penetapan daftar...",
+      "keywords": [
+        "luar",
+        "negeri",
+        "suara",
+        "pemilu",
+        "pelaksanaan",
+        "penghitungan",
+        "hasil",
+        "pemilih"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p9",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 9",
+      "sectionTitle": "BAB II: PELAKSANA DAN LINGKUP PENGAWASAN",
+      "verbatimText": "Pengawas TPS melakukan pengawasan terhadap:\na. persiapan pemungutan suara;\nb. pelaksanaan pemungutan suara;\nc. persiapan penghitungan suara;\nd. pelaksanaan penghitungan suara; dan\ne. pergerakan hasil penghitungan suara dari TPS ke PPS.",
+      "steSummary": "Pengawas TPS melakukan pengawasan terhadap: a. persiapan pemungutan suara;",
+      "keywords": [
+        "suara",
+        "penghitungan",
+        "pelaksanaan",
+        "pemungutan",
+        "persiapan",
+        "hasil",
+        "pengawas",
+        "pengawasan"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p10",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 10",
+      "sectionTitle": "BAB III: TATA CARA PENGAWASAN",
+      "verbatimText": "(1) Pengawasan sebagaimana dimaksud dalam Pasal 2 dilakukan pengoordinasian dan pengendalian oleh:\na. Ketua Bawaslu untuk tugas Pengawasan yang dilakukan Bawaslu;\nb. Ketua Bawaslu Provinsi untuk tugas Pengawasan yang dilakukan Bawaslu Provinsi;\nc. Ketua Bawaslu Kabupaten/Kota untuk tugas Pengawasan yang dilakukan Bawaslu Kabupaten/Kota yang beranggotakan 5 (lima) orang;\nd. Anggota Bawaslu Kabupaten/Kota yang mengoordinasikan fungsi pencegahan bersama-sama dengan anggota Bawaslu Kabupaten/Kota yang mengoordinasikan fungsi penanganan pelanggaran, dan penyelesaian sengketa proses Pemilu untuk tugas pengawasan yang dilakukan Bawaslu Kabupaten/Kota yang beranggotakan 3 (tiga) orang;\ne. Anggota Panwaslu Kecamatan yang mengoordinasikan fungsi sumber daya manusia, organisasi, data, dan informasi bersama-sama dengan anggota Panwaslu Kecamatan yang mengoordinasikan fungsi penanganan pelanggaran dan penyelesaian sengketa proses Pemilu; dan\nf. Anggota Panwaslu LN yang mengoordinasikan fungsi sumber daya manusia, organisasi, data, dan informasi bersama-sama dengan anggota Panwaslu LN yang mengoordinasikan fungsi penanganan pelanggaran.\n(2) Pengoordinasian dan pengendalian sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan Peraturan Bawaslu yang mengatur mengenai pola hubungan dan tata kerja Pengawas Pemilu.",
+      "steSummary": "(1) Pengawasan sebagaimana dimaksud dalam Pasal 2 dilakukan pengoordinasian dan pengendalian oleh: a. Ketua Bawaslu untuk tugas Pengawasan yang dilakukan Bawaslu;",
+      "keywords": [
+        "bawaslu",
+        "anggota",
+        "fungsi",
+        "mengoordinasikan",
+        "kabupaten",
+        "kota",
+        "pengawasan",
+        "panwaslu"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p11",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 11",
+      "sectionTitle": "BAB III: TATA CARA PENGAWASAN",
+      "verbatimText": "Dalam melaksanakan pengawasan Pemilu sebagaimana dimaksud dalam Pasal 3, Bawaslu melaksanakan fungsi:\na. penyusunan standar tata laksana Pengawasan;\nb. penyusunan rencana Pengawasan Pemilu secara nasional yang meliputi provinsi, kabupaten/kota, kecamatan, kelurahan/desa, TPS, dan luar negeri;\nc. supervisi terhadap perencanaan dan pelaksanaan Pengawasan Pemilu yang dilakukan oleh Pengawas Pemilu di semua tingkatan;\nd. pembinaan terhadap Pengawas Pemilu di semua tingkatan dalam melaksanakan tugas dan kewenangan Pengawas Pemilu;\ne. evaluasi pelaksanaan Pengawasan Pemilu;\nf. analisis hasil Pengawasan;\ng. pengadministrasian dan pengelolaan basis data terkait hasil Pengawasan; dan\nh. pelaporan hasil Pengawasan Pemilu.",
+      "steSummary": "Dalam melaksanakan pengawasan Pemilu sebagaimana dimaksud dalam Pasal 3, Bawaslu melaksanakan fungsi: a. penyusunan standar tata laksana Pengawasan;",
+      "keywords": [
+        "pemilu",
+        "pengawasan",
+        "hasil",
+        "melaksanakan",
+        "pengawas",
+        "pelaksanaan",
+        "penyusunan",
+        "semua"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p12",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 12",
+      "sectionTitle": "BAB III: TATA CARA PENGAWASAN",
+      "verbatimText": "Dalam melaksanakan Pengawasan Pemilu sebagaimana dimaksud dalam Pasal 4, Bawaslu Provinsi melaksanakan fungsi:\na. penyusunan rencana Pengawasan Pemilu di wilayah provinsi;\nb. supervisi terhadap perencanaan Pengawasan oleh Bawaslu Kabupaten/Kota;\nc. supervisi terhadap pelaksanaan tugas Bawaslu Kabupaten/Kota;\nd. pembinaan terhadap pelaksanaan tugas Pengawasan Pemilu yang dilakukan oleh Bawaslu Kabupaten/Kota;\ne. pengarahan dan penyediaan wadah konsultasi bagi anggota Bawaslu Kabupaten/Kota;\nf. evaluasi pelaksanaan Pengawasan Pemilu yang dilakukan oleh Bawaslu Kabupaten/Kota;\ng. analisis hasil Pengawasan;\nh. pengadministrasian dan pengelolaan basis data terkait hasil Pengawasan; dan\ni. pelaporan pelaksanaan Pengawasan Pemilu di tingkat provinsi ke Bawaslu.",
+      "steSummary": "Dalam melaksanakan Pengawasan Pemilu sebagaimana dimaksud dalam Pasal 4, Bawaslu Provinsi melaksanakan fungsi: a. penyusunan rencana Pengawasan Pemilu di wilayah provinsi;",
+      "keywords": [
+        "pengawasan",
+        "bawaslu",
+        "kabupaten",
+        "kota",
+        "pemilu",
+        "pelaksanaan",
+        "provinsi",
+        "terhadap"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p13",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 13",
+      "sectionTitle": "BAB III: TATA CARA PENGAWASAN",
+      "verbatimText": "Dalam melaksanakan Pengawasan Pemilu sebagaimana dimaksud dalam Pasal 5, Bawaslu Kabupaten/Kota melaksanakan fungsi:\na. penyusunan rencana Pengawasan Pemilu di wilayah kabupaten/kota;\nb. supervisi terhadap pelaksanaan tugas Panwaslu Kecamatan;\nc. pembinaan terhadap pelaksanaan Pengawasan Pemilu yang dilakukan oleh Panwaslu Kacamatan;\nd. Pengawasan pengarahan dan penyediaan wadah konsultasi bagi anggota Panwaslu Kecamatan;\ne. evaluasi pelaksanaan Pengawasan Pemilu yang dilakukan oleh Panwaslu Kecamatan;\nf. analisis hasil Pengawasan;\ng. pengadministrasian dan pengelolaan basis data terkait hasil Pengawasan; dan\nh. pelaporan hasil Pengawasan di wilayah kabupaten/kota ke Bawaslu Provinsi.",
+      "steSummary": "Dalam melaksanakan Pengawasan Pemilu sebagaimana dimaksud dalam Pasal 5, Bawaslu Kabupaten/Kota melaksanakan fungsi: a. penyusunan rencana Pengawasan Pemilu di wilayah kabupaten/kota;",
+      "keywords": [
+        "pengawasan",
+        "panwaslu",
+        "pemilu",
+        "hasil",
+        "kabupaten",
+        "kecamatan",
+        "kota",
+        "pelaksanaan"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p14",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 14",
+      "sectionTitle": "BAB III: TATA CARA PENGAWASAN",
+      "verbatimText": "Dalam melaksanakan Pengawasan Pemilu sebagaimana dimaksud dalam Pasal 6, Panwaslu Kecamatan melaksanakan fungsi:\na. pembinaan dan Pengawasan terhadap pelaksanaan tugas Panwaslu Kelurahan/Desa dan Pengawas TPS;\nb. pembinaan terhadap pelaksanaan Pengawasan Pemilu yang dilakukan oleh Panwaslu Kelurahan/Desa dan Pengawas TPS;\nc. pengarahan dan penyediaan wadah konsultasi bagi Panwaslu Kelurahan/Desa dan Pengawas TPS; dan\nd. evaluasi pelaksanaan Pengawasan Pemilu yang dilakukan oleh Panwaslu Kelurahan/Desa dan Pengawas TPS;\ne. analisis hasil Pengawasan;\nf. pengadministrasian dan pengelolaan basis data terkait hasil Pengawasan; dan\ng. pelaporan pelaksanaan Pengawasan Pemilu di tingkat kecamatan ke Bawaslu Kabupaten/Kota.",
+      "steSummary": "Dalam melaksanakan Pengawasan Pemilu sebagaimana dimaksud dalam Pasal 6, Panwaslu Kecamatan melaksanakan fungsi: a. pembinaan dan Pengawasan terhadap pelaksanaan tugas...",
+      "keywords": [
+        "pengawasan",
+        "panwaslu",
+        "desa",
+        "kelurahan",
+        "pelaksanaan",
+        "pemilu",
+        "pengawas",
+        "hasil"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p15",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 15",
+      "sectionTitle": "BAB III: TATA CARA PENGAWASAN",
+      "verbatimText": "(1) Dalam melakukan Pengawasan penyelenggaraan Pemilu, Bawaslu membuat perencanaan.\n(2) Perencanaan sebagaimana dimaksud pada ayat (1) dilakukan dengan menyusun:\na. kalender Pengawasan;\nb. kebutuhan alat kerja; dan\nc. peraturan perundang-undangan, pedoman, atau petunjuk teknis terkait Pengawasan Pemilu.",
+      "steSummary": "(1) Dalam melakukan Pengawasan penyelenggaraan Pemilu, Bawaslu membuat perencanaan.",
+      "keywords": [
+        "pengawasan",
+        "pemilu",
+        "perencanaan",
+        "alat",
+        "bawaslu",
+        "kalender",
+        "kebutuhan",
+        "kerja"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p16",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 16",
+      "sectionTitle": "BAB III: TATA CARA PENGAWASAN",
+      "verbatimText": "(1) Dalam Pengawasan penyelenggaraan Pemilu, Pengawas Pemilu melakukan kegiatan:\na. pelaksanaan Pengawasan; dan\nb. evaluasi dan laporan.\n(2) Pelaksanaan Pengawasan sebagaimana dimaksud pada ayat (1) huruf a, meliputi:\na. pengawasan secara langsung dengan:\n1. memastikan seluruh tahapan Pemilu dilakukan sesuai dengan ketentuan peraturan perundang-undangan;\n2. memastikan kelengkapan, kebenaran, keakuratan serta keabsahan dokumen yang menjadi obyek Pengawasan pada masing-masing tahapan penyelenggaraan Pemilu; dan\n3. melakukan penelusuran informasi awal dugaan pelanggaran;\nb. melakukan pencegahan pelanggaran Pemilu dan pencegahan sengketa proses Pemilu;\nc. membuat analisis hasil Pengawasan;\nd. menentukan ada tidaknya unsur dan jenis pelanggaran;\ne. melakukan penindakan pelanggaran Pemilu; dan\nf. melakukan penyelesaian sengketa proses Pemilu.\n(3) Evaluasi dan laporan sebagaimana dimaksud pada ayat (1) huruf b dilakukan terhadap pelaksanaan Pengawasan.",
+      "steSummary": "(1) Dalam Pengawasan penyelenggaraan Pemilu, Pengawas Pemilu melakukan kegiatan: a. pelaksanaan Pengawasan;",
+      "keywords": [
+        "pemilu",
+        "pengawasan",
+        "pelanggaran",
+        "pelaksanaan",
+        "evaluasi",
+        "laporan",
+        "masing",
+        "memastikan"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p17",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 17",
+      "sectionTitle": "BAB III: TATA CARA PENGAWASAN",
+      "verbatimText": "(1) Pengawas Pemilu dalam melakukan Pengawasan dilengkapi dengan surat tugas, tanda pengenal, dan alat perlengkapan Pengawasan.\n(2) Alat perlengkapan Pengawasan sebagaimana dimaksud pada ayat (1) paling sedikit berupa:\na. panduan Pengawasan;\nb. alat kerja; dan\nc. alat dokumentasi.",
+      "steSummary": "(1) Pengawas Pemilu dalam melakukan Pengawasan dilengkapi dengan surat tugas, tanda pengenal, dan alat perlengkapan Pengawasan.",
+      "keywords": [
+        "alat",
+        "pengawasan",
+        "perlengkapan",
+        "berupa",
+        "dilengkapi",
+        "dokumentasi",
+        "kerja",
+        "panduan"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p18",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 18",
+      "sectionTitle": "BAB III: TATA CARA PENGAWASAN",
+      "verbatimText": "(1) Dalam melakukan Pengawasan setiap tahapan Pemilu, Pengawas Pemilu wajib menuangkan setiap kegiatan pengawasan dalam Formulir Model A yang tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Badan ini.\n(2) Dalam hal hasil Pengawasan sebagaimana dimaksud pada ayat (1) terdapat dugaan pelanggaran, Pengawas Pemilu melakukan:\na. saran perbaikan jika terdapat kesalahan administratif; atau\nb. pencatatan sebagai Temuan dugaan pelanggaran.\n(3) Saran perbaikan sebagaimana dimaksud pada ayat (2) huruf a harus dilaksanakan dalam jangka waktu paling lama 3 (tiga) hari sejak saran perbaikan disampaikan atau sesuai dengan jangka waktu yang ditentukan oleh Pengawas Pemilu.\n(4) Dalam hal saran perbaikan tidak dilaksanakan dalam jangka waktu sebagaimana dimaksud pada ayat (3), Pengawas Pemilu mencatat dugaan pelanggaran Pemilu sebagai Temuan.\n(5) Dalam hal hasil pengawasan sebagaimana dimaksud pada ayat (1) terdapat potensi sengketa proses Pemilu, Pengawas Pemilu melakukan pencatatan sebagai potensi sengketa proses Pemilu.\n(6) Formulir Model A sebagaimana dimaksud pada ayat (1) memuat informasi adanya dugaan pelanggaran sebagaimana dimaksud pada ayat (2) huruf b dan ayat (3) untuk disampaikan pada rapat pleno dengan disertai:\na. uraian kejadian;\nb. uraian hasil pengawasan;\nc. surat atau dokumen;\nd. foto dan/atau video;\ne. dokumen elektronik; dan/atau\nf. bukti lainnya.\n(7) Dalam hal berdasarkan hasil rapat pleno ditemukan unsur pelanggaran, rapat pleno memutuskan hasil Pengawasan sebagai Temuan.\n(8) Hasil rapat pleno sebagaimana dimaksud pada ayat (7) dituangkan dalam berita acara.\n(9) Pengawas Pemilu menindaklanjuti hasil rapat pleno sebagaimana dimaksud pada ayat (8) sesuai dengan ketentuan yang diatur dalam Peraturan Bawaslu mengenai penanganan Temuan dan Laporan pelanggaran Pemilu.",
+      "steSummary": "(1) Dalam melakukan Pengawasan setiap tahapan Pemilu, Pengawas Pemilu wajib menuangkan setiap kegiatan pengawasan dalam Formulir Model A yang tercantum dalam Lampiran yang...",
+      "keywords": [
+        "pemilu",
+        "hasil",
+        "pelanggaran",
+        "pengawas",
+        "pengawasan",
+        "pleno",
+        "rapat",
+        "dugaan"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p19",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 19",
+      "sectionTitle": "BAB IV: PEMBINAAN PENGAWASAN",
+      "verbatimText": "(1) Bawaslu melakukan pembinaan Pengawasan kepada Bawaslu Provinsi, Bawaslu Kabupaten/Kota, dan Panwaslu LN terhadap pelaksanaan Pengawasan penyelenggaraan Pemilu.\n(2) Bawaslu Provinsi melakukan pembinaan Pengawasan kepada Bawaslu Kabupaten/Kota terhadap pelaksanaan Pengawasan penyelenggaraan Pemilu.\n(3) Bawaslu Kabupaten/Kota melakukan pembinaan Pengawasan kepada Panwaslu Kecamatan terhadap pelaksanaan Pengawasan penyelenggaraan Pemilu.\n(4) Panwaslu Kecamatan melakukan pembinaan Pengawasan kepada Panwaslu Kelurahan/Desa dan Pengawas TPS terhadap pelaksanaan Pengawasan penyelenggaraan Pemilu.\n(5) Pembinaan Pengawasan oleh Bawaslu, Bawaslu Provinsi, Bawaslu Kabupaten/Kota, dan Panwaslu Kecamatan dilakukan dengan cara:\na. supervisi;\nb. koordinasi;\nc. monitoring; dan\nd. asistensi.",
+      "steSummary": "(1) Bawaslu melakukan pembinaan Pengawasan kepada Bawaslu Provinsi, Bawaslu Kabupaten/Kota, dan Panwaslu LN terhadap pelaksanaan Pengawasan penyelenggaraan Pemilu.",
+      "keywords": [
+        "bawaslu",
+        "pengawasan",
+        "panwaslu",
+        "pembinaan",
+        "kabupaten",
+        "kepada",
+        "kota",
+        "pelaksanaan"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p20",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 20",
+      "sectionTitle": "BAB V: LAPORAN HASIL PENGAWASAN",
+      "verbatimText": "(1) Pengawas Pemilu melaporkan hasil Pengawasan penyelenggaraan Pemilu secara berjenjang sesuai dengan tingkatannya.\n(2) Laporan sebagaimana dimaksud pada ayat (1) terdiri atas:\na. laporan periodik; dan\nb. laporan akhir.\n(3) Laporan periodik sebagaimana dimaksud pada ayat (2) huruf a merupakan laporan yang disampaikan secara berkala pada setiap tahapan penyelenggaraan Pemilu.\n(4) Laporan akhir sebagaimana dimaksud pada ayat (2) huruf b merupakan laporan yang disampaikan setiap akhir tahun.\n(5) Selain laporan hasil Pengawasan sebagaimana dimaksud pada ayat (2), Pengawas Pemilu memberikan laporan sewaktu-waktu sesuai kebutuhan secara berjenjang.",
+      "steSummary": "(1) Pengawas Pemilu melaporkan hasil Pengawasan penyelenggaraan Pemilu secara berjenjang sesuai dengan tingkatannya.",
+      "keywords": [
+        "laporan",
+        "pemilu",
+        "akhir",
+        "berjenjang",
+        "disampaikan",
+        "hasil",
+        "merupakan",
+        "pengawas"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p21",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 21",
+      "sectionTitle": "BAB VI: KERJA SAMA PENGAWASAN",
+      "verbatimText": "(1) Untuk mengoptimalkan Pengawasan penyelenggaraan Pemilu, Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota dapat melakukan kerja sama dengan instansi, lembaga, dan/atau pihak terkait.\n(2) Kerja sama sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "(1) Untuk mengoptimalkan Pengawasan penyelenggaraan Pemilu, Bawaslu, Bawaslu Provinsi, dan Bawaslu Kabupaten/Kota dapat melakukan kerja sama dengan instansi, lembaga, dan/atau pihak terkait.",
+      "keywords": [
+        "bawaslu",
+        "kerja",
+        "sama",
+        "instansi",
+        "kabupaten",
+        "kota",
+        "lembaga",
+        "mengoptimalkan"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p22",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 22",
+      "sectionTitle": "BAB VI: KERJA SAMA PENGAWASAN",
+      "verbatimText": "Pengawas Pemilu dalam melaksanakan Pengawasan penyelenggaraan Pemilu melibatkan partisipasi pihak terkait yang dilakukan dengan:\na. koordinasi dengan instansi/lembaga terkait; atau\nb. kerja sama dengan kelompok masyarakat.",
+      "steSummary": "Pengawas Pemilu dalam melaksanakan Pengawasan penyelenggaraan Pemilu melibatkan partisipasi pihak terkait yang dilakukan dengan: a. koordinasi dengan instansi/lembaga terkait;",
+      "keywords": [
+        "pemilu",
+        "terkait",
+        "instansi",
+        "kelompok",
+        "kerja",
+        "koordinasi",
+        "lembaga",
+        "masyarakat"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p23",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 23",
+      "sectionTitle": "BAB VII: KETENTUAN PENUTUP",
+      "verbatimText": "Pada saat Peraturan Badan ini mulai berlaku, Peraturan Badan Pengawas Pemilihan Umum Nomor 21 Tahun 2018 tentang Pengawasan Penyelenggaraan Pemilihan Umum (Berita Negara Republik Indonesia Tahun 2018 Nomor 870), dicabut dan dinyatakan tidak berlaku.",
+      "steSummary": "Pada saat Peraturan Badan ini mulai berlaku, Peraturan Badan Pengawas Pemilihan Umum Nomor 21 Tahun 2018 tentang Pengawasan Penyelenggaraan Pemilihan Umum (Berita Negara...",
+      "keywords": [
+        "badan",
+        "berlaku",
+        "pemilihan",
+        "umum",
+        "berita",
+        "dicabut",
+        "dinyatakan",
+        "indonesia"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    },
+    {
+      "id": "perbawaslu-5-2022:p24",
+      "documentId": "perbawaslu-5-2022",
+      "articleLabel": "Pasal 24",
+      "sectionTitle": "BAB VII: KETENTUAN PENUTUP",
+      "verbatimText": "Peraturan Badan ini mulai berlaku pada tanggal diundangkan.",
+      "steSummary": "Peraturan Badan ini mulai berlaku pada tanggal diundangkan.",
+      "keywords": [
+        "badan",
+        "berlaku",
+        "diundangkan",
+        "mulai",
+        "tanggal"
+      ],
+      "effectiveDate": "2022-10-12",
+      "status": "berlaku"
+    }
+  ]
+}

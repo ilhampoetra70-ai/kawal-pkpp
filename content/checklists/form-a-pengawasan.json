@@ -1,0 +1,64 @@
+{
+  "id": "form-a-pengawasan",
+  "title": "Form A: Laporan Hasil Pengawasan",
+  "shortTitle": "Form A Pengawasan",
+  "workContext": "fondasi",
+  "relatedDomainIds": ["d02-uraian-tugas-pkpp", "d08-pengawasan-pdpb"],
+  "contentVersion": 1,
+  "verificationStatus": "draft",
+  "sections": [
+    {
+      "id": "sec-formil",
+      "heading": "SYARAT FORMIL",
+      "items": [
+        {
+          "id": "fa-01",
+          "label": "Identitas, jabatan, dan nomor surat tugas pengawas terisi lengkap",
+          "required": true,
+          "clauseIds": ["perbawaslu-5-2022:p1"]
+        },
+        {
+          "id": "fa-02",
+          "label": "Hari, tanggal, waktu, dan lokasi pengawasan tercatat tepat",
+          "required": true,
+          "clauseIds": ["perbawaslu-5-2022:p1"]
+        },
+        {
+          "id": "fa-03",
+          "label": "Tanda tangan pelaksana pengawasan tercantum",
+          "required": true,
+          "clauseIds": ["perbawaslu-5-2022:p1"]
+        }
+      ]
+    },
+    {
+      "id": "sec-materil",
+      "heading": "SYARAT MATERIL",
+      "items": [
+        {
+          "id": "fa-04",
+          "label": "Uraian kegiatan dan peristiwa disusun kronologis serta objektif",
+          "required": true,
+          "clauseIds": ["perbawaslu-5-2022:p1", "perbawaslu-1-2025:p6"],
+          "exampleComparison": {
+            "goodExample": "Pukul 10.15 WIB pada pleno terbuka PDPB triwulan II ditemukan 8 pemilih berstatus meninggal dunia belum ditandai TMS, didukung surat keterangan desa.",
+            "badExample": "Rapat pleno berjalan kurang tertib dan masih banyak data pemilih yang sepertinya salah.",
+            "whyItMatters": "Uraian objektif dengan waktu, jumlah pasti, dan dasar bukti memudahkan penyusunan saran perbaikan."
+          }
+        },
+        {
+          "id": "fa-05",
+          "label": "Dokumentasi foto, berita acara, atau dokumen pendukung terlampir",
+          "required": true,
+          "clauseIds": ["perbawaslu-1-2025:p5", "perbawaslu-7-2022:p13"]
+        },
+        {
+          "id": "fa-06",
+          "label": "Catatan dugaan pelanggaran atau saran perbaikan awal terisi",
+          "required": true,
+          "clauseIds": ["perbawaslu-1-2025:p6"]
+        }
+      ]
+    }
+  ]
+}

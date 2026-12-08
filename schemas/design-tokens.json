@@ -1,0 +1,98 @@
+{
+  "$schema": "design-tokens-v1",
+  "meta": {
+    "appName": "Kawal PKPP",
+    "aesthetic": "Calm State Archive",
+    "supportedThemes": ["kertas", "malam"],
+    "contrastStandard": "WCAG AA"
+  },
+  "themes": {
+    "kertas": {
+      "label": "Kertas",
+      "icon": "sun-1.5px",
+      "color": {
+        "bgCanvas": "#F7F3EB",
+        "bgSurface": "#FDFBF7",
+        "bgSubtle": "#F0EAE0",
+        "bgVerbatimBox": "#F3EEE4",
+        "borderHairline": "#E2DDD2",
+        "borderStrong": "#C8C0B2",
+        "textPrimary": "#1B2230",
+        "textSecondary": "#525B6B",
+        "textMuted": "#727A88",
+        "actionPrimaryBg": "#1B2230",
+        "actionPrimaryText": "#FDFBF7",
+        "statusSuccess": "#1E4D40",
+        "statusSuccessTint": "#E7F0EC",
+        "statusError": "#A63D2F",
+        "statusErrorTint": "#F7E9E7",
+        "accentRankGold": "#A88339",
+        "accentRankGoldTint": "#F4ECDC",
+        "emphasisDeadlineBg": "#EFE4C8",
+        "emphasisDeadlineText": "#1B2230",
+        "emphasisTermText": "#1B2230",
+        "emphasisExceptionUnderline": "#A63D2F"
+      }
+    },
+    "malam": {
+      "label": "Malam",
+      "icon": "moon-1.5px",
+      "color": {
+        "bgCanvas": "#121721",
+        "bgSurface": "#1A212E",
+        "bgSubtle": "#222B3B",
+        "bgVerbatimBox": "#151B26",
+        "borderHairline": "#2A3342",
+        "borderStrong": "#3D495E",
+        "textPrimary": "#ECE7DC",
+        "textSecondary": "#AAB3C0",
+        "textMuted": "#7E8898",
+        "actionPrimaryBg": "#ECE7DC",
+        "actionPrimaryText": "#121721",
+        "statusSuccess": "#52A88B",
+        "statusSuccessTint": "#182E28",
+        "statusError": "#D46A5B",
+        "statusErrorTint": "#2E1C1B",
+        "accentRankGold": "#C4A052",
+        "accentRankGoldTint": "#2C2518",
+        "emphasisDeadlineBg": "#3A301D",
+        "emphasisDeadlineText": "#F0D28C",
+        "emphasisTermText": "#F5F1E8",
+        "emphasisExceptionUnderline": "#D46A5B"
+      }
+    }
+  },
+  "typography": {
+    "fontHeading": "'Source Serif 4', Georgia, serif",
+    "fontBody": "'Inter', 'IBM Plex Sans', system-ui, sans-serif",
+    "numerals": "tabular-nums",
+    "readingMaxWidth": "68ch",
+    "readingScales": {
+      "sm": { "label": "Kecil", "bodyPx": 15, "lineHeight": 1.6 },
+      "md": { "label": "Sedang", "bodyPx": 16, "lineHeight": 1.65 },
+      "lg": { "label": "Besar", "bodyPx": 18, "lineHeight": 1.7 }
+    }
+  },
+  "shape": {
+    "radiusControl": "4px",
+    "radiusCard": "6px",
+    "radiusHighlight": "3px",
+    "radiusSheetTop": "12px",
+    "borderWidth": "1px",
+    "iconStrokeWidth": "1.5px",
+    "minTouchTargetPx": 44
+  },
+  "motion": {
+    "screenTransitionMs": 220,
+    "inkProgressMs": 450,
+    "stampPressMs": 300,
+    "respectPrefersReducedMotion": true,
+    "allowedStampMoments": ["rank_insignia", "badge_earned", "unit_or_case_complete"]
+  },
+  "copyConstraints": {
+    "standard": "ASD-STE100-ID",
+    "maxButtonWords": 3,
+    "maxInstructionWords": 12,
+    "maxParagraphEmphasisRatio": 0.15
+  }
+}

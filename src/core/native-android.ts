@@ -1,0 +1,59 @@
+import { Capacitor } from "@capacitor/core";
+import { App as CapApp } from "@capacitor/app";
+import { StatusBar, Style } from "@capacitor/status-bar";
+
+/**
+ * Sinkronkan warna latar dan gaya teks Status Bar Android dengan tema Kertas/Malam.
+ * Aman dipanggil di browser desktop maupun PWA (langsung no-op di non-native).
+ */
+export async function syncAndroidStatusBar(isDark: boolean): Promise<void> {
+  if (!Capacitor.isNativePlatform()) return;
+  try {
+    await StatusBar.setOverlaysWebView({ overlay: false });
+    await StatusBar.setBackgroundColor({
+      color: isDark ? "#121721" : "#F7F3EB",
+    });
+    await StatusBar.setStyle({
+      style: isDark ? Style.Dark : Style.Light,
+    });
+  } catch {
+    // Abaikan di perangkat Android versi tertentu yang mengunci status bar sistem
+  }
+}
+
+/**
+ * Daftarkan penangan tombol Back perangkat keras/gestur Android.
+ * Jika handler mengembalikan false, aplikasi keluar secara normal.
+ */
+export function registerAndroidBackHandler(handler: () => boolean): () => void {
+  if (!Capacitor.isNativePlatform()) {
+    return () => {};
+  }
+
+  let removed = false;
+  let listenerHandle: { remove: () => Promise<void> } | null = null;
+
+  CapApp.addListener("backButton", ({ canGoBack }) => {
+    const handled = handler();
+    if (handled) return;
+    if (canGoBack) {
+      window.history.back();
+      return;
+    }
+    void CapApp.exitApp();
+  }).then((handle) => {
+    if (removed) {
+      void handle.remove();
+    } else {
+      listenerHandle = handle;
+    }
+  });
+
+  return () => {
+    removed = true;
+    if (listenerHandle) {
+      void listenerHandle.remove();
+      listenerHandle = null;
+    }
+  };
+}

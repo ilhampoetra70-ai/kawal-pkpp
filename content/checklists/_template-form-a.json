@@ -1,0 +1,57 @@
+{
+  "id": "template-form-a-pengawasan",
+  "title": "[TEMPLATE] Form A: Laporan Hasil Pengawasan",
+  "workContext": "fondasi",
+  "relatedDomainIds": ["d06-administrasi-dokumen", "d08-pengawasan-pdpb"],
+  "contentVersion": 1,
+  "verificationStatus": "placeholder_template",
+  "sections": [
+    {
+      "id": "sec-formil",
+      "heading": "SYARAT FORMIL",
+      "items": [
+        {
+          "id": "fa-01",
+          "label": "Identitas dan jabatan pengawas lengkap",
+          "required": true,
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"]
+        },
+        {
+          "id": "fa-02",
+          "label": "Hari, tanggal, waktu, dan lokasi pengawasan tercatat",
+          "required": true,
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"]
+        },
+        {
+          "id": "fa-03",
+          "label": "Tanda tangan pengawas terisi",
+          "required": true,
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"]
+        }
+      ]
+    },
+    {
+      "id": "sec-materil",
+      "heading": "SYARAT MATERIL",
+      "items": [
+        {
+          "id": "fa-04",
+          "label": "Uraian singkat kejadian disusun kronologis dan objektif",
+          "required": true,
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"],
+          "exampleComparison": {
+            "goodExample": "Pukul 10.15 WIB pada pleno rekapitulasi PDPB ditemukan 12 pemilih berstatus meninggal belum dicoret dari daftar.",
+            "badExample": "Rapat berjalan kurang tertib dan banyak data pemilih yang sepertinya salah.",
+            "whyItMatters": "Uraian objektif dengan waktu dan jumlah pasti memudahkan penyusunan saran perbaikan."
+          }
+        },
+        {
+          "id": "fa-05",
+          "label": "Dokumentasi atau bukti pendukung terlampir",
+          "required": true,
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"]
+        }
+      ]
+    }
+  ]
+}

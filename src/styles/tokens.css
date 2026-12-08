@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+/* ============================================================================
+ * Calm State Archive — Design Tokens (Kertas & Malam)
+ * Mengikuti modern-web-guidance: base color-scheme: light dark + meta sync
+ * ============================================================================ */
+
+:root {
+  color-scheme: light dark;
+
+  --bg-canvas: light-dark(#f7f3eb, #121721);
+  --bg-surface: light-dark(#fdfbf7, #1a212e);
+  --bg-subtle: light-dark(#f4f0e8, #222b3b);
+  --bg-verbatim: light-dark(#f3eee4, #151b26);
+
+  --border-hairline: light-dark(#e2ddd2, #2a3342);
+  --border-strong: light-dark(#c9c6bf, #3d485c);
+
+  --text-primary: light-dark(#1b2230, #ece7dc);
+  --text-subtle: light-dark(#404756, #b8c0cc);
+  --text-muted: light-dark(#575e6f, #9aa4b2);
+
+  --action-primary-bg: light-dark(#1b2230, #c4a052);
+  --action-primary-text: light-dark(#fdfbf7, #121721);
+  --action-primary-hover: light-dark(#2d3648, #d4b267);
+
+  --status-success: light-dark(#1e4d40, #6ad2b0);
+  --status-success-bg: light-dark(#e7f0ec, #14352a);
+  --status-error: light-dark(#a63d2f, #d46a5b);
+  --status-error-bg: light-dark(#ffedea, #361e1b);
+
+  --accent-brass: light-dark(#a88339, #c4a052);
+  --accent-brass-bg: light-dark(#ffefd7, #3a301d);
+  --accent-brass-text: light-dark(#271900, #f0d28c);
+
+  --emphasis-deadline-bg: light-dark(#efe4c8, #3a301d);
+  --emphasis-deadline-text: light-dark(#1b2230, #f0d28c);
+  --emphasis-term-text: light-dark(#1b2230, #f0d28c);
+  --emphasis-exception-border: light-dark(#a63d2f, #d46a5b);
+
+  --font-headline: "Source Serif 4", Georgia, serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --reading-size: 16px;
+  --reading-leading: 1.65;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+}
+
+:root[data-font-scale="sm"] {
+  --reading-size: 15px;
+  --reading-leading: 1.6;
+}
+:root[data-font-scale="md"] {
+  --reading-size: 16px;
+  --reading-leading: 1.65;
+}
+:root[data-font-scale="lg"] {
+  --reading-size: 18px;
+  --reading-leading: 1.72;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  h1,
+  h2,
+  .font-headline {
+    font-family: var(--font-headline);
+  }
+
+  .font-mono-code {
+    font-family: var(--font-mono);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--accent-brass);
+    outline-offset: 2px;
+  }
+}
+
+/* Reading prose scale */
+.reading-prose {
+  font-size: var(--reading-size);
+  line-height: var(--reading-leading);
+}
+
+/* Native <dialog> bottom-sheet styling (modern-web-guidance: dialog) */
+dialog.bottom-sheet {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  max-width: 100vw;
+  max-height: 100dvh;
+  width: 100%;
+  height: 100%;
+  color: var(--text-primary);
+}
+
+dialog.bottom-sheet[open] {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+dialog.bottom-sheet:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.bottom-sheet::backdrop {
+  background: color-mix(in srgb, var(--bg-canvas) 65%, black 35%);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:root[data-reduce-motion="true"] *,
+:root[data-reduce-motion="true"] *::before,
+:root[data-reduce-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}

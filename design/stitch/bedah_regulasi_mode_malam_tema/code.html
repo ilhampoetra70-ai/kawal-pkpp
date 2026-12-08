@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bedah Regulasi — Mode Malam &amp; Tema — Kawal PKPP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F7F3EB',
+        'on-background': '#1B2230',
+        'surface': '#FDFBF7',
+        'on-surface': '#1B2230',
+        'surface-subtle': '#F4F0E8',
+        'on-surface-subtle': '#404756',
+        'on-surface-muted': '#575E6F',
+        'primary': '#1B2230',
+        'on-primary': '#FDFBF7',
+        'primary-container': '#DCE2F6',
+        'on-primary-container': '#151C29',
+        'secondary': '#1E4D40',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#C9FBE9',
+        'on-secondary-container': '#002018',
+        'error': '#A63D2F',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#410000',
+        'accent-brass': '#A88339',
+        'accent-brass-container': '#FFEFD7',
+        'on-accent-brass-container': '#271900',
+        'outline': '#E2DDD2',
+        'outline-strong': '#C9C6BF',
+        'highlight-sand': '#EFE4C8',
+      },
+      borderRadius: {
+        'xs': '3px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Source Serif 4"', 'sans-serif'],
+        'title': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    globalThis.tailwind.config.theme.extend.colors = Object.assign(
+      {},
+      globalThis.tailwind.config.theme.extend.colors,
+      {
+        'background': '#121721',
+        'on-background': '#ECE7DC',
+        'surface': '#1A212E',
+        'on-surface': '#ECE7DC',
+        'surface-subtle': '#222B3B',
+        'on-surface-subtle': '#9AA4B2',
+        'on-surface-muted': '#9AA4B2',
+        'primary': '#C4A052',
+        'on-primary': '#121721',
+        'primary-container': '#2A3342',
+        'on-primary-container': '#ECE7DC',
+        'secondary': '#6AD2B0',
+        'on-secondary': '#0C241C',
+        'secondary-container': '#14352A',
+        'on-secondary-container': '#B7F4DF',
+        'error': '#D46A5B',
+        'on-error': '#121721',
+        'error-container': '#361E1B',
+        'on-error-container': '#FFDAD4',
+        'accent-brass': '#C4A052',
+        'accent-brass-container': '#3A301D',
+        'on-accent-brass-container': '#F0D28C',
+        'outline': '#2A3342',
+        'outline-strong': '#3D485C',
+        'highlight-sand': '#3A301D',
+      }
+    );
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-accent-brass-container selection:text-on-accent-brass-container">
+
+  <!-- Focus Mode Root: No bottom nav, no desktop rail, no XP, no timer -->
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="w-full max-w-xl mx-auto px-page-margin pt-gutter-md pb-gutter-sm flex items-center gap-gutter-sm">
+      <!-- Close Icon (X) -->
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tutup bedah regulasi" class="-ml-2 inline-flex items-center justify-center w-11 h-11 shrink-0 rounded text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <!-- Thin Light-Brass Progress Line -->
+      <div class="flex-1 h-1.5 bg-surface-subtle rounded-full overflow-hidden" role="progressbar" aria-label="Kemajuan bacaan" aria-valuenow="1" aria-valuemin="0" aria-valuemax="3">
+        <div class="h-full w-1/3 bg-accent-brass rounded-full"></div>
+      </div>
+
+      <!-- Compact Outline Button: Daftar isi -->
+      <button type="button" class="shrink-0 inline-flex items-center justify-center min-h-[44px] px-3 py-1.5 rounded border border-outline bg-surface text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span data-design-text-token="label-md">Daftar isi</span>
+      </button>
+
+      <!-- Active "Aa" Reading Settings Button -->
+      <button id="open-settings-btn" type="button" aria-label="Tampilan baca" aria-expanded="true" class="shrink-0 inline-flex items-center justify-center w-11 h-11 rounded border border-accent-brass bg-accent-brass-container text-on-accent-brass-container font-headline text-label-lg font-semibold transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span data-design-text-token="label-lg">Aa</span>
+      </button>
+    </header>
+
+    <!-- Legal Cascade Breadcrumb Strip -->
+    <nav aria-label="Hierarki regulasi" class="w-full max-w-xl mx-auto px-page-margin py-gutter-xs flex items-center gap-1.5 flex-wrap">
+      <span class="inline-flex items-center px-2.5 py-1 rounded-sm bg-accent-brass-container border border-accent-brass text-on-accent-brass-container font-label text-label-md" data-design-text-token="label-md">
+        UU Pemilu
+      </span>
+      <svg class="w-3.5 h-3.5 shrink-0 text-on-surface-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+      <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">
+        Perbawaslu
+      </span>
+      <svg class="w-3.5 h-3.5 shrink-0 text-on-surface-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+      <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">
+        Tugas PKPP
+      </span>
+    </nav>
+
+    <!-- Main Editorial Reading Column -->
+    <main class="flex-1 w-full max-w-xl mx-auto px-page-margin pt-gutter-md pb-80 flex flex-col gap-gutter-md">
+
+      <!-- Serif Title -->
+      <h1 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+        Kewenangan Pengawasan Bawaslu dalam UU Pemilu
+      </h1>
+
+      <!-- Structured Lecture Body -->
+      <section class="flex flex-col gap-gutter-sm max-w-prose">
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+          1. Batas Waktu Penanganan
+        </h2>
+        <p class="font-body text-body-md leading-relaxed text-on-surface text-pretty" data-design-text-token="body-md">
+          Pengawas memeriksa kelengkapan <strong class="font-semibold text-on-accent-brass-container">syarat formil</strong> dan <strong class="font-semibold text-on-accent-brass-container">syarat materil</strong> sebelum registrasi. Batas waktu penanganan temuan dan laporan adalah <span class="inline-block px-1.5 py-0.5 rounded-xs bg-highlight-sand text-on-accent-brass-container font-semibold tabular-nums">7 hari</span> sejak diterima dan diregistrasi. Laporan yang melewati batas waktu <span class="font-semibold text-on-surface border-b border-error">tidak dapat</span> diregistrasi, <span class="font-semibold text-on-surface border-b border-error">kecuali</span> ditentukan lain oleh peraturan.
+        </p>
+      </section>
+
+      <!-- Verbatim Law Box -->
+      <aside aria-label="Bunyi pasal asli UU Pemilu" style="background-color: #151B26;" class="border border-outline border-l-2 border-l-accent-brass rounded p-gutter-md flex flex-col gap-gutter-sm">
+        <span class="font-mono text-mono-sm uppercase text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">
+          BUNYI PASAL ASLI · UU PEMILU
+        </span>
+        <blockquote class="pl-3 border-l border-outline font-headline text-body-md leading-relaxed text-on-surface text-pretty" data-design-text-token="body-md">
+          “Bawaslu bertugas menyusun standar tata laksana pengawasan Penyelenggaraan Pemilu dan mengawasi pelaksanaan tahapan yang meliputi pemutakhiran data pemilih, pencalonan, kampanye, serta pemungutan dan penghitungan suara.”
+        </blockquote>
+      </aside>
+
+    </main>
+
+  </div>
+
+  <!-- Reading Settings Bottom Sheet (Open by default, top ~55% of background screen visible and dimmed) -->
+  <div id="settings-sheet" class="fixed inset-0 z-30 flex items-end justify-center bg-background/65" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="w-full max-w-xl bg-surface border-t border-outline rounded-t-xl px-page-margin pt-gutter-lg pb-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Sheet Header -->
+      <div class="flex items-center justify-between gap-4">
+        <h2 id="settings-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+          Tampilan baca
+        </h2>
+        <button id="close-settings-btn" type="button" aria-label="Tutup tampilan baca" class="-mr-2 inline-flex items-center justify-center w-11 h-11 rounded text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Section 1: Tema -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
+          TEMA
+        </span>
+        <div class="grid grid-cols-2 gap-gutter-sm" role="radiogroup" aria-label="Pilih tema baca">
+          <!-- Option 1: Kertas -->
+          <button type="button" role="radio" aria-checked="false" data-theme-option="kertas" class="theme-card flex items-center justify-between gap-2 min-h-[52px] px-3.5 py-3 rounded border border-outline bg-background text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="flex items-center gap-2.5">
+              <span style="background-color: #F7F3EB;" class="w-5 h-5 rounded-full border border-outline-strong shrink-0" aria-hidden="true"></span>
+              <svg class="w-4 h-4 text-on-surface-muted shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+              </svg>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Kertas</span>
+            </span>
+          </button>
+
+          <!-- Option 2: Malam (Selected) -->
+          <button type="button" role="radio" aria-checked="true" data-theme-option="malam" class="theme-card flex items-center justify-between gap-2 min-h-[52px] px-3.5 py-3 rounded border border-accent-brass bg-surface-subtle text-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="flex items-center gap-2.5">
+              <span style="background-color: #121721;" class="w-5 h-5 rounded-full border border-outline-strong shrink-0" aria-hidden="true"></span>
+              <svg class="w-4 h-4 text-on-accent-brass-container shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Malam</span>
+            </span>
+            <svg class="theme-check w-4 h-4 text-on-accent-brass-container shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 2: Ukuran huruf -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
+          UKURAN HURUF
+        </span>
+        <div class="grid grid-cols-3 rounded border border-outline bg-background overflow-hidden divide-x divide-outline" role="radiogroup" aria-label="Pilih ukuran huruf">
+          <button type="button" role="radio" aria-checked="false" class="font-size-btn min-h-[44px] px-3 py-2 text-center font-label text-label-md text-on-surface-muted transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+            <span data-design-text-token="label-md">Kecil</span>
+          </button>
+          <button type="button" role="radio" aria-checked="true" class="font-size-btn min-h-[44px] px-3 py-2 text-center font-label text-label-md bg-accent-brass-container text-on-accent-brass-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+            <span data-design-text-token="label-md">Sedang</span>
+          </button>
+          <button type="button" role="radio" aria-checked="false" class="font-size-btn min-h-[44px] px-3 py-2 text-center font-label text-label-md text-on-surface-muted transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary">
+            <span data-design-text-token="label-md">Besar</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 3: Ikuti tema perangkat -->
+      <div class="pt-gutter-md border-t border-outline flex items-center justify-between gap-4">
+        <span id="system-theme-label" class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+          Ikuti tema perangkat
+        </span>
+        <button id="system-theme-switch" type="button" role="switch" aria-checked="false" aria-labelledby="system-theme-label" class="relative inline-flex items-center w-11 h-6 shrink-0 rounded-full border border-outline-strong bg-background transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="switch-thumb inline-block w-4 h-4 translate-x-1 rounded-full bg-on-surface-muted transition-transform duration-state-change ease-state-change"></span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var openBtn = document.getElementById('open-settings-btn');
+      var closeBtn = document.getElementById('close-settings-btn');
+      var sheet = document.getElementById('settings-sheet');
+      if (openBtn && closeBtn && sheet) {
+        openBtn.addEventListener('click', function () {
+          sheet.classList.remove('hidden');
+          openBtn.setAttribute('aria-expanded', 'true');
+        });
+        closeBtn.addEventListener('click', function () {
+          sheet.classList.add('hidden');
+          openBtn.setAttribute('aria-expanded', 'false');
+        });
+        sheet.addEventListener('click', function (e) {
+          if (e.target === sheet) {
+            sheet.classList.add('hidden');
+            openBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var sizeBtns = document.querySelectorAll('.font-size-btn');
+      sizeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          sizeBtns.forEach(function (b) {
+            b.setAttribute('aria-checked', 'false');
+            b.classList.remove('bg-accent-brass-container', 'text-on-accent-brass-container', 'font-semibold');
+            b.classList.add('text-on-surface-muted');
+          });
+          btn.setAttribute('aria-checked', 'true');
+          btn.classList.remove('text-on-surface-muted');
+          btn.classList.add('bg-accent-brass-container', 'text-on-accent-brass-container', 'font-semibold');
+        });
+      });
+
+      var sysSwitch = document.getElementById('system-theme-switch');
+      if (sysSwitch) {
+        sysSwitch.addEventListener('click', function () {
+          var checked = sysSwitch.getAttribute('aria-checked') === 'true';
+          var next = !checked;
+          sysSwitch.setAttribute('aria-checked', next ? 'true' : 'false');
+          var thumb = sysSwitch.querySelector('.switch-thumb');
+          if (next) {
+            sysSwitch.classList.remove('bg-background', 'border-outline-strong');
+            sysSwitch.classList.add('bg-accent-brass', 'border-accent-brass');
+            thumb.classList.remove('translate-x-1', 'bg-on-surface-muted');
+            thumb.classList.add('translate-x-6', 'bg-on-primary');
+          } else {
+            sysSwitch.classList.remove('bg-accent-brass', 'border-accent-brass');
+            sysSwitch.classList.add('bg-background', 'border-outline-strong');
+            thumb.classList.remove('translate-x-6', 'bg-on-primary');
+            thumb.classList.add('translate-x-1', 'bg-on-surface-muted');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

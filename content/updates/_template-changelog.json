@@ -1,0 +1,17 @@
+{
+  "description": "Log perubahan regulasi untuk memicu kartu 'Aturan Diperbarui' (Delta Update) di layar Hari Ini.",
+  "verificationStatus": "placeholder_template",
+  "notices": [
+    {
+      "id": "delta-template-001",
+      "publishedAt": "2026-12-07",
+      "title": "[CONTOH] Perubahan Pasal Ketentuan Pengawasan",
+      "summaryBefore": "Ketentuan lama merujuk Pasal [Z] yang kini berstatus diubah.",
+      "summaryAfter": "Ketentuan terbaru merujuk Pasal [X] ayat ([Y]). Periksa kembali rincian prosedur dan tenggat.",
+      "oldClauseIds": ["template-uu-pemilu:p-contoh-lama"],
+      "newClauseIds": ["template-uu-pemilu:p-contoh-1"],
+      "affectedDomainIds": ["template-d04-penanganan-pelanggaran"],
+      "affectedUnitIds": ["d04-u01-penerimaan-laporan"]
+    }
+  ]
+}

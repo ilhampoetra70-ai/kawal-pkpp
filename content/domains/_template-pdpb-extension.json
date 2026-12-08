@@ -1,0 +1,92 @@
+{
+  "id": "template-d08-pengawasan-pdpb",
+  "code": "D08",
+  "title": "[TEMPLATE EKSTENSI] Pengawasan PDPB",
+  "shortSubtitle": "Pengawasan Pemutakhiran Data Pemilih Berkelanjutan pada masa non-tahapan.",
+  "stage": "ekstensi_operasional",
+  "workContext": "non_tahapan",
+  "targetRanks": ["ahli_pertama", "ahli_muda"],
+  "isCoreForRank": false,
+  "prerequisiteDomainIds": ["d01-fondasi-uu-pemilu"],
+  "order": 8,
+  "contentVersion": 1,
+  "updatedAt": "2026-12-07",
+  "verificationStatus": "placeholder_template",
+  "primaryClauseIds": ["template-uu-pemilu:p-contoh-1"],
+  "units": [
+    {
+      "id": "d08-u01-konsep-dan-objek-pdpb",
+      "domainId": "template-d08-pengawasan-pdpb",
+      "order": 1,
+      "title": "Objek Pengawasan Data Pemilih Berkelanjutan",
+      "estimatedMinutes": {
+        "deepDive": 10,
+        "quiz": 4,
+        "caseSim": 5
+      },
+      "contentVersion": 1,
+      "requireDeepDiveBeforeQuiz": true,
+      "deepDive": {
+        "id": "dd-d08-u01",
+        "title": "Dasar Hukum & Fokus Pengawasan PDPB",
+        "legalCascadeOrder": ["uu_pemilu", "pkpu", "perbawaslu", "permenpan_pkpp"],
+        "sections": [
+          {
+            "id": "sec-pdpb-1",
+            "order": 1,
+            "layer": "perbawaslu",
+            "heading": "1. Kategori Data yang Diawasi",
+            "paragraphs": [
+              "[CONTOH STRUKTUR EKSTENSI] Pengawasan [[term:PDPB]] berfokus pada akurasi pemutakhiran data pemilih baru, pemilih [[term:Tidak Memenuhi Syarat (TMS)]], dan perubahan elemen data kependudukan.",
+              "Hasil pengawasan berkala dituangkan dalam [[term:Form A]] sebagai bahan [[term:saran perbaikan]] sebelum rapat pleno rekapitulasi."
+            ],
+            "verbatimClauseIds": ["template-uu-pemilu:p-contoh-1"],
+            "criticalNotes": [
+              "[Lampirkan dasar hukum resmi PKPU & Perbawaslu tentang PDPB pada Fase 0.]",
+              "Pastikan pengolahan sampel data pemilih mematuhi prinsip [[term:perlindungan data pribadi]]."
+            ]
+          }
+        ]
+      },
+      "quizQuestions": [
+        {
+          "id": "q-d08-u01-01",
+          "unitId": "d08-u01-konsep-dan-objek-pdpb",
+          "domainId": "template-d08-pengawasan-pdpb",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "[CONTOH] Dokumen apa yang digunakan untuk menuangkan hasil pengawasan langsung PDPB?",
+          "options": [
+            { "key": "A", "text": "Form A Laporan Hasil Pengawasan." },
+            { "key": "B", "text": "Putusan Sengketa Proses." },
+            { "key": "C", "text": "Surat Undangan Pleno KPU." },
+            { "key": "D", "text": "Daftar Hadir Rapat Internal." }
+          ],
+          "correctKey": "A",
+          "explanation": "Hasil pengawasan lapangan atau pencermatan data dituangkan pada [[term:Form A]] sebagai dasar tindak lanjut.",
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"],
+          "linkedFlashcardId": "fc-d08-u01-01"
+        }
+      ],
+      "caseScenarios": [],
+      "flashcards": [
+        {
+          "id": "fc-d08-u01-01",
+          "domainId": "template-d08-pengawasan-pdpb",
+          "unitId": "d08-u01-konsep-dan-objek-pdpb",
+          "factType": "definition",
+          "frontPrompt": "[CONTOH] Apa 3 fokus utama pencermatan data pemilih pada PDPB?",
+          "backHighlight": "Pemilih baru, TMS, ubah elemen",
+          "backContext": "Hasil pencermatan dituangkan di Form A untuk bahan saran perbaikan.",
+          "clauseIds": ["template-uu-pemilu:p-contoh-1"]
+        }
+      ]
+    }
+  ],
+  "moduleMasteryCheck": {
+    "id": "check-d08",
+    "domainId": "template-d08-pengawasan-pdpb",
+    "passScorePercent": 80,
+    "questionIds": ["q-d08-u01-01"]
+  }
+}

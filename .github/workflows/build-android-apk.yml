@@ -1,0 +1,63 @@
+name: Build Android APK (Kawal PKPP)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  build-apk:
+    name: Build APK Debug
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: Setup Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "21"
+
+      - name: Pasang dependensi npm
+        run: npm ci
+
+      - name: Validasi konten & regulasi
+        run: python3 scripts/validate_content.py
+
+      - name: Build aplikasi web (dist)
+        run: npm run build
+
+      - name: Sinkronkan aset web ke Capacitor Android
+        run: npx cap sync android
+
+      - name: Terima lisensi Android SDK (jika ada platform baru)
+        run: |
+          if [ -n "$ANDROID_HOME" ] && [ -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" ]; then
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
+          fi
+
+      - name: Compile APK Debug dengan Gradle
+        run: |
+          chmod +x android/gradlew
+          cd android
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Siapkan berkas kawal-pkpp-debug.apk
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk kawal-pkpp-debug.apk
+
+      - name: Unggah Artifact APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: kawal-pkpp-debug-apk
+          path: kawal-pkpp-debug.apk
+          retention-days: 30

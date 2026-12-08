@@ -1,0 +1,862 @@
+import React, { useCallback, useEffect, useMemo, useState } from "react";
+import type {
+  FlashcardRating,
+  ReadingPreferences,
+  RemedialPack,
+  UserDomainMastery,
+  UserFlashcardState,
+  UserProfile,
+  UserUnitProgress,
+} from "../schemas/types";
+import {
+  ALL_DOMAINS,
+  getDomainById,
+  getFlashcardById,
+  getUnitById,
+} from "./core/content-loader";
+import { buildThreeBarProgress, getNextRank } from "./core/evaluator";
+import { loadAllRegulations } from "./core/regulation-registry";
+import {
+  registerAndroidBackHandler,
+  syncAndroidStatusBar,
+} from "./core/native-android";
+import {
+  createInitialFlashcardState,
+  scheduleFlashcard,
+  selectDueFlashcards,
+  todayIso,
+} from "./core/spaced-repetition";
+import {
+  db,
+  DEFAULT_PROFILE,
+  ensureProfile,
+  exportAllUserData,
+  importAllUserData,
+  resetAllUserData,
+} from "./storage/db";
+import { TodayTab } from "./features/today/TodayTab";
+import { LearnTab } from "./features/learn/LearnTab";
+import { WorkToolsTab } from "./features/work-tools/WorkToolsTab";
+import { ProgressTab } from "./features/progress/ProgressTab";
+import { DeepDiveScreen } from "./features/study-mode/DeepDiveScreen";
+import { QuizScreen } from "./features/study-mode/QuizScreen";
+import { CaseSimScreen } from "./features/study-mode/CaseSimScreen";
+import { FlashcardScreen } from "./features/study-mode/FlashcardScreen";
+import {
+  DiagnosticScreen,
+  type DiagnosticDomainScore,
+} from "./features/study-mode/DiagnosticScreen";
+import { RankExamScreen } from "./features/study-mode/RankExamScreen";
+import { ClauseSheet } from "./components/ClauseSheet";
+import { ChecklistReferenceSheet } from "./components/ChecklistReferenceSheet";
+import { ReadingSettingsSheet } from "./components/ReadingSettingsSheet";
+import {
+  IconBook,
+  IconClipboard,
+  IconClock,
+  IconTarget,
+} from "./components/Icons";
+
+type MainTab = "hari_ini" | "belajar" | "alat_kerja" | "progres";
+
+type FocusSession =
+  | null
+  | { kind: "deep_dive"; unitId: string }
+  | { kind: "quiz"; unitId: string }
+  | { kind: "module_check"; domainId: string }
+  | { kind: "case"; unitId: string }
+  | { kind: "flashcards"; cardIds: string[] }
+  | { kind: "diagnostic" }
+  | { kind: "rank_exam"; isPractice: boolean };
+
+function syncColorSchemeMeta(prefs: ReadingPreferences) {
+  const meta = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]');
+  const value = prefs.followSystemTheme
+    ? "light dark"
+    : prefs.theme === "malam"
+    ? "dark"
+    : "light";
+  if (meta) meta.content = value;
+
+  const isDark = prefs.followSystemTheme
+    ? window.matchMedia("(prefers-color-scheme: dark)").matches
+    : prefs.theme === "malam";
+  const themeColorMeta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+  if (themeColorMeta) {
+    themeColorMeta.content = isDark ? "#121721" : "#F7F3EB";
+  }
+
+  try {
+    if (prefs.followSystemTheme) localStorage.removeItem("color-scheme");
+    else localStorage.setItem("color-scheme", value);
+  } catch {
+    // Abaikan jika storage diblokir
+  }
+  document.documentElement.setAttribute("data-font-scale", prefs.fontSize);
+  document.documentElement.setAttribute("data-reduce-motion", String(prefs.reduceMotion));
+  void syncAndroidStatusBar(isDark);
+}
+
+export const App: React.FC = () => {
+  const [tab, setTab] = useState<MainTab>("hari_ini");
+  const [focus, setFocus] = useState<FocusSession>(null);
+  const [profile, setProfile] = useState<UserProfile>(DEFAULT_PROFILE);
+  const [unitProgressList, setUnitProgressList] = useState<UserUnitProgress[]>([]);
+  const [domainMasteryList, setDomainMasteryList] = useState<UserDomainMastery[]>([]);
+  const [flashcardStates, setFlashcardStates] = useState<UserFlashcardState[]>([]);
+  const [remedialPacks, setRemedialPacks] = useState<RemedialPack[]>([]);
+
+  const [activeClauseId, setActiveClauseId] = useState<string | null>(null);
+  const [activeChecklistId, setActiveChecklistId] = useState<string | null>(null);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+
+  const reloadAll = useCallback(async () => {
+    const [p, ups, dms, fcs, rps] = await Promise.all([
+      ensureProfile(),
+      db.unitProgress.toArray(),
+      db.domainMastery.toArray(),
+      db.flashcards.toArray(),
+      db.remedialPacks.toArray(),
+    ]);
+    setProfile(p);
+    setUnitProgressList(ups);
+    setDomainMasteryList(dms);
+    setFlashcardStates(fcs);
+    setRemedialPacks(rps);
+    syncColorSchemeMeta(p.preferences);
+  }, []);
+
+  useEffect(() => {
+    reloadAll();
+  }, [reloadAll]);
+
+  useEffect(() => {
+    const win = window as unknown as {
+      requestIdleCallback?: (cb: () => void) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    if (win.requestIdleCallback) {
+      const id = win.requestIdleCallback(() => {
+        void loadAllRegulations();
+      });
+      return () => win.cancelIdleCallback?.(id);
+    }
+    const timer = window.setTimeout(() => {
+      void loadAllRegulations();
+    }, 1500);
+    return () => window.clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === "color-scheme") {
+        const meta = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]');
+        if (meta) meta.content = e.newValue ?? "light dark";
+      }
+    };
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    const onMediaChange = () => syncColorSchemeMeta(profile.preferences);
+    window.addEventListener("storage", onStorage);
+    mq.addEventListener("change", onMediaChange);
+    return () => {
+      window.removeEventListener("storage", onStorage);
+      mq.removeEventListener("change", onMediaChange);
+    };
+  }, [profile.preferences]);
+
+  useEffect(() => {
+    return registerAndroidBackHandler(() => {
+      if (settingsOpen) {
+        setSettingsOpen(false);
+        return true;
+      }
+      if (activeClauseId) {
+        setActiveClauseId(null);
+        return true;
+      }
+      if (activeChecklistId) {
+        setActiveChecklistId(null);
+        return true;
+      }
+      if (focus !== null) {
+        void reloadAll();
+        setFocus(null);
+        return true;
+      }
+      if (tab !== "hari_ini") {
+        setTab("hari_ini");
+        return true;
+      }
+      return false;
+    });
+  }, [settingsOpen, activeClauseId, activeChecklistId, focus, tab, reloadAll]);
+
+  const unitProgressMap = useMemo(
+    () => Object.fromEntries(unitProgressList.map((u) => [u.unitId, u])),
+    [unitProgressList]
+  );
+
+  const domainMasteryMap = useMemo(
+    () => Object.fromEntries(domainMasteryList.map((d) => [d.domainId, d])),
+    [domainMasteryList]
+  );
+
+  const activeRemedialPack = useMemo(
+    () => remedialPacks.find((r) => !r.isCompleted) ?? null,
+    [remedialPacks]
+  );
+
+  const progressView = useMemo(
+    () => buildThreeBarProgress(profile, ALL_DOMAINS, domainMasteryList, flashcardStates),
+    [profile, domainMasteryList, flashcardStates]
+  );
+
+  const updatePreferences = async (patch: Partial<ReadingPreferences>) => {
+    const nextPrefs = { ...profile.preferences, ...patch };
+    const nextProfile = { ...profile, preferences: nextPrefs };
+    setProfile(nextProfile);
+    syncColorSchemeMeta(nextPrefs);
+    await db.profile.put(nextProfile);
+  };
+
+  const markUnitInRemedialDone = async (unitId: string) => {
+    const active = await db.remedialPacks.filter((r) => !r.isCompleted).first();
+    if (!active || !active.requiredUnitIds.includes(unitId)) return;
+    if (active.completedUnitIds.includes(unitId)) return;
+    const completed = [...active.completedUnitIds, unitId];
+    const isCompleted = active.requiredUnitIds.every((id) => completed.includes(id));
+    await db.remedialPacks.put({ ...active, completedUnitIds: completed, isCompleted });
+  };
+
+  const recomputeDomainMastery = async (
+    domainId: string,
+    overrideModuleCheckScore?: number
+  ) => {
+    const domain = ALL_DOMAINS.find((d) => d.id === domainId);
+    if (!domain) return;
+    const prevMastery = await db.domainMastery.get(domainId);
+    const ups = await db.unitProgress.where("domainId").equals(domainId).toArray();
+    const fcs = await db.flashcards.where("domainId").equals(domainId).toArray();
+
+    const avgQuiz =
+      ups.length > 0
+        ? ups.reduce((sum, u) => sum + (u.bestQuizScorePercent ?? 0), 0) / domain.units.length
+        : 0;
+    const caseBonus = ups.some((u) => u.caseCompletedWithoutError) ? 10 : 0;
+    const quizCase25 = Math.min(25, Math.round((avgQuiz / 100) * 20 + (caseBonus > 0 ? 5 : 0)));
+    const retention15 =
+      fcs.length > 0
+        ? Math.round((fcs.filter((f) => f.maturity === "kuat").length / fcs.length) * 15)
+        : 0;
+
+    const moduleCheckScore = overrideModuleCheckScore ?? prevMastery?.lastModuleCheckScore;
+    let pct = 0;
+    if (moduleCheckScore !== undefined) {
+      pct = Math.min(100, Math.round(moduleCheckScore * 0.6 + quizCase25 + retention15));
+    } else if (ups.length > 0) {
+      pct = Math.min(75, Math.round(avgQuiz * 0.65 + (caseBonus > 0 ? 10 : 0)));
+    } else if (prevMastery) {
+      pct = prevMastery.masteryPercent;
+    }
+
+    const passTarget = domain.moduleMasteryCheck.passScorePercent;
+    const status: UserDomainMastery["status"] =
+      moduleCheckScore !== undefined && moduleCheckScore >= passTarget && pct >= 80
+        ? "tuntas"
+        : moduleCheckScore !== undefined && moduleCheckScore < passTarget
+        ? "belum_tuntas"
+        : ups.length > 0 || (prevMastery?.masteryPercent ?? 0) > 0
+        ? "sedang_dipelajari"
+        : "belum_mulai";
+
+    await db.domainMastery.put({
+      domainId,
+      status,
+      masteryPercent: pct,
+      lastModuleCheckScore: moduleCheckScore,
+      hasPendingRegulationUpdate: false,
+      updatedAt: todayIso(),
+    });
+  };
+
+  const awardXpAndStreak = async (deltaXp: number) => {
+    const today = todayIso();
+    const p = await ensureProfile();
+    const streakDays = p.lastStudyDate === today ? p.streakDays : p.streakDays + 1;
+    await db.profile.put({
+      ...p,
+      totalXp: p.totalXp + deltaXp,
+      streakDays,
+      lastStudyDate: today,
+    });
+  };
+
+  const handleSaveDeepDiveCheckpoint = useCallback(
+    async (unitId: string, sectionId: string) => {
+      const found = getUnitById(unitId);
+      if (!found) return;
+      const existing = await db.unitProgress.get(unitId);
+      if (existing?.deepDiveLastSectionId === sectionId) return;
+      await db.unitProgress.put({
+        unitId,
+        domainId: found.domain.id,
+        deepDiveCompleted: existing?.deepDiveCompleted ?? false,
+        deepDiveLastSectionId: sectionId,
+        completedContentVersion: existing?.completedContentVersion ?? found.unit.contentVersion,
+        unlockedViaDiagnostic: existing?.unlockedViaDiagnostic ?? false,
+        bestQuizScorePercent: existing?.bestQuizScorePercent,
+        caseCompletedWithoutError: existing?.caseCompletedWithoutError ?? false,
+        updatedAt: todayIso(),
+      });
+    },
+    []
+  );
+
+  const handleCompleteDeepDive = async (unitId: string) => {
+    const found = getUnitById(unitId);
+    if (!found) return;
+    const { domain, unit } = found;
+
+    const existing = await db.unitProgress.get(unitId);
+    const firstCompletion = !existing?.deepDiveCompleted;
+    await db.unitProgress.put({
+      unitId,
+      domainId: domain.id,
+      deepDiveCompleted: true,
+      deepDiveLastSectionId: unit.deepDive.sections[unit.deepDive.sections.length - 1]?.id,
+      completedContentVersion: unit.contentVersion,
+      unlockedViaDiagnostic: existing?.unlockedViaDiagnostic ?? false,
+      bestQuizScorePercent: existing?.bestQuizScorePercent,
+      caseCompletedWithoutError: existing?.caseCompletedWithoutError ?? false,
+      updatedAt: todayIso(),
+    });
+
+    for (const fc of unit.flashcards) {
+      const exists = await db.flashcards.get(fc.id);
+      if (!exists) {
+        await db.flashcards.put(createInitialFlashcardState(fc.id, domain.id, 0));
+      }
+    }
+
+    if (firstCompletion) {
+      await awardXpAndStreak(30);
+    }
+    await markUnitInRemedialDone(unitId);
+    await recomputeDomainMastery(domain.id);
+    await reloadAll();
+    setFocus({ kind: "quiz", unitId });
+  };
+
+  const saveQuizResult = async (
+    unitId: string,
+    result: { scorePercent: number; wrongFlashcardIds: string[] }
+  ) => {
+    const found = getUnitById(unitId);
+    if (!found) return;
+    const { domain, unit } = found;
+
+    const existing = await db.unitProgress.get(unitId);
+    const prevBest = existing?.bestQuizScorePercent ?? 0;
+    const best = Math.max(prevBest, result.scorePercent);
+    const improvementDelta = Math.max(0, best - prevBest);
+
+    await db.unitProgress.put({
+      unitId,
+      domainId: domain.id,
+      deepDiveCompleted: existing?.deepDiveCompleted ?? false,
+      deepDiveLastSectionId: existing?.deepDiveLastSectionId,
+      completedContentVersion: unit.contentVersion,
+      unlockedViaDiagnostic: existing?.unlockedViaDiagnostic ?? false,
+      bestQuizScorePercent: best,
+      caseCompletedWithoutError: existing?.caseCompletedWithoutError ?? false,
+      updatedAt: todayIso(),
+    });
+
+    for (const fcId of result.wrongFlashcardIds) {
+      const st = await db.flashcards.get(fcId);
+      if (st) {
+        await db.flashcards.put({
+          ...st,
+          nextReviewDate: todayIso(),
+          priorityBoost: Math.min(5, st.priorityBoost + 2),
+        });
+      } else {
+        await db.flashcards.put(createInitialFlashcardState(fcId, domain.id, 2));
+      }
+    }
+
+    const earnedXp = Math.round((improvementDelta / 100) * 40);
+    if (earnedXp > 0) {
+      await awardXpAndStreak(earnedXp);
+    }
+    await markUnitInRemedialDone(unitId);
+    await recomputeDomainMastery(domain.id);
+    await reloadAll();
+  };
+
+  const handleFinishModuleCheck = async (
+    domainId: string,
+    result: { scorePercent: number; wrongFlashcardIds: string[] }
+  ) => {
+    const prev = await db.domainMastery.get(domainId);
+    const prevScore = prev?.lastModuleCheckScore ?? 0;
+    const improvementDelta = Math.max(0, result.scorePercent - prevScore);
+
+    for (const fcId of result.wrongFlashcardIds) {
+      const st = await db.flashcards.get(fcId);
+      if (st) {
+        await db.flashcards.put({
+          ...st,
+          nextReviewDate: todayIso(),
+          priorityBoost: Math.min(5, st.priorityBoost + 2),
+        });
+      } else {
+        await db.flashcards.put(createInitialFlashcardState(fcId, domainId, 2));
+      }
+    }
+    const earnedXp = Math.round((improvementDelta / 100) * 60);
+    if (earnedXp > 0) {
+      await awardXpAndStreak(earnedXp);
+    }
+    await recomputeDomainMastery(domainId, Math.max(prevScore, result.scorePercent));
+    await reloadAll();
+    setFocus(null);
+  };
+
+  const handleFinishCase = async (unitId: string, compliantAll: boolean) => {
+    const found = getUnitById(unitId);
+    if (!found) return;
+    const { domain, unit } = found;
+
+    const existing = await db.unitProgress.get(unitId);
+    const newlyMastered = compliantAll && !existing?.caseCompletedWithoutError;
+    await db.unitProgress.put({
+      unitId,
+      domainId: domain.id,
+      deepDiveCompleted: existing?.deepDiveCompleted ?? false,
+      deepDiveLastSectionId: existing?.deepDiveLastSectionId,
+      completedContentVersion: unit.contentVersion,
+      unlockedViaDiagnostic: existing?.unlockedViaDiagnostic ?? false,
+      bestQuizScorePercent: existing?.bestQuizScorePercent,
+      caseCompletedWithoutError: existing?.caseCompletedWithoutError || compliantAll,
+      updatedAt: todayIso(),
+    });
+
+    if (newlyMastered) {
+      await awardXpAndStreak(50);
+    }
+    await recomputeDomainMastery(domain.id);
+    await reloadAll();
+    setFocus(null);
+  };
+
+  const handleStartFlashcards = () => {
+    const scoreMap: Record<string, number> = {};
+    for (const d of domainMasteryList) scoreMap[d.domainId] = d.masteryPercent;
+    const { queue } = selectDueFlashcards(
+      flashcardStates,
+      scoreMap,
+      profile.preferences.flashcardDailyCap
+    );
+    if (queue.length > 0) {
+      setFocus({ kind: "flashcards", cardIds: queue.map((q) => q.flashcardId) });
+    }
+  };
+
+  const handleRateFlashcard = async (flashcardId: string, rating: FlashcardRating) => {
+    const st = await db.flashcards.get(flashcardId);
+    if (!st) return;
+    const next = scheduleFlashcard(st, rating);
+    await db.flashcards.put(next);
+    await awardXpAndStreak(5);
+    await recomputeDomainMastery(st.domainId);
+    await reloadAll();
+  };
+
+  const handleCompleteDiagnostic = async (
+    scores: DiagnosticDomainScore[],
+    wrongFlashcardIds: string[]
+  ) => {
+    const p = await ensureProfile();
+    await db.profile.put({ ...p, diagnosticCompleted: true });
+
+    for (const s of scores) {
+      const dom = getDomainById(s.domainId);
+      if (!dom) continue;
+      const existingMastery = await db.domainMastery.get(s.domainId);
+      const initialPct = Math.min(75, Math.round(s.percent * 0.75));
+      if (!existingMastery || existingMastery.status === "belum_mulai") {
+        await db.domainMastery.put({
+          domainId: s.domainId,
+          status: s.percent >= 80 ? "sedang_dipelajari" : "belum_tuntas",
+          masteryPercent: initialPct,
+          hasPendingRegulationUpdate: false,
+          updatedAt: todayIso(),
+        });
+      }
+      if (s.percent >= 80) {
+        for (const u of dom.units) {
+          const exUp = await db.unitProgress.get(u.id);
+          if (!exUp) {
+            await db.unitProgress.put({
+              unitId: u.id,
+              domainId: dom.id,
+              deepDiveCompleted: false,
+              completedContentVersion: u.contentVersion,
+              unlockedViaDiagnostic: true,
+              caseCompletedWithoutError: false,
+              updatedAt: todayIso(),
+            });
+          }
+        }
+      }
+    }
+
+    for (const fcId of wrongFlashcardIds) {
+      const fc = getFlashcardById(fcId);
+      if (!fc) continue;
+      const exists = await db.flashcards.get(fcId);
+      if (!exists) {
+        await db.flashcards.put(createInitialFlashcardState(fcId, fc.domainId, 2));
+      }
+    }
+
+    await awardXpAndStreak(20);
+    await reloadAll();
+    setFocus(null);
+    setTab("progres");
+  };
+
+  const handleExportData = async () => {
+    const json = await exportAllUserData();
+    const blob = new Blob([json], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `kawal-pkpp-cadangan-${todayIso()}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  // Focus Mode screens
+  if (focus) {
+    const unitEntry =
+      focus.kind === "deep_dive" || focus.kind === "quiz" || focus.kind === "case"
+        ? getUnitById(focus.unitId)
+        : undefined;
+    const checkDomain =
+      focus.kind === "module_check" ? getDomainById(focus.domainId) : undefined;
+    const checkQuestions = checkDomain
+      ? checkDomain.units
+          .flatMap((u) => u.quizQuestions)
+          .filter((q) => checkDomain.moduleMasteryCheck.questionIds.includes(q.id))
+      : [];
+    const nextRank = getNextRank(profile.currentRank) ?? "ahli_muda";
+    const coreDomains = ALL_DOMAINS.filter((d) => d.isCoreForRank);
+
+    return (
+      <>
+        {focus.kind === "deep_dive" && unitEntry && (
+          <DeepDiveScreen
+            unit={unitEntry.unit}
+            initialSectionId={unitProgressMap[focus.unitId]?.deepDiveLastSectionId}
+            onSectionChange={(secId) => void handleSaveDeepDiveCheckpoint(focus.unitId, secId)}
+            onExit={() => {
+              void reloadAll();
+              setFocus(null);
+            }}
+            onCompleteAndOpenQuiz={() => handleCompleteDeepDive(focus.unitId)}
+            onOpenClause={(cid) => setActiveClauseId(cid)}
+            onOpenSettings={() => setSettingsOpen(true)}
+          />
+        )}
+        {focus.kind === "quiz" && unitEntry && (
+          <QuizScreen
+            key={`quiz-${focus.unitId}`}
+            title={unitEntry.unit.title}
+            questions={unitEntry.unit.quizQuestions}
+            mode="unit_quiz"
+            hasNextCase={unitEntry.unit.caseScenarios.length > 0}
+            onNextCase={async (res) => {
+              await saveQuizResult(focus.unitId, res);
+              setFocus({ kind: "case", unitId: focus.unitId });
+            }}
+            onExit={() => setFocus(null)}
+            onFinish={async (res) => {
+              await saveQuizResult(focus.unitId, res);
+              setFocus(null);
+            }}
+            onOpenClause={(cid) => setActiveClauseId(cid)}
+          />
+        )}
+        {focus.kind === "module_check" && checkDomain && (
+          <QuizScreen
+            key={`check-${focus.domainId}`}
+            title={checkDomain.title}
+            questions={checkQuestions}
+            mode="module_check"
+            passScorePercent={checkDomain.moduleMasteryCheck.passScorePercent}
+            onExit={() => setFocus(null)}
+            onFinish={(res) => handleFinishModuleCheck(focus.domainId, res)}
+            onOpenClause={(cid) => setActiveClauseId(cid)}
+          />
+        )}
+        {focus.kind === "case" && unitEntry?.unit.caseScenarios[0] && (
+          <CaseSimScreen
+            scenario={unitEntry.unit.caseScenarios[0]}
+            onExit={() => setFocus(null)}
+            onFinish={(ok) => handleFinishCase(focus.unitId, ok)}
+            onOpenClause={(cid) => setActiveClauseId(cid)}
+            onOpenChecklist={(clId) => setActiveChecklistId(clId)}
+          />
+        )}
+        {focus.kind === "flashcards" && (
+          <FlashcardScreen
+            cards={focus.cardIds
+              .map((id) => getFlashcardById(id))
+              .filter((c): c is NonNullable<typeof c> => Boolean(c))}
+            onRate={handleRateFlashcard}
+            onExit={() => setFocus(null)}
+            onOpenClause={(cid) => setActiveClauseId(cid)}
+          />
+        )}
+        {focus.kind === "diagnostic" && (
+          <DiagnosticScreen
+            domains={ALL_DOMAINS.filter((d) => d.stage !== "pengayaan")}
+            onExit={() => setFocus(null)}
+            onComplete={handleCompleteDiagnostic}
+          />
+        )}
+        {focus.kind === "rank_exam" && (
+          <RankExamScreen
+            currentRank={profile.currentRank}
+            nextRank={nextRank}
+            coreDomains={coreDomains}
+            isPracticeMode={focus.isPractice}
+            onExit={() => setFocus(null)}
+            onStartRemedialUnit={(unitId) => setFocus({ kind: "deep_dive", unitId })}
+            onComplete={async (res) => {
+              const attemptId = `exam-${Date.now()}`;
+              let remedialId: string | undefined;
+
+              if (!res.passed && res.requiredUnitIds.length > 0 && !focus.isPractice) {
+                remedialId = `rem-${Date.now()}`;
+                await db.remedialPacks.put({
+                  id: remedialId,
+                  targetRank: nextRank,
+                  createdAt: todayIso(),
+                  weakClauseIds: res.weakClauseIds,
+                  requiredUnitIds: res.requiredUnitIds,
+                  completedUnitIds: [],
+                  isCompleted: false,
+                });
+              }
+
+              await db.rankExamAttempts.put({
+                id: attemptId,
+                targetRank: nextRank,
+                takenAt: new Date().toISOString(),
+                durationSeconds: res.durationSeconds,
+                totalScorePercent: res.totalScorePercent,
+                domainScores: res.domainScores,
+                passed: res.passed,
+                generatedRemedialPackId: remedialId,
+              });
+
+              if (res.passed && !focus.isPractice) {
+                const p = await ensureProfile();
+                await db.profile.put({
+                  ...p,
+                  currentRank: nextRank,
+                  earnedBadgeIds: p.earnedBadgeIds.includes(`rank-${nextRank}`)
+                    ? p.earnedBadgeIds
+                    : [...p.earnedBadgeIds, `rank-${nextRank}`],
+                });
+              }
+
+              await reloadAll();
+            }}
+          />
+        )}
+
+        <ClauseSheet clauseId={activeClauseId} onClose={() => setActiveClauseId(null)} />
+        <ChecklistReferenceSheet
+          checklistId={activeChecklistId}
+          onClose={() => setActiveChecklistId(null)}
+          onOpenClause={(cid) => {
+            setActiveChecklistId(null);
+            setActiveClauseId(cid);
+          }}
+        />
+        <ReadingSettingsSheet
+          open={settingsOpen}
+          preferences={profile.preferences}
+          onUpdate={updatePreferences}
+          onClose={() => setSettingsOpen(false)}
+        />
+      </>
+    );
+  }
+
+  const navItems: Array<{ id: MainTab; label: string; icon: React.ReactNode }> = [
+    { id: "hari_ini", label: "Hari Ini", icon: <IconClock /> },
+    { id: "belajar", label: "Belajar", icon: <IconBook /> },
+    { id: "alat_kerja", label: "Alat Kerja", icon: <IconClipboard /> },
+    { id: "progres", label: "Progres", icon: <IconTarget /> },
+  ];
+
+  return (
+    <div className="min-h-dvh flex flex-col lg:flex-row">
+      <aside
+        className="hidden lg:flex lg:flex-col lg:w-56 lg:shrink-0 lg:min-h-dvh border-r px-4 py-6 justify-between sticky top-0 h-dvh"
+        style={{
+          backgroundColor: "var(--bg-surface)",
+          borderColor: "var(--border-hairline)",
+        }}
+      >
+        <div className="flex flex-col gap-8">
+          <div className="px-2">
+            <span
+              className="font-headline text-[20px] font-semibold"
+              style={{ color: "var(--text-primary)" }}
+            >
+              Kawal PKPP
+            </span>
+          </div>
+
+          <nav aria-label="Navigasi utama desktop" className="flex flex-col gap-1">
+            {navItems.map((item) => {
+              const active = tab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  aria-current={active ? "page" : undefined}
+                  onClick={() => setTab(item.id)}
+                  className="flex items-center gap-3 min-h-[44px] px-3 py-2 rounded-[6px] text-[15px] font-medium cursor-pointer transition-colors"
+                  style={{
+                    backgroundColor: active ? "var(--bg-subtle)" : "transparent",
+                    color: active ? "var(--text-primary)" : "var(--text-muted)",
+                  }}
+                >
+                  {item.icon}
+                  <span>{item.label}</span>
+                </button>
+              );
+            })}
+          </nav>
+        </div>
+
+        <div
+          className="px-2 pt-4 border-t text-[12px]"
+          style={{ borderColor: "var(--border-hairline)", color: "var(--text-muted)" }}
+        >
+          PKPP · Bawaslu
+        </div>
+      </aside>
+
+      <main className="flex-1 w-full max-w-xl mx-auto px-5 pt-4 pb-24 lg:pb-12">
+        {tab === "hari_ini" && (
+          <TodayTab
+            profile={profile}
+            domains={ALL_DOMAINS}
+            unitProgressMap={unitProgressMap}
+            domainMasteryMap={domainMasteryMap}
+            progressView={progressView}
+            activeRemedialPack={activeRemedialPack}
+            onStartDeepDive={(unitId) => setFocus({ kind: "deep_dive", unitId })}
+            onStartQuiz={(unitId) => setFocus({ kind: "quiz", unitId })}
+            onStartCase={(unitId) => setFocus({ kind: "case", unitId })}
+            onStartModuleCheck={(domainId) => setFocus({ kind: "module_check", domainId })}
+            onStartFlashcards={handleStartFlashcards}
+            onStartDiagnostic={() => setFocus({ kind: "diagnostic" })}
+          />
+        )}
+        {tab === "belajar" && (
+          <LearnTab
+            domains={ALL_DOMAINS}
+            unitProgressMap={unitProgressMap}
+            domainMasteryMap={domainMasteryMap}
+            onStartDeepDive={(unitId) => setFocus({ kind: "deep_dive", unitId })}
+            onStartQuiz={(unitId) => setFocus({ kind: "quiz", unitId })}
+            onStartCase={(unitId) => setFocus({ kind: "case", unitId })}
+            onStartModuleCheck={(domainId) => setFocus({ kind: "module_check", domainId })}
+          />
+        )}
+        {tab === "alat_kerja" && (
+          <WorkToolsTab onOpenClause={(cid) => setActiveClauseId(cid)} />
+        )}
+        {tab === "progres" && (
+          <ProgressTab
+            view={progressView}
+            activeRemedialPack={activeRemedialPack}
+            diagnosticCompleted={profile.diagnosticCompleted}
+            onPracticeDomain={(domainId) => {
+              const d = ALL_DOMAINS.find((x) => x.id === domainId);
+              if (d?.units[0]) setFocus({ kind: "deep_dive", unitId: d.units[0].id });
+            }}
+            onStartFlashcards={handleStartFlashcards}
+            onOpenReadingSettings={() => setSettingsOpen(true)}
+            onStartDiagnostic={() => setFocus({ kind: "diagnostic" })}
+            onStartRankExam={(isPractice) => setFocus({ kind: "rank_exam", isPractice })}
+            onStartRemedialUnit={(unitId) => setFocus({ kind: "deep_dive", unitId })}
+            onExportData={handleExportData}
+            onImportData={async (txt) => {
+              await importAllUserData(txt);
+              await reloadAll();
+            }}
+            onResetData={async () => {
+              await resetAllUserData();
+              await reloadAll();
+            }}
+          />
+        )}
+      </main>
+
+      <nav
+        aria-label="Navigasi utama"
+        className="lg:hidden fixed bottom-0 inset-x-0 z-20 border-t grid grid-cols-4"
+        style={{
+          backgroundColor: "var(--bg-surface)",
+          borderColor: "var(--border-hairline)",
+        }}
+      >
+        {navItems.map((item) => {
+          const active = tab === item.id;
+          return (
+            <button
+              key={item.id}
+              type="button"
+              aria-current={active ? "page" : undefined}
+              onClick={() => setTab(item.id)}
+              className="flex flex-col items-center justify-center gap-1 min-h-[56px] py-2 text-[12px] font-medium border-t-2 cursor-pointer"
+              style={{
+                color: active ? "var(--text-primary)" : "var(--text-muted)",
+                borderTopColor: active ? "var(--action-primary-bg)" : "transparent",
+              }}
+            >
+              {item.icon}
+              <span>{item.label}</span>
+            </button>
+          );
+        })}
+      </nav>
+
+      <ClauseSheet clauseId={activeClauseId} onClose={() => setActiveClauseId(null)} />
+      <ChecklistReferenceSheet
+        checklistId={activeChecklistId}
+        onClose={() => setActiveChecklistId(null)}
+        onOpenClause={(cid) => {
+          setActiveChecklistId(null);
+          setActiveClauseId(cid);
+        }}
+      />
+      <ReadingSettingsSheet
+        open={settingsOpen}
+        preferences={profile.preferences}
+        onUpdate={updatePreferences}
+        onClose={() => setSettingsOpen(false)}
+      />
+    </div>
+  );
+};

@@ -1,0 +1,34 @@
+# Dependencies & Web Build
+node_modules/
+dist/
+*.local
+*.tsbuildinfo
+
+# Env & Signing Secrets (JANGAN commit ke repositori)
+.env
+.env.*
+*.keystore
+*.jks
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PDF sumber besar (20,5 MB) — seluruh teks sudah diekstrak ke content/regulations/*.json
+sources/*.pdf
+
+# Android build artifacts (folder android/ & gradlew tetap di-commit untuk CI APK)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/public/
+android/app/src/main/res/xml/config.xml.bak
+android/capacitor-cordova-android-plugins/build/
+
+# IDE & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

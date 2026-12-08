@@ -1,0 +1,39 @@
+{
+  "id": "template-uu-pemilu",
+  "shortTitle": "[TEMPLATE] UU Pemilu",
+  "officialTitle": "[ISI DENGAN JUDUL RESMI DARI JDIH, MIS. UNDANG-UNDANG NOMOR 7 TAHUN 2017 TENTANG PEMILIHAN UMUM]",
+  "layer": "uu_pemilu",
+  "number": "00",
+  "year": 2017,
+  "effectiveDate": "2017-08-16",
+  "status": "berlaku",
+  "sourceUrl": "https://jdih.bawaslu.go.id/",
+  "verificationStatus": "placeholder_template",
+  "notes": "Templat struktur registri regulasi. Ganti seluruh bunyi pasal dengan salinan verbatim dari dokumen resmi JDIH sebelum dipakai belajar.",
+  "clauses": [
+    {
+      "id": "template-uu-pemilu:p-contoh-1",
+      "documentId": "template-uu-pemilu",
+      "articleLabel": "Pasal [X] ayat ([Y])",
+      "sectionTitle": "Contoh Kewenangan Pengawasan",
+      "verbatimText": "[SALIN BUNYI PASAL ASLI SECARA VERBATIM DARI PDF RESMI JDIH DI SINI]",
+      "steSummary": "[Ringkasan 1 kalimat gaya STE100 untuk pratinjau hasil pencarian lokal.]",
+      "keywords": ["pengawasan", "wewenang", "bawaslu", "contoh"],
+      "effectiveDate": "2017-08-16",
+      "status": "berlaku"
+    },
+    {
+      "id": "template-uu-pemilu:p-contoh-lama",
+      "documentId": "template-uu-pemilu",
+      "articleLabel": "Pasal [Z] (Contoh Pasal Diubah)",
+      "sectionTitle": "Contoh Mekanisme Versioning",
+      "verbatimText": "[CONTOH BUNYI PASAL LAMA SEBELUM PERUBAHAN]",
+      "steSummary": "Contoh entri pasal yang telah diubah untuk menguji pelacakan dampak otomatis.",
+      "keywords": ["revisi", "contoh"],
+      "effectiveDate": "2017-08-16",
+      "status": "diubah",
+      "supersededByClauseId": "template-uu-pemilu:p-contoh-1",
+      "changeSummary": "Ketentuan lama digantikan oleh Pasal [X] ayat ([Y]) sesuai perubahan regulasi terbaru."
+    }
+  ]
+}

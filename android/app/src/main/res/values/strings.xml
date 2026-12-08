@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kawal PKPP</string>
+    <string name="title_activity_main">Kawal PKPP</string>
+    <string name="package_name">id.bawaslu.kawalpkpp</string>
+    <string name="custom_url_scheme">id.bawaslu.kawalpkpp</string>
+</resources>

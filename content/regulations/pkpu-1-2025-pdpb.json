@@ -1,0 +1,866 @@
+{
+  "id": "pkpu-1-2025",
+  "shortTitle": "PKPU No. 1 Tahun 2025 (PDPB)",
+  "officialTitle": "Peraturan Komisi Pemilihan Umum Nomor 1 Tahun 2025 tentang Pemutakhiran Data Pemilih Berkelanjutan",
+  "layer": "pkpu",
+  "number": "1",
+  "year": 2025,
+  "effectiveDate": "2025-03-19",
+  "status": "diubah",
+  "sourceUrl": "https://peraturan.bpk.go.id/Details/316785/peraturan-kpu-no-1-tahun-2025",
+  "verificationStatus": "draft",
+  "notes": "Diubah sebagian oleh PKPU No. 1 Tahun 2026 (lihat pkpu-1-2026-perubahan-pdpb.json). Mencabut PKPU No. 6 Tahun 2021.",
+  "clauses": [
+    {
+      "id": "pkpu-1-2025:p1",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 1",
+      "sectionTitle": "BAB I: KETENTUAN UMUM",
+      "verbatimText": "Dalam Peraturan Komisi ini yang dimaksud dengan:\n1. Pemilihan Umum yang selanjutnya disebut Pemilu adalah sarana kedaulatan rakyat untuk memilih anggota Dewan Perwakilan Rakyat, anggota Dewan Perwakilan Daerah, Presiden dan Wakil Presiden, dan untuk memilih anggota Dewan Perwakilan Rakyat Daerah, yang dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil dalam Negara Kesatuan Republik Indonesia berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.\n2. Pemilihan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota yang selanjutnya disebut Pemilihan adalah pelaksanaan kedaulatan rakyat di wilayah provinsi dan kabupaten/kota untuk memilih Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota secara langsung dan demokratis.\n3. Komisi Pemilihan Umum yang selanjutnya disingkat KPU adalah lembaga penyelenggara Pemilu yang bersifat nasional, tetap, dan mandiri dalam melaksanakan Pemilu sebagaimana dimaksud dalam undang-undang yang mengatur mengenai penyelenggara Pemilu yang diberikan tugas dan wewenang dalam penyelenggaraan Pemilihan berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur mengenai Pemilihan.\n4. Komisi Pemilihan Umum Provinsi yang selanjutnya disebut KPU Provinsi adalah penyelenggara Pemilu di provinsi sebagaimana dimaksud dalam undang-undang yang mengatur mengenai penyelenggara Pemilu yang diberikan tugas dan wewenang dalam penyelenggaraan Pemilihan berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur tentang Pemilihan.\n5. Komisi Pemilihan Umum Kabupaten/Kota yang selanjutnya disebut KPU Kabupaten/Kota adalah penyelenggara Pemilu di kabupaten/kota sebagaimana dimaksud dalam undang-undang yang mengatur mengenai penyelenggara Pemilu yang diberikan tugas menyelenggarakan Pemilihan berdasarkan ketentuan yang diatur dalam undang-undang tentang Pemilihan.\n6. Badan Pengawas Pemilu yang selanjutnya disebut Bawaslu adalah lembaga penyelenggara Pemilu yang bertugas mengawasi penyelenggaraan Pemilu di seluruh wilayah Negara Kesatuan Republik Indonesia sebagaimana dimaksud dalam undang-undang yang mengatur mengenai penyelenggara Pemilu yang diberikan tugas dan wewenang dalam pengawasan penyelenggaraan Pemilihan berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur mengenai Pemilihan.\n7. Bawaslu Provinsi adalah lembaga penyelenggara Pemilu yang bertugas mengawasi penyelenggaraan Pemilu di wilayah provinsi sebagaimana dimaksud dalam undang-undang yang mengatur mengenai Pemilu yang diberikan tugas dan wewenang dalam pengawasan penyelenggaraan Pemilihan Gubernur dan Wakil Gubernur berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur mengenai Pemilihan, termasuk panitia pengawas Pemilihan Aceh.\n8. Bawaslu Kabupaten/Kota adalah lembaga penyelenggara Pemilu yang bertugas mengawasi penyelenggaraan Pemilu di wilayah kabupaten/kota sebagaimana dimaksud dalam undang-undang yang mengatur mengenai penyelenggara Pemilu yang diberikan tugas dan wewenang dalam pengawasan penyelenggaraan Pemilihan Bupati dan Wakil Bupati serta Walikota dan Wakil Walikota berdasarkan ketentuan yang diatur dalam undang-undang yang mengatur mengenai Pemilihan, termasuk panitia pengawas kabupaten/kota di Provinsi Aceh.\n9. Warga Negara Indonesia yang selanjutnya disingkat WNI adalah orang-orang bangsa Indonesia asli dan orang-orang bangsa lain yang disahkan dengan undang-undang sebagai warga negara.\n10. Pemilih adalah WNI yang pada saat pemuktahiran data pemilih berkelanjutan sudah berumur 17 (tujuh belas) tahun atau lebih, sudah kawin atau sudah pernah kawin.\n11. Data Pemilih adalah data perseorangan dan/atau data agregat penduduk yang terstruktur yang memenuhi persyaratan sebagai Pemilih.\n12. Daftar Pemilih Tetap yang selanjutnya disingkat DPT adalah daftar Pemilih sementara hasil perbaikan akhir yang telah diperbaiki oleh panitia pemungutan suara dan panitia Pemilihan luar negeri, direkapitulasi oleh panitia Pemilihan kecamatan, dan ditetapkan oleh KPU Kabupaten/Kota dan panitia Pemilihan luar negeri serta direkapitulasi di tingkat provinsi dan nasional.\n13. Pemutakhiran Data Pemilih Berkelanjutan yang selanjutnya disingkat PDPB adalah kegiatan untuk memperbaharui Data Pemilih berdasarkan DPT Pemilu atau Pemilihan terakhir dan telah disinkronisasikan dengan data kependudukan secara nasional termasuk luar negeri.\n14. Sistem Informasi Data Pemilih yang selanjutnya disebut Sidalih adalah sistem dan teknologi informasi untuk mendukung kerja penyelenggara Pemilu dan Pemilihan dalam menyusun, mengoordinasi, mengumumkan, dan memelihara Data Pemilih.\n15. Nomor Induk Kependudukan yang selanjutnya disingkat NIK adalah nomor identitas penduduk yang bersifat unik atau khas, tunggal, dan melekat pada seseorang yang terdaftar sebagai penduduk Indonesia.\n16. Kartu Tanda Penduduk Elektronik yang selanjutnya disebut KTP-el adalah kartu tanda penduduk yang dilengkapi cip yang merupakan identitas resmi penduduk sebagai bukti diri yang diterbitkan oleh dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil kabupaten/kota.\n17. Kartu Keluarga yang selanjutnya disingkat KK adalah kartu identitas keluarga yang memuat data tentang nama, susunan, dan hubungan dalam keluarga, serta identitas anggota keluarga.\n18. Identitas Kependudukan Digital yang selanjutnya disingkat IKD adalah informasi elektronik yang digunakan untuk merepresentasikan dokumen kependudukan dan data balikan dalam aplikasi digital melalui gawai yang menampilkan data pribadi sebagai identitas yang bersangkutan yang diterbitkan oleh dinas yang membidangi urusan di bidang administrasi kependudukan dan pencatatan sipil.",
+      "steSummary": "Dalam Peraturan Komisi ini yang dimaksud dengan: 1. Pemilihan Umum yang selanjutnya disebut Pemilu adalah sarana kedaulatan rakyat untuk memilih anggota Dewan Perwakilan...",
+      "keywords": [
+        "undang",
+        "pemilihan",
+        "pemilu",
+        "selanjutnya",
+        "data",
+        "penyelenggara",
+        "mengatur",
+        "mengenai"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p2",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 2",
+      "sectionTitle": "BAB I: KETENTUAN UMUM",
+      "verbatimText": "(1) Penyelenggaraan PDPB harus memenuhi prinsip:\na. komprehensif;\nb. inklusif;\nc. akurat;\nd. mutakhir;\ne. terbuka;\nf. responsif;\ng. partisipatif;\nh. akuntabel;\ni. pelindungan data pribadi; dan\nj. aksesibel.\n(2) Prinsip komprehensif sebagaimana dimaksud pada ayat\n(1) huruf a merupakan prinsip penyusunan daftar Pemilih secara lengkap dan luas yang meliputi semua WNI yang memenuhi syarat sebagai Pemilih yang berada di dalam negeri dan di luar negeri.\n(3) Prinsip inklusif sebagaimana dimaksud pada ayat (1) huruf b merupakan prinsip yang mengikutsertakan pihak-pihak terkait dalam membantu kegiatan penyelenggaraan PDPB.\n(4) Prinsip akurat sebagaimana dimaksud pada ayat (1) huruf c merupakan prinsip penyusunan daftar Pemilih yang mampu memuat informasi terkait Pemilih yang benar dan dapat dipertanggungjawabkan.\n(5) Prinsip mutakhir sebagaimana dimaksud pada ayat (1) huruf d merupakan prinsip penyusunan daftar Pemilih berdasarkan informasi terakhir dan terbaru mengenai Pemilih.\n(6) Prinsip terbuka sebagaimana dimaksud pada ayat (1) huruf e merupakan prinsip pemutakhiran data bagi semua Pemilih yang memenuhi syarat.\n(7) Prinsip responsif sebagaimana dimaksud pada ayat (1) huruf f merupakan prinsip yang membuka kesempatan pemberian tanggapan terhadap masukan dalam proses PDPB.\n(8) Prinsip partisipatif sebagaimana dimaksud pada ayat (1) huruf g merupakan prinsip yang membuka keterlibatan semua WNI dalam proses PDPB untuk mengusulkan Data Pemilih.\n(9) Prinsip akuntabel sebagaimana dimaksud pada ayat (1) huruf h merupakan prinsip yang memberikan kejelasan fungsi dan pertanggungjawaban dari proses dan hasil PDPB.\n(10) Prinsip pelindungan data pribadi sebagaimana dimaksud pada ayat (1) huruf i merupakan prinsip yang melindungi hak sipil warga terkait privasi atas data pribadinya.\n(11) Prinsip aksesibel sebagaimana dimaksud pada ayat (1) huruf j merupakan prinsip yang memberikan kemudahan dalam mengakses data hasil penyelenggaraan PDPB.",
+      "steSummary": "(1) Penyelenggaraan PDPB harus memenuhi prinsip: a. komprehensif;",
+      "keywords": [
+        "prinsip",
+        "merupakan",
+        "pemilih",
+        "data",
+        "pdpb",
+        "daftar",
+        "memenuhi",
+        "penyelenggaraan"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p3",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 3",
+      "sectionTitle": "BAB I: KETENTUAN UMUM",
+      "verbatimText": "PDPB bertujuan untuk:\na. memelihara dan memperbaharui DPT Pemilu dan/atau Pemilihan terakhir secara berkelanjutan untuk penyusunan DPT pada Pemilu dan/atau Pemilihan berikutnya dengan tetap menjamin kerahasiaan data; dan\nb. menyediakan data dan informasi Pemilih berskala nasional mengenai Data Pemilih secara komprehensif, akurat, dan mutakhir.",
+      "steSummary": "PDPB bertujuan untuk: a. memelihara dan memperbaharui DPT Pemilu dan/atau Pemilihan terakhir secara berkelanjutan untuk penyusunan DPT pada Pemilu dan/atau Pemilihan...",
+      "keywords": [
+        "data",
+        "pemilih",
+        "pemilihan",
+        "pemilu",
+        "akurat",
+        "berikutnya",
+        "berkelanjutan",
+        "berskala"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p4",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 4",
+      "sectionTitle": "BAB I: KETENTUAN UMUM",
+      "verbatimText": "(1) Sasaran PDPB merupakan WNI yang berdomisili di wilayah Negara Kesatuan Republik Indonesia dan/atau di luar negeri.\n(2) WNI sebagaimana dimaksud pada ayat (1) harus memenuhi persyaratan:\na. berusia genap 17 (tujuh belas) tahun atau lebih, sudah kawin atau sudah pernah kawin yang dibuktikan dengan KTP-el, KK, biodata penduduk, atau IKD;\nb. tidak sedang dicabut hak politiknya berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap; dan\nc. tidak sedang menjadi prajurit Tentara Nasional Indonesia atau anggota Kepolisian Negara Republik Indonesia.\n(3) WNI yang pindah ke luar dari domisilinya dilakukan pendataan pada tempat domisili terakhir sesuai dengan alamat pada KTP-el, KK, biodata penduduk, IKD, dan/atau paspor.",
+      "steSummary": "(1) Sasaran PDPB merupakan WNI yang berdomisili di wilayah Negara Kesatuan Republik Indonesia dan/atau di luar negeri.",
+      "keywords": [
+        "indonesia",
+        "biodata",
+        "kawin",
+        "luar",
+        "negara",
+        "penduduk",
+        "republik",
+        "sedang"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p5",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 5",
+      "sectionTitle": "BAB II: PENYELENGGARA PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "Penyelenggara PDPB meliputi:\na. KPU;\nb. KPU Provinsi; dan\nc. KPU Kabupaten/Kota.",
+      "steSummary": "Penyelenggara PDPB meliputi: a. KPU;",
+      "keywords": [
+        "kabupaten",
+        "kota",
+        "pdpb",
+        "penyelenggara",
+        "provinsi"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p6",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 6",
+      "sectionTitle": "BAB II: PENYELENGGARA PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) Dalam penyelenggaraan PDPB, KPU bertugas:\na. merencanakan dan menyusun program dan arah kebijakan PDPB;\nb. melakukan konsolidasi data yang berasal dari pemerintah sebagai bahan untuk PDPB;\nc. mengoordinasikan, menyelenggarakan, mengendalikan, dan memantau tahapan pelaksanaan PDPB;\nd. melakukan koordinasi dengan instansi lain dan antar satuan kerja KPU;\ne. melakukan rekapitulasi PDPB nasional; dan\nf. mengumumkan hasil rekapitulasi PDPB nasional.\n(2) Dalam penyelenggaraan PDPB, KPU berwenang:\na. menetapkan kebijakan mengenai PDPB; dan\nb. menyelenggarakan koordinasi PDPB tingkat nasional.\n(3) Dalam penyelenggaraan PDPB, KPU wajib:\na. melakukan pembinaan, supervisi, dan memberikan konsultasi;\nb. melakukan pemantauan, pengendalian, dan evaluasi pelaksanaan PDPB terhadap penyelenggaraan PDPB di KPU Provinsi dan/atau KPU Kabupaten/Kota;\nc. melakukan pengawasan terhadap pengolahan dan pengelolaan data pribadi;\nd. melindungi dan menjaga kerahasiaan data pribadi;\ne. mengelola, mengamankan, dan menyajikan Data Pemilih berskala nasional;\nf. menindaklanjuti laporan dan pengaduan masyarakat; dan\ng. menindaklanjuti hasil pengawasan Bawaslu atas PDPB sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "(1) Dalam penyelenggaraan PDPB, KPU bertugas: a. merencanakan dan menyusun program dan arah kebijakan PDPB;",
+      "keywords": [
+        "pdpb",
+        "data",
+        "nasional",
+        "penyelenggaraan",
+        "hasil",
+        "kebijakan",
+        "koordinasi",
+        "menindaklanjuti"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p7",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 7",
+      "sectionTitle": "BAB II: PENYELENGGARA PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) Dalam penyelenggaraan PDPB, KPU Provinsi bertugas:\na. menjabarkan program dan arah kebijakan PDPB;\nb. mengoordinasikan, menyelenggarakan, mengendalikan, dan memantau tahapan pelaksanaan PDPB yang dilaksanakan oleh KPU Kabupaten/Kota;\nc. melakukan koordinasi dengan instansi lain dan antar satuan kerja KPU di wilayah provinsi;\nd. melakukan rekapitulasi PDPB tingkat provinsi; dan\ne. mengumumkan hasil rekapitulasi PDPB provinsi.\n(2) Dalam penyelenggaraan PDPB, KPU Provinsi berwenang menyelenggarakan koordinasi PDPB tingkat provinsi.\n(3) Dalam penyelenggaraan PDPB, KPU Provinsi wajib:\na. melakukan pembinaan, supervisi, dan memberikan konsultasi;\nb. melakukan pemantauan, pengendalian, dan evaluasi pelaksanaan PDPB yang dilaksanakan oleh KPU Kabupaten/Kota di wilayah kerjanya;\nc. melakukan pengawasan terhadap pengolahan dan pengelolaan data pribadi;\nd. melindungi dan menjaga kerahasiaan data pribadi;\ne. mengelola, mengamankan, dan menyajikan Data Pemilih berskala provinsi;\nf. menyampaikan laporan PDPB tingkat provinsi kepada KPU;\ng. menindaklanjuti laporan dan pengaduan masyarakat; dan\nh. menindaklanjuti hasil pengawasan Bawaslu Provinsi atas PDPB sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "(1) Dalam penyelenggaraan PDPB, KPU Provinsi bertugas: a. menjabarkan program dan arah kebijakan PDPB;",
+      "keywords": [
+        "pdpb",
+        "provinsi",
+        "data",
+        "penyelenggaraan",
+        "tingkat",
+        "hasil",
+        "kabupaten",
+        "koordinasi"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p8",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 8",
+      "sectionTitle": "BAB II: PENYELENGGARA PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) Dalam penyelenggaraan PDPB, KPU Kabupaten/Kota bertugas:\na. menjabarkan program dan arah kebijakan PDPB;\nb. menyelenggarakan tahapan pelaksanaan PDPB;\nc. melakukan koordinasi dengan instansi lain di wilayah kabupaten/kota;\nd. melakukan rekapitulasi PDPB tingkat kabupaten/kota; dan\ne. mengumumkan hasil rekapitulasi PDPB kabupaten/kota.\n(2) Dalam penyelenggaraan PDPB, KPU Kabupaten/Kota berwenang menyelenggarakan koordinasi PDPB tingkat kabupaten/kota.\n(3) Dalam penyelenggaraan PDPB, KPU Kabupaten/Kota wajib:\na. melakukan pengawasan terhadap pengolahan dan pengelolaan data pribadi;\nb. melakukan evaluasi dan pengendalian terhadap penyelenggaraan PDPB di wilayah kerjanya;\nc. melindungi dan menjaga kerahasiaan data pribadi;\nd. mengelola, mengamankan, dan menyajikan Data Pemilih berskala kabupaten/kota;\ne. menyampaikan laporan PDPB tingkat kabupaten/kota kepada KPU Provinsi;\nf. menindaklanjuti laporan dan pengaduan masyarakat; dan\ng. menindaklanjuti hasil pengawasan Bawaslu Kabupaten/Kota atas PDPB.",
+      "steSummary": "(1) Dalam penyelenggaraan PDPB, KPU Kabupaten/Kota bertugas: a. menjabarkan program dan arah kebijakan PDPB;",
+      "keywords": [
+        "pdpb",
+        "kabupaten",
+        "kota",
+        "penyelenggaraan",
+        "data",
+        "tingkat",
+        "hasil",
+        "koordinasi"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p9",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 9",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) Penyelenggaraan PDPB dilakukan secara berjenjang.\n(2) Penyelenggaraan PDPB sebagaimana dimaksud pada ayat\n(1) dilaksanakan oleh:\na. KPU Kabupaten/Kota paling sedikit setiap 3 (tiga) bulan sekali;\nb. KPU Provinsi paling sedikit setiap 6 (enam) bulan sekali; dan\nc. KPU paling sedikit setiap 6 (enam) bulan sekali.\n(3) Penyelenggaraan PDPB sebagaimana dimaksud pada ayat\n(1) tidak dilaksanakan pada saat:\na. menyelenggarakan tahapan Pemilu atau Pemilihan; atau\nb. melaksanakan tahapan Pemilu ulang atau Pemilihan ulang berdasarkan putusan lembaga peradilan yang berkekuatan hukum tetap dan sesuai dengan ketentuan peraturan perundang-undangan.\n(4) Penyelenggaraan PDPB sebagaimana dimaksud pada ayat\n(2) dilakukan dengan cara menyediakan, memutakhirkan, dan mengelola Data Pemilih secara berkesinambungan dengan memperhatikan data kependudukan sesuai ketentuan peraturan perundang-undangan.\n(5) Penyelenggaraan PDPB sebagaimana dimaksud pada ayat\n(2) meliputi kegiatan:\na. penyediaan Data Pemilih;\nb. penyelenggaraan PDPB dalam negeri;\nc. penyelenggaraan PDPB luar negeri; dan\nd. penyelenggaraan PDPB tingkat nasional.",
+      "steSummary": "(1) Penyelenggaraan PDPB dilakukan secara berjenjang.",
+      "keywords": [
+        "pdpb",
+        "penyelenggaraan",
+        "bulan",
+        "data",
+        "sedikit",
+        "sekali",
+        "enam",
+        "negeri"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p10",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 10",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU menyediakan Data Pemilih sebagai bahan PDPB di dalam negeri.\n(2) Data Pemilih sebagaimana dimaksud pada ayat (1) diperoleh dari:\na. DPT Pemilu atau Pemilihan terakhir;\nb. data kependudukan yang dikonsolidasikan setiap 6 (enam) bulan sekali oleh kementerian yang menyelenggarakan urusan di bidang pemerintahan dalam negeri;\nc. data yang bersumber dari instansi atau lembaga terkait; dan\nd. laporan dari masyarakat.",
+      "steSummary": "(1) KPU menyediakan Data Pemilih sebagai bahan PDPB di dalam negeri.",
+      "keywords": [
+        "data",
+        "negeri",
+        "pemilih",
+        "bahan",
+        "bersumber",
+        "bidang",
+        "bulan",
+        "dikonsolidasikan"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p11",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 11",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU melakukan sinkronisasi Data Pemilih dengan menggunakan sumber data sebagaimana dimaksud dalam\nPasal 10 ayat (2).\n(2) Data Pemilih hasil sinkronisasi sebagaimana dimaksud pada ayat (1) disusun berdasarkan desa/kelurahan atau nama lain dan memuat informasi elemen data paling sedikit:\na. NIK;\nb. nomor KK;\nc. nama lengkap;\nd. tempat lahir;\ne. tanggal lahir;\nf. jenis kelamin;\ng. status perkawinan;\nh. alamat;\ni. rukun tetangga;\nj. rukun warga;\nk. ragam disabilitas; dan\nl. keterangan.\n(3) Data Pemilih hasil sinkronisasi sebagaimana dimaksud pada ayat (2) disusun dalam formulir Model A-Daftar Pemilih-PDPB dan disampaikan kepada KPU Kabupaten/Kota melalui KPU Provinsi sebagai bahan dalam penyelenggaraan PDPB dalam negeri.\n(4) Ketentuan mengenai formulir Model A-Daftar Pemilih-PDPB sebagaimana dimaksud pada ayat (3) tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.",
+      "steSummary": "(1) KPU melakukan sinkronisasi Data Pemilih dengan menggunakan sumber data sebagaimana dimaksud dalam Pasal 10 ayat (2).",
+      "keywords": [
+        "data",
+        "pemilih",
+        "pdpb",
+        "sinkronisasi",
+        "daftar",
+        "disusun",
+        "formulir",
+        "hasil"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p12",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 12",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU menyediakan Data Pemilih sebagai bahan PDPB di luar negeri.\n(2) Data Pemilih sebagaimana dimaksud pada ayat (1) diperoleh dari:\na. DPT Pemilu atau Pemilihan terakhir;\nb. kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri;\nc. kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan;\nd. kementerian/lembaga pemerintah nonkementerian yang menyelenggarakan urusan/tugas pemerintahan di bidang pelindungan pekerja migran di Indonesia; dan/atau\ne. kementerian atau lembaga lain yang terkait.",
+      "steSummary": "(1) KPU menyediakan Data Pemilih sebagai bahan PDPB di luar negeri.",
+      "keywords": [
+        "kementerian",
+        "bidang",
+        "menyelenggarakan",
+        "pemerintahan",
+        "urusan",
+        "data",
+        "lembaga",
+        "luar"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p13",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 13",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU melakukan sinkronisasi Data Pemilih luar negeri dengan menggunakan sumber data sebagaimana dimaksud dalam Pasal 12 ayat (2).\n(2) Data Pemilih luar negeri hasil sinkronisasi sebagaimana dimaksud pada ayat (1) paling sedikit memuat:\na. NIK/Nomor Identitas Tunggal, atau nomor paspor, dan/atau nomor KK;\nb. nama lengkap;\nc. tempat lahir;\nd. tanggal lahir;\ne. jenis kelamin;\nf. status perkawinan;\ng. surat elektronik;\nh. nomor telepon;\ni. alamat di luar negeri;\nj. ragam disabilitas; dan\nk. keterangan.\n(3) Data Pemilih luar negeri hasil sinkronisasi sebagaimana dimaksud pada ayat (2) disusun dalam formulir Model A-Daftar Pemilih LN-PDPB dan digunakan sebagai bahan penyelenggaraan PDPB luar negeri.\n(4) Ketentuan mengenai formulir Model A-Daftar Pemilih LN-PDPB sebagaimana dimaksud pada ayat (3) tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.",
+      "steSummary": "(1) KPU melakukan sinkronisasi Data Pemilih luar negeri dengan menggunakan sumber data sebagaimana dimaksud dalam Pasal 12 ayat (2).",
+      "keywords": [
+        "luar",
+        "negeri",
+        "pemilih",
+        "data",
+        "pdpb",
+        "sinkronisasi",
+        "daftar",
+        "formulir"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p14",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 14",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "KPU Kabupaten/Kota dalam menyelenggarakan PDPB melakukan kegiatan sebagai berikut:\na. pengolahan data:\nb. koordinasi;\nc. pemutakhiran; dan\nd. rekapitulasi.",
+      "steSummary": "KPU Kabupaten/Kota dalam menyelenggarakan PDPB melakukan kegiatan sebagai berikut: a. pengolahan data: b. koordinasi;",
+      "keywords": [
+        "berikut",
+        "data",
+        "kabupaten",
+        "kegiatan",
+        "koordinasi",
+        "kota",
+        "menyelenggarakan",
+        "pdpb"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p15",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 15",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Kabupaten/Kota dalam melakukan pengolahan data sebagaimana dimaksud dalam Pasal 14 huruf a menggunakan data hasil sinkronisasi sebagaimana dimaksud dalam Pasal 11 ayat (3).\n(2) Pengolahan data sebagaimana dimaksud pada ayat (1) dilakukan melalui kegiatan sebagai berikut:\na. pengecekan data; dan\nb. pemetaan data.\n(3) Pengecekan data sebagaimana dimaksud pada ayat (2) huruf a dilakukan dengan cara memastikan kelengkapan informasi elemen data sebagaimana dimaksud dalam\nPasal 11 ayat (2).\n(4) Pemetaan data sebagaimana dimaksud pada ayat (2) huruf b dilakukan dengan cara memetakan Pemilih baru, Pemilih tidak memenuhi syarat, dan Pemilih pindahan.",
+      "steSummary": "(1) KPU Kabupaten/Kota dalam melakukan pengolahan data sebagaimana dimaksud dalam Pasal 14 huruf a menggunakan data hasil sinkronisasi sebagaimana dimaksud dalam Pasal 11 ayat (3).",
+      "keywords": [
+        "data",
+        "pemilih",
+        "cara",
+        "pemetaan",
+        "pengecekan",
+        "pengolahan",
+        "baru",
+        "berikut"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p16",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 16",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Kabupaten/Kota melakukan kegiatan koordinasi sebagaimana dimaksud dalam Pasal 14 huruf b sebagai upaya untuk mendapatkan masukan mengenai Data Pemilih.\n(2) Koordinasi sebagaimana dimaksud pada ayat (1) dapat dilakukan kepada;\na. Bawaslu Kabupaten/Kota;\nb. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil kabupaten/kota;\nc. lembaga pemasyarakatan dan/atau rumah tahanan negara;\nd. Tentara Nasional Indonesia;\ne. Kepolisian Negara Republik Indonesia;\nf. pemerintahan tingkat kecamatan atau nama lain;\ng. pemerintahan tingkat desa/kelurahan atau nama lain;\nh. rukun tetangga/rukun warga atau sebutan lain; dan/atau\ni. instansi terkait lainnya.\n(3) Koordinasi sebagaimana dimaksud pada ayat (1) dilakukan paling sedikit setiap 3 (tiga) bulan sekali.",
+      "steSummary": "(1) KPU Kabupaten/Kota melakukan kegiatan koordinasi sebagaimana dimaksud dalam Pasal 14 huruf b sebagai upaya untuk mendapatkan masukan mengenai Data Pemilih.",
+      "keywords": [
+        "kabupaten",
+        "koordinasi",
+        "kota",
+        "indonesia",
+        "nama",
+        "negara",
+        "pemerintahan",
+        "rukun"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p17",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 17",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Kabupaten/Kota dalam melakukan pemutakhiran sebagaimana dimaksud dalam Pasal 14 huruf c melaksanakan kegiatan sebagai berikut:\na. menyandingkan data yang berasal dari:\n1. data sebagaimana dimaksud dalam Pasal 11 ayat (3);\n2. data dari hasil koordinasi sebagaimana dimaksud dalam Pasal 16 ayat (1); dan\n3. laporan dari masyarakat.\nb. membagi atau memisahkan data sebagaimana dimaksudkan pada huruf a ke dalam data per kecamatan, desa/kelurahan atau nama lain;\nc. mengelompokkan Pemilih yang berada di lokasi khusus pada rumah tahanan, lembaga pemasyarakatan, dan/atau panti sosial sampai pemungutan suara Pemilu atau Pemilihan berikutnya;\nd. menandai Pemilih yang tidak memenuhi syarat; dan/atau\ne. menambahkan Pemilih baru.\n(2) Data Pemilih yang tidak memenuhi syarat sebagaimana dimaksud pada ayat (1) huruf d, meliputi Pemilih dengan kriteria:\na. meninggal dunia;\nb. Pemilih ganda;\nc. belum genap berumur 17 (tujuh belas) tahun dan belum kawin/menikah pada saat dilakukan PDPB;\nd. Pemilih pindah domisili;\ne. Pemilih menjadi prajurit Tentara Nasional Indonesia;\nf. Pemilih menjadi anggota Kepolisian Negara Republik Indonesia;\ng. warga negara asing; dan\nh. Pemilih yang telah dicabut hak politiknya oleh pengadilan yang telah berkekuatan hukum tetap.\n(3) Pemilih baru sebagaimana dimaksud pada ayat (1) huruf e meliputi:\na. Pemilih yang genap berumur 17 (tujuh belas) tahun pada saat dilakukan PDPB, sudah kawin atau sudah pernah kawin;\nb. Pemilih yang telah berubah status dari prajurit Tentara Nasional Indonesia atau anggota Kepolisian Negara Republik Indonesia menjadi sipil;\nc. mantan terpidana yang telah selesai menjalani pidana tambahan pencabutan hak politik; dan\nd. Pemilih pindah masuk.\n(4) Pemilih sebagaimana dimaksud pada ayat (2) dan ayat (3) dibuktikan dengan dokumen administrasi kependudukan atau dokumen pendukung lain yang sah.",
+      "steSummary": "(1) KPU Kabupaten/Kota dalam melakukan pemutakhiran sebagaimana dimaksud dalam Pasal 14 huruf c melaksanakan kegiatan sebagai berikut: a. menyandingkan data yang berasal...",
+      "keywords": [
+        "pemilih",
+        "data",
+        "indonesia",
+        "kawin",
+        "menjadi",
+        "negara",
+        "anggota",
+        "baru"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p18",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 18",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Kabupaten/Kota menyusun Daftar Pemilih hasil PDPB berdasarkan hasil pemutakhiran sebagaimana dimaksud dalam Pasal 17.\n(2) Daftar Pemilih hasil PDPB sebagaimana dimaksud pada ayat (1) dibuat dalam bentuk salinan digital untuk:\na. Pemilih baru;\nb. Pemilih tidak memenuhi syarat; dan\nc. Pemilih yang elemen datanya diperbaiki.\n(3) Daftar Pemilih hasil PDPB sebagaimana dimaksud pada ayat (2) disusun menggunakan formulir Model A-Daftar Perubahan Pemilih-PDPB.\n(4) Formulir Model A-Daftar Pemilih-PDPB sebagaimana dimaksud dalam Pasal 11 ayat (3) dimutakhirkan berdasarkan formulir A-Daftar Perubahan Pemilih-PDPB sebagaimana dimaksud pada ayat (3).\n(5) KPU Kabupaten/Kota menuangkan hasil pemutakhiran sebagaimana dimaksud pada ayat (4) ke dalam formulir Model A-Daftar Pemilih Berkelanjutan-PDPB.\n(6) Formulir Model A-Daftar Perubahan Pemilih-PDPB sebagaimana dimaksud pada ayat (3) dan formulir Model A-Daftar Pemilih-PDPB sebagaimana dimaksud pada ayat\n(4) digunakan sebagai bahan rekapitulasi PDPB tingkat kabupaten/kota.\n(7) Ketentuan mengenai formulir Model A-Daftar Perubahan Pemilih-PDPB sebagaimana dimaksud pada ayat (3) tercantum dalam Lampiran III yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.\n(8) Ketentuan mengenai formulir Model A-Daftar Pemilih Berkelanjutan-PDPB sebagaimana dimaksud pada ayat (5) tercantum dalam Lampiran IV yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.",
+      "steSummary": "(1) KPU Kabupaten/Kota menyusun Daftar Pemilih hasil PDPB berdasarkan hasil pemutakhiran sebagaimana dimaksud dalam Pasal 17.",
+      "keywords": [
+        "pemilih",
+        "pdpb",
+        "daftar",
+        "formulir",
+        "model",
+        "hasil",
+        "perubahan",
+        "kabupaten"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p19",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 19",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Kabupaten/Kota melakukan rekapitulasi sebagaimana dimaksud dalam Pasal 14 huruf d dengan menggunakan formulir sebagaimana dimaksud dalam\nPasal 18 ayat (6) dan menuangkan ke dalam formulir Model A-Rekap Kabko-PDPB dan formulir Model A-Rekap Perubahan Pemilih Kabko-PDPB.\n(2) Rekapitulasi PDPB sebagaimana dimaksud pada ayat (1) dilakukan dalam rapat pleno terbuka paling singkat setiap 3 (tiga) bulan sekali.\n(3) Rapat pleno terbuka sebagaimana dimaksud pada ayat (2) dapat mengundang:\na. Bawaslu Kabupaten/Kota;\nb. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil kabupaten/kota; dan/atau\nc. instansi terkait lainnya.\n(4) Rapat pleno terbuka sebagaimana dimaksud pada ayat (2) dapat dilakukan melalui:\na. pertemuan secara langsung atau tatap muka; dan/atau\nb. pertemuan melalui media dalam jaringan.\n(5) Pihak-pihak yang menghadiri rapat pleno terbuka sebagaimana dimaksud pada ayat (3) dapat memberikan masukan dan tanggapan jika terdapat kekeliruan terhadap proses dan hasil rekapitulasi PDPB disertai dengan bukti dokumen autentik.\n(6) KPU Kabupaten/Kota menindaklanjuti masukan dan tanggapan sebagaimana dimaksud pada ayat (5) jika dokumen yang ditunjukan terbukti benar.\n(7) Tindak lanjut sebagaimana dimaksud pada ayat (6) dituangkan ke dalam formulir Model A-Daftar Perubahan Pemilih-PDPB.\n(8) Hasil rapat pleno terbuka sebagaimana dimaksud pada ayat (2) dituangkan ke dalam Berita Acara Rekapitulasi tingkat kabupaten/kota yang ditandatangani oleh Ketua dan Anggota KPU Kabupaten/Kota.\n(9) Ketentuan mengenai formulir Model A-Rekap Kabko-PDPB sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran V yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.\n(10) Ketentuan mengenai formulir Model A-Rekap Perubahan Kabko-PDPB sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran VI yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.\n(11) Ketentuan mengenai format Berita Acara Rekapitulasi tingkat kabupaten/kota sebagaimana dimaksud pada ayat\n(8) tercantum dalam Lampiran VII yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.",
+      "steSummary": "(1) KPU Kabupaten/Kota melakukan rekapitulasi sebagaimana dimaksud dalam Pasal 14 huruf d dengan menggunakan formulir sebagaimana dimaksud dalam Pasal 18 ayat (6) dan...",
+      "keywords": [
+        "kabupaten",
+        "kota",
+        "pdpb",
+        "formulir",
+        "model",
+        "pleno",
+        "rapat",
+        "rekapitulasi"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p20",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 20",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Kabupaten/Kota menetapkan hasil rekapitulasi PDPB tingkat kabupaten/kota dengan Keputusan KPU Kabupaten/Kota.\n(2) Keputusan KPU Kabupaten/Kota sebagaimana dimaksud pada ayat (1) diunggah ke dalam laman jaringan dokumentasi dan informasi hukum KPU Kabupaten/Kota.\n(3) Salinan Keputusan KPU Kabupaten/Kota sebagaimana dimaksud pada ayat (1) disampaikan kepada KPU Provinsi disertai formulir Model A-Rekap Kabko-PDPB dan formulir Model A-Rekap Perubahan Kabko-PDPB.\n(4) Selain disampaikan kepada KPU Provinsi, salinan Keputusan KPU Kabupaten/Kota sebagaimana dimaksud pada ayat (1) disampaikan kepada KPU melalui KPU Provinsi.\n(5) KPU Kabupaten/Kota menyampaikan berita acara pleno rekapitulasi dan Model A-Rekap Kabko-PDPB kepada:\na. Bawaslu Kabupaten/Kota;\nb. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil kabupaten/kota; dan/atau\nc. instansi terkait lainnya.",
+      "steSummary": "(1) KPU Kabupaten/Kota menetapkan hasil rekapitulasi PDPB tingkat kabupaten/kota dengan Keputusan KPU Kabupaten/Kota.",
+      "keywords": [
+        "kabupaten",
+        "kota",
+        "kepada",
+        "keputusan",
+        "pdpb",
+        "disampaikan",
+        "kabko",
+        "model"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p21",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 21",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Kabupaten/Kota mengumumkan hasil rekapitulasi PDPB sebagaimana dimaksud dalam Pasal 20 melalui:\na. laman KPU Kabupaten/Kota;\nb. media sosial resmi KPU Kabupaten/Kota; atau\nc. aplikasi berbasis teknologi informasi.\n(2) Pengumuman sebagaimana dimaksud pada ayat (1) dilaksanakan untuk mendapatkan masukan dan tanggapan dari masyarakat.\n(3) Masukan dan tanggapan masyarakat sebagaimana dimaksud pada ayat (2) dituangkan menggunakan formulir Model A-Tanggapan Masyarakat-PDPB.\n(4) Masukan dan tanggapan masyarakat sebagaimana dimaksud pada ayat (2) dilakukan dengan cara:\na. mendatangi langsung ke kantor KPU, KPU Provinsi, dan KPU Kabupaten/Kota; dan/atau\nb. melalui surat elektronik.\n(5) Ketentuan mengenai formulir Model A-Tanggapan Masyarakat-PDPB sebagaimana dimaksud pada ayat (3) tercantum dalam Lampiran VIII yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.",
+      "steSummary": "(1) KPU Kabupaten/Kota mengumumkan hasil rekapitulasi PDPB sebagaimana dimaksud dalam Pasal 20 melalui: a. laman KPU Kabupaten/Kota;",
+      "keywords": [
+        "masyarakat",
+        "tanggapan",
+        "kabupaten",
+        "kota",
+        "masukan",
+        "pdpb",
+        "formulir",
+        "melalui"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p22",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 22",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "KPU Provinsi dalam menyelenggarakan PDPB melakukan kegiatan sebagai berikut:\na. koordinasi;\nb. pencermatan; dan\nc. rekapitulasi.",
+      "steSummary": "KPU Provinsi dalam menyelenggarakan PDPB melakukan kegiatan sebagai berikut: a. koordinasi;",
+      "keywords": [
+        "berikut",
+        "kegiatan",
+        "koordinasi",
+        "menyelenggarakan",
+        "pdpb",
+        "pencermatan",
+        "provinsi",
+        "rekapitulasi"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p23",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 23",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Provinsi melakukan kegiatan koordinasi sebagaimana dimaksud dalam Pasal 22 huruf a sebagai upaya untuk mendapatkan masukan mengenai Data Pemilih.\n(2) Koordinasi sebagaimana dimaksud pada ayat (1) dapat dilakukan kepada:\na. Bawaslu Provinsi;\nb. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil provinsi;\nc. instansi vertikal pada kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan;\nd. Tentara Nasional Indonesia;\ne. Kepolisian Negara Republik Indonesia; dan/atau\nf. instansi terkait lainnya.\n(3) Koordinasi sebagaimana dimaksud pada ayat (1) dilakukan paling sedikit setiap 6 (enam) bulan sekali.",
+      "steSummary": "(1) KPU Provinsi melakukan kegiatan koordinasi sebagaimana dimaksud dalam Pasal 22 huruf a sebagai upaya untuk mendapatkan masukan mengenai Data Pemilih.",
+      "keywords": [
+        "koordinasi",
+        "provinsi",
+        "bidang",
+        "indonesia",
+        "instansi",
+        "menyelenggarakan",
+        "urusan",
+        "bawaslu"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p24",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 24",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "KPU Provinsi melakukan pencermatan sebagaimana dimaksud dalam Pasal 22 huruf b berdasarkan masukan pihak-pihak sebagaimana dimaksud dalam Pasal 23.",
+      "steSummary": "KPU Provinsi melakukan pencermatan sebagaimana dimaksud dalam Pasal 22 huruf b berdasarkan masukan pihak-pihak sebagaimana dimaksud dalam Pasal 23.",
+      "keywords": [
+        "pihak",
+        "berdasarkan",
+        "masukan",
+        "pencermatan",
+        "provinsi"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p25",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 25",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Provinsi melakukan rekapitulasi sebagaimana dimaksud dalam Pasal 22 huruf c dengan menggunakan formulir Model A-Rekap Kabko-PDPB dan formulir Model A-Rekap Perubahan Kabko-PDPB sebagaimana dimaksud dalam Pasal 20 ayat (3).\n(2) Rekapitulasi sebagaimana dimaksud pada ayat (1) dituangkan ke dalam formulir Model A-Rekap Provinsi-PDPB dan formulir Model A-Rekap Perubahan Provinsi-PDPB.\n(3) Rekapitulasi PDPB sebagaimana dimaksud pada ayat (1) dilakukan dalam rapat pleno terbuka paling singkat setiap 6 (enam) bulan sekali.\n(4) Rapat pleno terbuka sebagaimana dimaksud pada ayat (3) dapat mengundang:\na. KPU Kabupaten/Kota;\nb. Bawaslu Provinsi;\nc. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil provinsi; dan/atau\nd. instansi terkait lainnya.\n(5) Rapat pleno terbuka sebagaimana dimaksud pada ayat (3) dapat dilakukan melalui:\na. pertemuan secara langsung atau tatap muka; dan/atau\nb. pertemuan melalui media dalam jaringan.\n(6) Pihak-pihak yang menghadiri rapat pleno terbuka sebagaimana dimaksud pada ayat (4) dapat memberikan masukan dan tanggapan jika terdapat kekeliruan terhadap proses dan hasil rekapitulasi PDPB disertai dengan bukti dokumen autentik.\n(7) KPU Provinsi menindaklanjuti masukan dan tanggapan sebagaimana dimaksud pada ayat (6) jika dokumen yang ditunjukan terbukti benar.\n(8) Tindak lanjut sebagaimana dimaksud pada ayat (7) dituangkan ke dalam formulir Model A-Daftar Perubahan Pemilih-PDPB.\n(9) Hasil rapat pleno terbuka sebagaimana dimaksud pada ayat (3) dituangkan ke dalam Berita Acara Rekapitulasi tingkat provinsi yang ditandatangani oleh Ketua dan Anggota KPU Provinsi.\n(10) Ketentuan mengenai formulir Model A-Rekap Provinsi-PDPB sebagaimana dimaksud pada ayat (2) tercantum dalam Lampiran IX yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.\n(11) Ketentuan mengenai formulir Model A-Rekap Perubahan Provinsi-PDPB sebagaimana dimaksud pada ayat (2) tercantum dalam Lampiran X yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.\n(12) Ketentuan mengenai format Berita Acara Rekapitulasi tingkat provinsi sebagaimana dimaksud pada ayat (9) tercantum dalam Lampiran XI yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.",
+      "steSummary": "(1) KPU Provinsi melakukan rekapitulasi sebagaimana dimaksud dalam Pasal 22 huruf c dengan menggunakan formulir Model A-Rekap Kabko-PDPB dan formulir Model A-Rekap Perubahan...",
+      "keywords": [
+        "provinsi",
+        "pdpb",
+        "formulir",
+        "model",
+        "rekap",
+        "rekapitulasi",
+        "pleno",
+        "rapat"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p26",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 26",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Provinsi menetapkan hasil rekapitulasi PDPB tingkat provinsi dengan Keputusan KPU Provinsi.\n(2) Keputusan KPU Provinsi sebagaimana dimaksud pada ayat (1) diunggah ke dalam laman jaringan dokumentasi dan informasi hukum KPU Provinsi.\n(3) Salinan Keputusan KPU Provinsi sebagaimana dimaksud pada ayat (1) disampaikan kepada KPU disertai formulir Model A-Rekap Provinsi-PDPB dan formulir Model A-Rekap Perubahan Provinsi-PDPB yang digunakan untuk rekapitulasi PDPB tingkat nasional.\n(4) KPU Provinsi menyampaikan berita acara pleno rekapitulasi dan Model A-Rekap Provinsi-PDPB kepada:\na. Bawaslu Provinsi\nb. dinas yang menyelenggarakan urusan di bidang kependudukan dan pencatatan sipil provinsi; dan/atau\nc. instansi terkait lainnya.",
+      "steSummary": "(1) KPU Provinsi menetapkan hasil rekapitulasi PDPB tingkat provinsi dengan Keputusan KPU Provinsi.",
+      "keywords": [
+        "provinsi",
+        "pdpb",
+        "keputusan",
+        "model",
+        "rekap",
+        "rekapitulasi",
+        "formulir",
+        "kepada"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p27",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 27",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU Provinsi mengumumkan hasil rekapitulasi PDPB tingkat provinsi sebagaimana dimaksud dalam Pasal 26 melalui:\na. laman KPU Provinsi;\nb. media sosial resmi KPU Provinsi; atau\nc. aplikasi berbasis teknologi informasi.\n(2) Pengumuman sebagaimana dimaksud pada ayat (1) dilaksanakan untuk mendapatkan masukan dan tanggapan dari masyarakat.\n(3) Masukan dan tanggapan masyarakat sebagaimana dimaksud pada ayat (2) dituangkan menggunakan formulir Model A-Tanggapan Masyarakat-PDPB.\n(4) Masukan dan tanggapan masyarakat sebagaimana dimaksud pada ayat (2) dilakukan dengan cara:\na. mendatangi langsung ke kantor KPU, KPU Provinsi, dan KPU Kabupaten/Kota; dan/atau\nb. melalui surat elektronik.",
+      "steSummary": "(1) KPU Provinsi mengumumkan hasil rekapitulasi PDPB tingkat provinsi sebagaimana dimaksud dalam Pasal 26 melalui: a. laman KPU Provinsi;",
+      "keywords": [
+        "provinsi",
+        "masyarakat",
+        "tanggapan",
+        "masukan",
+        "melalui",
+        "pdpb",
+        "aplikasi",
+        "berbasis"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p28",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 28",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "KPU dalam menyelenggarakan PDPB luar negeri melakukan kegiatan sebagai berikut:\na. koordinasi;\nb. pemutakhiran; dan\nc. rekapitulasi.",
+      "steSummary": "KPU dalam menyelenggarakan PDPB luar negeri melakukan kegiatan sebagai berikut: a. koordinasi;",
+      "keywords": [
+        "berikut",
+        "kegiatan",
+        "koordinasi",
+        "luar",
+        "menyelenggarakan",
+        "negeri",
+        "pdpb",
+        "pemutakhiran"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p29",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 29",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU melakukan kegiatan koordinasi sebagaimana dimaksud dalam Pasal 28 huruf a sebagai upaya untuk mendapatkan masukan mengenai Data Pemilih.\n(2) Koordinasi sebagaimana dimaksud pada ayat (1) dapat dilakukan kepada:\na. kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri;\nb. kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan;\nc. kementerian/lembaga pemerintah nonkementerian yang menyelenggarakan urusan/tugas pemerintahan di bidang pelindungan pekerja migran di Indonesia.\nd. kementerian atau lembaga lain yang terkait.\n(3) Koordinasi sebagaimana dimaksud pada ayat (1) dilakukan paling sedikit setiap 6 (enam) bulan sekali.",
+      "steSummary": "(1) KPU melakukan kegiatan koordinasi sebagaimana dimaksud dalam Pasal 28 huruf a sebagai upaya untuk mendapatkan masukan mengenai Data Pemilih.",
+      "keywords": [
+        "kementerian",
+        "bidang",
+        "koordinasi",
+        "menyelenggarakan",
+        "pemerintahan",
+        "urusan",
+        "lembaga",
+        "bulan"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p30",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 30",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU dalam melakukan pemutakhiran sebagaimana dimaksud dalam Pasal 28 huruf b melaksanakan kegiatan sebagai berikut:\na. menyandingkan data yang berasal dari:\n1. data sebagaimana dimaksud dalam Pasal 13 ayat (3);\n2. data dari hasil koordinasi sebagaimana dimaksud dalam Pasal 29; dan\n3. laporan dari masyarakat.\nb. membagi atau memisahkan data sebagaimana dimaksud dalam huruf a ke dalam data per wilayah negara dan wilayah kerja perwakilan negara Republik Indonesia;\nc. menandai Pemilih yang tidak memenuhi syarat; dan/atau\nd. menambahkan Pemilih baru.\n(2) Ketentuan mengenai Data Pemilih yang tidak memenuhi syarat sebagaimana dimaksud dalam Pasal 17 ayat (2) berlaku mutatis mutandis terhadap Data Pemilih luar negeri.\n(3) Ketentuan mengenai Pemilih baru sebagaimana dimaksud dalam Pasal 17 ayat (3) berlaku mutatis mutandis terhadap Pemilih baru luar negeri.\n(4) Pemilih sebagaimana dimaksud pada ayat (2) dan ayat (3) dibuktikan dengan dokumen administrasi kependudukan dan/atau dokumen pendukung lain yang sah serta dikeluarkan oleh instansi yang berwenang.",
+      "steSummary": "(1) KPU dalam melakukan pemutakhiran sebagaimana dimaksud dalam Pasal 28 huruf b melaksanakan kegiatan sebagai berikut: a. menyandingkan data yang berasal dari: 1. data...",
+      "keywords": [
+        "data",
+        "pemilih",
+        "baru",
+        "berlaku",
+        "dokumen",
+        "luar",
+        "memenuhi",
+        "mengenai"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p31",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 31",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU menyusun Daftar Pemilih hasil PDPB luar negeri berdasarkan hasil pemutakhiran sebagaimana dimaksud dalam Pasal 30.\n(2) Daftar Pemilih hasil PDPB luar negeri sebagaimana dimaksud pada ayat (1) meliputi:\na. Pemilih baru;\nb. Pemilih tidak memenuhi syarat; dan\nc. Pemilih yang elemen datanya diperbaiki.\n(3) Daftar Pemilih hasil PDPB luar negeri sebagaimana dimaksud pada ayat (2) disusun menggunakan formulir Model A-Daftar Perubahan Pemilih LN-PDPB.\n(4) Formulir Model A-Daftar Pemilih LN-PDPB sebagaimana dimaksud dalam Pasal 13 ayat (3) dimutakhirkan berdasarkan formulir A-Daftar Perubahan Pemilih LN-PDPB sebagaimana dimaksud pada ayat (3).\n(5) KPU menuangkan hasil pemutakhiran sebagaimana dimaksud pada ayat (4) ke dalam formulir Model A-Daftar Pemilih Berkelanjutan LN-PDPB.\n(6) Formulir Model A-Daftar Perubahan Pemilih LN-PDPB sebagaimana dimaksud pada ayat (3) dan formulir Model A-Daftar Pemilih LN-PDPB sebagaimana dimaksud pada ayat (4) digunakan sebagai bahan rekapitulasi PDPB luar negeri.\n(7) Ketentuan mengenai formulir Model A-Daftar Perubahan Pemilih LN-PDPB sebagaimana dimaksud pada ayat (3) tercantum dalam Lampiran XII yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.\n(8) Ketentuan mengenai formulir Model A-Daftar Pemilih Berkelanjutan LN-PDPB sebagaimana dimaksud pada ayat\n(5) tercantum dalam Lampiran XIII yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.",
+      "steSummary": "(1) KPU menyusun Daftar Pemilih hasil PDPB luar negeri berdasarkan hasil pemutakhiran sebagaimana dimaksud dalam Pasal 30.",
+      "keywords": [
+        "pemilih",
+        "pdpb",
+        "daftar",
+        "formulir",
+        "model",
+        "hasil",
+        "luar",
+        "negeri"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p32",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 32",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU melakukan rekapitulasi PDPB luar negeri sebagaimana dimaksud dalam Pasal 28 huruf c dengan menggunakan formulir sebagaimana dimaksud dalam\nPasal 31 ayat (6) dan menuangkan ke dalam formulir Model A-Rekap LN-PDPB dan formulir Model A-Rekap Perubahan LN-PDPB.\n(2) Rekapitulasi PDPB luar negeri sebagaimana dimaksud pada ayat (1) dilakukan dalam rapat pleno terbuka paling sedikit setiap 6 (enam) bulan sekali.\n(3) Rapat pleno terbuka sebagaimana dimaksud pada ayat (2) dapat mengundang:\na. Bawaslu;\nb. kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri;\nc. kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan;\nd. kementerian/lembaga pemerintah nonkementerian yang menyelenggarakan urusan/tugas pemerintahan di bidang pelindungan pekerja migran di Indonesia; dan/atau\ne. kementerian atau lembaga lain yang terkait.\n(4) Rapat pleno terbuka sebagaimana dimaksud pada ayat (2) dapat dilakukan melalui:\na. pertemuan secara langsung atau tatap muka; dan/atau\nb. pertemuan melalui media dalam jaringan.\n(5) Pihak-pihak yang menghadiri rapat pleno terbuka sebagaimana dimaksud pada ayat (3) dapat memberikan masukan dan tanggapan jika terdapat kekeliruan terhadap proses dan hasil rekapitulasi PDPB disertai dengan bukti dokumen autentik.\n(6) KPU menindaklanjuti masukan dan tanggapan sebagaimana dimaksud pada ayat (5) jika dokumen yang ditunjukan terbukti benar.\n(7) Tindak lanjut sebagaimana dimaksud pada ayat (6) dituangkan ke dalam formulir Model A-Daftar Perubahan Pemilih LN-PDPB.\n(8) Hasil rapat pleno terbuka sebagaimana dimaksud pada ayat (2) dituangkan ke dalam Berita Acara Rekapitulasi Luar Negeri yang ditandatangani oleh Ketua dan Anggota KPU.\n(9) Ketentuan mengenai formulir Model A-Rekap LN-PDPB sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran XIV yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.\n(10) Ketentuan mengenai formulir Model A-Rekap Perubahan LN-PDPB sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran XV yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.",
+      "steSummary": "(1) KPU melakukan rekapitulasi PDPB luar negeri sebagaimana dimaksud dalam Pasal 28 huruf c dengan menggunakan formulir sebagaimana dimaksud dalam Pasal 31 ayat (6) dan...",
+      "keywords": [
+        "pdpb",
+        "formulir",
+        "model",
+        "pleno",
+        "rapat",
+        "terbuka",
+        "kementerian",
+        "luar"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p33",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 33",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "Formulir Model A-Rekap LN-PDPB dan formulir Model A-Rekap Perubahan LN-PDPB sebagaimana dimaksud dalam Pasal 32 ayat (1) digunakan untuk rekapitulasi PDPB tingkat Nasional.",
+      "steSummary": "Formulir Model A-Rekap LN-PDPB dan formulir Model A-Rekap Perubahan LN-PDPB sebagaimana dimaksud dalam Pasal 32 ayat (1) digunakan untuk rekapitulasi PDPB tingkat Nasional.",
+      "keywords": [
+        "pdpb",
+        "formulir",
+        "model",
+        "rekap",
+        "digunakan",
+        "nasional",
+        "perubahan",
+        "rekapitulasi"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p34",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 34",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU dalam menyelenggarakan PDPB tingkat nasional melakukan kegiatan rekapitulasi PDPB tingkat nasional.\n(2) Rekapitulasi PDPB tingkat nasional sebagaimana dimaksud pada ayat (1) dilaksanakan paling sedikit setiap 6 (enam) bulan sekali.\n(3) Rekapitulasi PDPB tingkat nasional sebagaimana dimaksud pada ayat (1) berdasarkan data:\na. rekapitulasi PDPB provinsi sebagaimana dimaksud dalam Pasal 26 ayat (3); dan\nb. rekapitulasi PDPB luar negeri sebagaimana dimaksud dalam Pasal 33.\n(4) Rekapitulasi PDPB tingkat nasional sebagaimana dimaksud pada ayat (1) dituangkan dalam formulir Model A-Rekap Nasional-PDPB dan formulir Model A-Rekap Perubahan Nasional-PDPB.\n(5) Rekapitulasi PDPB tingkat nasional sebagaimana dimaksud pada ayat (1) dilaksanakan dalam rapat pleno terbuka.\n(6) Rapat pleno terbuka sebagaimana dimaksud pada ayat (5) dapat mengundang:\na. KPU Provinsi;\nb. Bawaslu;\nc. kementerian yang menyelenggarakan urusan pemerintahan di bidang dalam negeri;\nd. kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri;\ne. kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan;\nf. kementerian/lembaga pemerintah nonkementerian yang menyelenggarakan urusan/tugas pemerintahan di bidang pelindungan pekerja migran di Indonesia; dan/atau\ng. kementerian atau lembaga lain yang terkait.\n(7) Rapat pleno terbuka sebagaimana dimaksud pada ayat (5) dapat dilakukan melalui:\na. pertemuan secara langsung atau tatap muka; dan/atau\nb. pertemuan melalui media dalam jaringan.\n(8) Pihak-pihak yang menghadiri rapat pleno terbuka sebagaimana dimaksud pada ayat (6) dapat memberikan masukan dan tanggapan jika terdapat kekeliruan terhadap proses dan hasil rekapitulasi PDPB disertai dengan bukti dokumen autentik.\n(9) KPU menindaklanjuti masukan dan tanggapan sebagaimana dimaksud pada ayat (8) jika dokumen yang ditunjukan terbukti benar.\n(10) Tindak lanjut sebagaimana dimaksud pada ayat (9) dituangkan ke dalam formulir Model A-Daftar Perubahan Pemilih-PDPB.\n(11) Hasil rapat pleno terbuka sebagaimana dimaksud pada ayat (5) dituangkan ke dalam Berita Acara Rekapitulasi Tingkat Nasional yang ditandatangani oleh Ketua dan Anggota KPU.\n(12) Ketentuan mengenai formulir Model A-Rekap Nasional-PDPB sebagaimana dimaksud pada ayat (4) tercantum dalam Lampiran XVI yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.\n(13) Ketentuan mengenai formulir Model A-Rekap Perubahan Nasional-PDPB sebagaimana dimaksud pada ayat (4) tercantum dalam Lampiran XVII yang merupakan bagian tidak terpisahkan dalam Peraturan Komisi ini.",
+      "steSummary": "(1) KPU dalam menyelenggarakan PDPB tingkat nasional melakukan kegiatan rekapitulasi PDPB tingkat nasional.",
+      "keywords": [
+        "pdpb",
+        "nasional",
+        "rekapitulasi",
+        "tingkat",
+        "formulir",
+        "kementerian",
+        "menyelenggarakan",
+        "model"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p35",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 35",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU menetapkan hasil rekapitulasi PDPB tingkat nasional dengan Keputusan KPU.\n(2) Keputusan KPU sebagaimana dimaksud pada ayat (1) diunggah ke dalam laman jaringan dokumentasi dan informasi hukum KPU.\n(3) KPU menyampaikan berita acara pleno rekapitulasi dan Model A-Rekap Nasional-PDPB kepada:\na. Bawaslu\nb. kementerian yang menyelenggarakan urusan pemerintahan di bidang dalam negeri;\nc. kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri;\nd. kementerian yang menyelenggarakan urusan pemerintahan di bidang imigrasi dan pemasyarakatan;\ne. kementerian/lembaga pemerintah nonkementerian yang menyelenggarakan urusan/tugas pemerintahan di bidang pelindungan pekerja migran di Indonesia; dan/atau\nf. kementerian atau lembaga lain yang terkait.",
+      "steSummary": "(1) KPU menetapkan hasil rekapitulasi PDPB tingkat nasional dengan Keputusan KPU.",
+      "keywords": [
+        "kementerian",
+        "bidang",
+        "menyelenggarakan",
+        "pemerintahan",
+        "urusan",
+        "keputusan",
+        "lembaga",
+        "nasional"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p36",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 36",
+      "sectionTitle": "BAB III: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN",
+      "verbatimText": "(1) KPU mengumumkan hasil rekapitulasi PDPB tingkat nasional sebagaimana dimaksud dalam Pasal 35 melalui:\na. laman KPU;\nb. media sosial resmi KPU; dan/atau\nc. aplikasi berbasis teknologi informasi.\n(2) Pengumuman sebagaimana dimaksud pada ayat (1) dilaksanakan untuk mendapatkan masukan dan tanggapan dari masyarakat.\n(3) Masukan dan tanggapan masyarakat sebagaimana dimaksud pada ayat (2) dituangkan menggunakan formulir Model A-Tanggapan Masyarakat-PDPB.\n(4) Masukan dan tanggapan masyarakat sebagaimana dimaksud pada ayat (2) dilakukan dengan cara:\na. mendatangi langsung ke kantor KPU, KPU Provinsi, dan KPU Kabupaten/Kota; dan/atau\nb. melalui surat elektronik.",
+      "steSummary": "(1) KPU mengumumkan hasil rekapitulasi PDPB tingkat nasional sebagaimana dimaksud dalam Pasal 35 melalui: a. laman KPU;",
+      "keywords": [
+        "masyarakat",
+        "tanggapan",
+        "masukan",
+        "melalui",
+        "pdpb",
+        "aplikasi",
+        "berbasis",
+        "cara"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p37",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 37",
+      "sectionTitle": "BAB IV: SISTEM INFORMASI DATA PEMILIH",
+      "verbatimText": "(1) KPU, KPU Provinsi, dan KPU Kabupaten/Kota dalam menyelenggarakan PDPB menggunakan aplikasi Sidalih.\n(2) Aplikasi Sidalih sebagaimana dimaksud pada ayat (1) dapat digunakan dalam jaringan maupun luar jaringan.",
+      "steSummary": "(1) KPU, KPU Provinsi, dan KPU Kabupaten/Kota dalam menyelenggarakan PDPB menggunakan aplikasi Sidalih.",
+      "keywords": [
+        "aplikasi",
+        "jaringan",
+        "sidalih",
+        "digunakan",
+        "kabupaten",
+        "kota",
+        "luar",
+        "menggunakan"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p38",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 38",
+      "sectionTitle": "BAB V: PENYELENGGARAAN PEMUTAKHIRAN DATA PEMILIH BERKELANJUTAN DALAM KEADAAN BENCANA",
+      "verbatimText": "(1) Dalam hal terjadi bencana penyelenggaraan PDPB, mengikuti protokol kesehatan, keamanan, dan keselamatan yang diatur dalam peraturan perundang-undangan.\n(2) Ketentuan mengenai penyelenggaraan PDPB sesuai dengan protokol bencana sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan KPU.",
+      "steSummary": "(1) Dalam hal terjadi bencana penyelenggaraan PDPB, mengikuti protokol kesehatan, keamanan, dan keselamatan yang diatur dalam peraturan perundang-undangan.",
+      "keywords": [
+        "bencana",
+        "pdpb",
+        "penyelenggaraan",
+        "protokol",
+        "diatur",
+        "ditetapkan",
+        "keamanan",
+        "keputusan"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p39",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 39",
+      "sectionTitle": "BAB VI: PELAPORAN",
+      "verbatimText": "(1) KPU Kabupaten/Kota menyampaikan laporan evaluasi penyelenggaraan PDPB kepada:\na. KPU Provinsi; dan\nb. KPU melalui KPU Provinsi, paling sedikit setiap 1 (satu) tahun sekali.\n(2) (2) KPU Provinsi menyampaikan laporan evaluasi penyelenggaraan PDPB kepada KPU paling sedikit setiap 1 (satu) tahun sekali.",
+      "steSummary": "(1) KPU Kabupaten/Kota menyampaikan laporan evaluasi penyelenggaraan PDPB kepada: a. KPU Provinsi;",
+      "keywords": [
+        "provinsi",
+        "evaluasi",
+        "kepada",
+        "laporan",
+        "menyampaikan",
+        "pdpb",
+        "penyelenggaraan",
+        "satu"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p40",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 40",
+      "sectionTitle": "BAB VII: PENDANAAN",
+      "verbatimText": "(1) Pendanaan PDPB tingkat nasional, provinsi, dan kabupaten/kota dibebankan pada anggaran pendapatan dan belanja negara.\n(2) Selain bersumber pada anggaran pendapatan dan belanja negara sebagaimana dimaksud pada ayat (1), pendanaan PDPB tingkat provinsi dan tingkat kabupaten/kota dapat bersumber dari anggaran pendapatan dan belanja daerah berupa hibah.",
+      "steSummary": "(1) Pendanaan PDPB tingkat nasional, provinsi, dan kabupaten/kota dibebankan pada anggaran pendapatan dan belanja negara.",
+      "keywords": [
+        "anggaran",
+        "belanja",
+        "pendapatan",
+        "tingkat",
+        "bersumber",
+        "kabupaten",
+        "kota",
+        "negara"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p41",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 41",
+      "sectionTitle": "BAB VIII: KETENTUAN PERALIHAN",
+      "verbatimText": "Pada saat Peraturan Komisi ini mulai berlaku:\na. kegiatan PDPB yang telah dilaksanakan sebelum berlakunya Peraturan Komisi ini, harus menyesuaikan dengan Peraturan Komisi ini paling lama 3 (tiga) bulan sejak Peraturan Komisi ini diundangkan; dan\nb. hasil PDPB yang telah dilaksanakan sebelum berlakunya Peraturan Komisi ini tetap dapat dimanfaatkan untuk PDPB.",
+      "steSummary": "Pada saat Peraturan Komisi ini mulai berlaku: a. kegiatan PDPB yang telah dilaksanakan sebelum berlakunya Peraturan Komisi ini, harus menyesuaikan dengan Peraturan Komisi ini...",
+      "keywords": [
+        "komisi",
+        "pdpb",
+        "berlakunya",
+        "berlaku",
+        "bulan",
+        "dimanfaatkan",
+        "diundangkan",
+        "hasil"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p42",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 42",
+      "sectionTitle": "BAB IX: KETENTUAN PENUTUP",
+      "verbatimText": "Pada saat Peraturan Komisi ini mulai berlaku, ketentuan dalam Peraturan Komisi Pemilihan Umum Nomor 6 Tahun 2021 tentang Pemutakhiran Data Pemilih Berkelanjutan (Berita Negara Republik Indonesia Tahun 2021 Nomor 1259), dicabut dan dinyatakan tidak berlaku.",
+      "steSummary": "Pada saat Peraturan Komisi ini mulai berlaku, ketentuan dalam Peraturan Komisi Pemilihan Umum Nomor 6 Tahun 2021 tentang Pemutakhiran Data Pemilih Berkelanjutan (Berita...",
+      "keywords": [
+        "berlaku",
+        "komisi",
+        "berita",
+        "berkelanjutan",
+        "data",
+        "dicabut",
+        "dinyatakan",
+        "indonesia"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    },
+    {
+      "id": "pkpu-1-2025:p43",
+      "documentId": "pkpu-1-2025",
+      "articleLabel": "Pasal 43",
+      "sectionTitle": "BAB IX: KETENTUAN PENUTUP",
+      "verbatimText": "Peraturan Komisi ini mulai berlaku pada tanggal diundangkan.",
+      "steSummary": "Peraturan Komisi ini mulai berlaku pada tanggal diundangkan.",
+      "keywords": [
+        "berlaku",
+        "diundangkan",
+        "komisi",
+        "mulai",
+        "tanggal"
+      ],
+      "effectiveDate": "2025-03-19",
+      "status": "berlaku"
+    }
+  ]
+}

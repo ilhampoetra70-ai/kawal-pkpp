@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulasi Kasus — Kawal PKPP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F7F3EB',
+        'on-background': '#1B2230',
+        'surface': '#FDFBF7',
+        'on-surface': '#1B2230',
+        'surface-subtle': '#F4F0E8',
+        'on-surface-subtle': '#404756',
+        'on-surface-muted': '#575E6F',
+        'primary': '#1B2230',
+        'on-primary': '#FDFBF7',
+        'primary-container': '#DCE2F6',
+        'on-primary-container': '#151C29',
+        'secondary': '#1E4D40',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#C9FBE9',
+        'on-secondary-container': '#002018',
+        'error': '#A63D2F',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#410000',
+        'accent-brass': '#A88339',
+        'accent-brass-container': '#FFEFD7',
+        'on-accent-brass-container': '#271900',
+        'outline': '#E2DDD2',
+        'outline-strong': '#C9C6BF',
+        'highlight-sand': '#EFE4C8',
+      },
+      borderRadius: {
+        'xs': '3px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Source Serif 4"', 'sans-serif'],
+        'title': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:wght@600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <!-- Focus Mode Root: No bottom nav, no desktop rail, no timer -->
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Focus Top Bar -->
+    <header class="w-full max-w-xl mx-auto px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between gap-gutter-md">
+      <!-- Close Icon (X) -->
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tutup simulasi kasus" class="-ml-2 inline-flex items-center justify-center w-11 h-11 shrink-0 rounded text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <!-- Case Code -->
+      <span class="font-mono text-mono-sm uppercase text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">
+        KASUS 07 · TAHAP 2/4
+      </span>
+
+      <!-- Compact Step Dots -->
+      <div class="flex items-center gap-1.5 shrink-0" aria-label="Tahap 2 dari 4">
+        <span class="w-2 h-2 rounded-full bg-primary"></span>
+        <span class="w-2 h-2 rounded-full bg-primary"></span>
+        <span class="w-2 h-2 rounded-full bg-outline-strong"></span>
+        <span class="w-2 h-2 rounded-full bg-outline-strong"></span>
+      </div>
+    </header>
+
+    <!-- Main Case Dossier Content -->
+    <main class="flex-1 w-full max-w-xl mx-auto px-page-margin pt-gutter-md pb-12 flex flex-col gap-gutter-lg">
+
+      <!-- Case Brief Box with subtle paper-archive top hairline -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface border border-outline border-t-2 border-t-primary rounded p-gutter-lg flex flex-col gap-gutter-md">
+        <h1 class="font-headline text-headline-md lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-md">
+          Laporan Dugaan Kampanye di Luar Jadwal
+        </h1>
+        <p class="font-body text-body-md text-on-surface-subtle text-pretty tabular-nums" data-design-text-token="body-md">
+          Warga datang ke kantor pukul 16.00 membawa foto spanduk. Identitas pelapor belum dilampirkan. Batas waktu registrasi berjalan.
+        </p>
+      </article>
+
+      <!-- Attached Evidence Pill (opens bottom sheet on tap) -->
+      <div>
+        <!-- COMPONENT: button-with-icon -->
+        <button id="open-berkas-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-between gap-2 min-h-[44px] px-3.5 py-2.5 rounded border border-outline bg-surface text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="flex items-center gap-2 min-w-0">
+            <svg class="w-4 h-4 shrink-0 text-on-surface-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path>
+            </svg>
+            <span class="tabular-nums text-left" data-design-text-token="label-md">Berkas terlampir (2): Foto spanduk, Catatan awal</span>
+          </span>
+          <svg class="w-4 h-4 shrink-0 text-on-surface-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Action Selection Section -->
+      <section aria-label="Pilihan langkah kerja" class="flex flex-col gap-gutter-sm pt-gutter-xs">
+        <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">PILIH LANGKAH KERJA</span>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Action Card 1 -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="case-action w-full min-h-[56px] p-gutter-md rounded border border-outline bg-surface flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change ease-state-change hover:bg-surface-subtle hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Verifikasi syarat formil dan catat kekurangan berkas.
+            </span>
+            <svg class="w-4 h-4 shrink-0 text-on-surface-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+          <!-- Action Card 2 -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="case-action w-full min-h-[56px] p-gutter-md rounded border border-outline bg-surface flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change ease-state-change hover:bg-surface-subtle hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Minta pelapor pulang hingga berkas lengkap.
+            </span>
+            <svg class="w-4 h-4 shrink-0 text-on-surface-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+          <!-- Action Card 3 -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="case-action w-full min-h-[56px] p-gutter-md rounded border border-outline bg-surface flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change ease-state-change hover:bg-surface-subtle hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Buat kajian dugaan pelanggaran sekarang.
+            </span>
+            <svg class="w-4 h-4 shrink-0 text-on-surface-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- Attached Evidence Bottom Sheet (hidden by default) -->
+  <div id="berkas-sheet" class="hidden fixed inset-0 z-30 flex items-end justify-center bg-on-surface/30" role="dialog" aria-modal="true" aria-labelledby="berkas-title">
+    <div class="w-full max-w-xl bg-surface border-t border-outline rounded-t p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-4">
+        <span class="font-mono text-mono-sm uppercase text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">BERKAS TERLAMPIR (2)</span>
+        <button id="close-berkas-btn" type="button" aria-label="Tutup berkas" class="-mr-2 inline-flex items-center justify-center w-11 h-11 rounded text-on-surface hover:bg-surface-subtle">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h2 id="berkas-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+        Lampiran Kasus 07
+      </h2>
+      <ul class="flex flex-col divide-y divide-outline border-t border-outline">
+        <li class="py-3 flex flex-col gap-0.5">
+          <span class="font-title text-label-lg text-on-surface" data-design-text-token="label-lg">1. Foto spanduk</span>
+          <span class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">Diambil di Jalan Merdeka pukul 15.15. Lokasi dan tanggal tercatat.</span>
+        </li>
+        <li class="py-3 flex flex-col gap-0.5">
+          <span class="font-title text-label-lg text-on-surface" data-design-text-token="label-lg">2. Catatan awal</span>
+          <span class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">Pelapor belum menyerahkan salinan KTP saat datang ke meja penerima.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var openBtn = document.getElementById('open-berkas-btn');
+      var closeBtn = document.getElementById('close-berkas-btn');
+      var sheet = document.getElementById('berkas-sheet');
+      if (openBtn && closeBtn && sheet) {
+        openBtn.addEventListener('click', function () {
+          sheet.classList.remove('hidden');
+        });
+        closeBtn.addEventListener('click', function () {
+          sheet.classList.add('hidden');
+        });
+        sheet.addEventListener('click', function (e) {
+          if (e.target === sheet) sheet.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

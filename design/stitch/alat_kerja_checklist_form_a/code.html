@@ -1,0 +1,379 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alat Kerja — Checklist Form A — Kawal PKPP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F7F3EB',
+        'on-background': '#1B2230',
+        'surface': '#FDFBF7',
+        'on-surface': '#1B2230',
+        'surface-subtle': '#F4F0E8',
+        'on-surface-subtle': '#404756',
+        'on-surface-muted': '#575E6F',
+        'primary': '#1B2230',
+        'on-primary': '#FDFBF7',
+        'primary-container': '#DCE2F6',
+        'on-primary-container': '#151C29',
+        'secondary': '#1E4D40',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#C9FBE9',
+        'on-secondary-container': '#002018',
+        'error': '#A63D2F',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#410000',
+        'accent-brass': '#A88339',
+        'accent-brass-container': '#FFEFD7',
+        'on-accent-brass-container': '#271900',
+        'outline': '#E2DDD2',
+        'outline-strong': '#C9C6BF',
+        'highlight-sand': '#EFE4C8',
+      },
+      borderRadius: {
+        'xs': '3px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Source Serif 4"', 'sans-serif'],
+        'title': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:wght@600&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <div class="min-h-[884px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Desktop Slim Left Rail -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-56 lg:shrink-0 lg:min-h-[884px] bg-surface border-r border-outline px-gutter-md py-gutter-lg justify-between" data-stitch-vh="lg:min-h-[884px]===lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="px-gutter-sm">
+          <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Kawal PKPP</span>
+        </div>
+
+        <nav aria-label="Navigasi utama desktop" class="flex flex-col gap-gutter-xs">
+          <a href="#hari-ini" class="flex items-center gap-3 min-h-[44px] px-3 py-2 rounded text-on-surface-muted font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-subtle hover:text-on-surface">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+            <span data-design-text-token="label-lg">Hari Ini</span>
+          </a>
+          <a href="#belajar" class="flex items-center gap-3 min-h-[44px] px-3 py-2 rounded text-on-surface-muted font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-subtle hover:text-on-surface">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+            </svg>
+            <span data-design-text-token="label-lg">Belajar</span>
+          </a>
+          <a href="#alat-kerja" aria-current="page" class="flex items-center gap-3 min-h-[44px] px-3 py-2 rounded bg-surface-subtle text-primary font-label text-label-lg">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+              <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+            </svg>
+            <span data-design-text-token="label-lg">Alat Kerja</span>
+          </a>
+          <a href="#progres" class="flex items-center gap-3 min-h-[44px] px-3 py-2 rounded text-on-surface-muted font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-subtle hover:text-on-surface">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <circle cx="12" cy="12" r="5"></circle>
+            </svg>
+            <span data-design-text-token="label-lg">Progres</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="px-gutter-sm pt-gutter-md border-t border-outline">
+        <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">Bawaslu RI</span>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="flex-1 flex flex-col min-h-[884px] pb-24 lg:pb-12" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+      <main class="flex-1 w-full max-w-xl mx-auto px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+        <!-- Top Segmented Toggle -->
+        <div role="tablist" aria-label="Mode alat kerja" class="bg-surface border border-outline rounded p-1 grid grid-cols-2 gap-1">
+          <button type="button" role="tab" aria-selected="true" class="min-h-[44px] px-3 py-2 rounded-sm bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Checklist Dokumen</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="min-h-[44px] px-3 py-2 rounded-sm bg-surface text-on-surface-muted font-label text-label-md transition-colors duration-state-change ease-state-change hover:text-on-surface">
+            <span data-design-text-token="label-md">Tanya Regulasi</span>
+          </button>
+        </div>
+
+        <!-- Document Title & Slim Completion Summary Bar -->
+        <header class="flex flex-col gap-gutter-sm">
+          <h1 class="font-headline text-headline-md lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-md">
+            Form A: Laporan Hasil Pengawasan
+          </h1>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="w-full h-1.5 bg-surface-subtle rounded-full overflow-hidden" role="progressbar" aria-label="Kelengkapan syarat Form A" aria-valuenow="4" aria-valuemin="0" aria-valuemax="6">
+              <div class="h-full w-2/3 bg-secondary rounded-full"></div>
+            </div>
+            <span id="summary-count" class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">
+              4 dari 6 syarat terpenuhi
+            </span>
+          </div>
+        </header>
+
+        <!-- Section 1: SYARAT FORMIL -->
+        <section aria-label="Syarat Formil" class="border-t border-outline pt-gutter-md flex flex-col gap-gutter-sm">
+          <h2 class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">SYARAT FORMIL</h2>
+
+          <div class="bg-surface border border-outline rounded divide-y divide-outline">
+            <!-- Item 1: Checked -->
+            <label class="p-gutter-md min-h-[52px] flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" checked class="checklist-item sr-only peer">
+              <span class="check-box shrink-0 w-5 h-5 rounded-sm border border-secondary bg-secondary text-on-secondary flex items-center justify-center transition-colors duration-state-change">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"></path>
+                </svg>
+              </span>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Identitas pengawas lengkap</span>
+            </label>
+
+            <!-- Item 2: Checked -->
+            <label class="p-gutter-md min-h-[52px] flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" checked class="checklist-item sr-only peer">
+              <span class="check-box shrink-0 w-5 h-5 rounded-sm border border-secondary bg-secondary text-on-secondary flex items-center justify-center transition-colors duration-state-change">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"></path>
+                </svg>
+              </span>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Tanggal dan lokasi pengawasan tercatat</span>
+            </label>
+
+            <!-- Item 3: Unchecked -->
+            <label class="p-gutter-md min-h-[52px] flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" class="checklist-item sr-only peer">
+              <span class="check-box shrink-0 w-5 h-5 rounded-sm border border-outline-strong bg-background text-transparent flex items-center justify-center transition-colors duration-state-change">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"></path>
+                </svg>
+              </span>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Tanda tangan pengawas terisi</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Section 2: SYARAT MATERIL -->
+        <section aria-label="Syarat Materil" class="border-t border-outline pt-gutter-md flex flex-col gap-gutter-sm">
+          <h2 class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">SYARAT MATERIL</h2>
+
+          <div class="bg-surface border border-outline rounded divide-y divide-outline">
+            <!-- Item 4: Checked -->
+            <label class="p-gutter-md min-h-[52px] flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" checked class="checklist-item sr-only peer">
+              <span class="check-box shrink-0 w-5 h-5 rounded-sm border border-secondary bg-secondary text-on-secondary flex items-center justify-center transition-colors duration-state-change">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"></path>
+                </svg>
+              </span>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Uraian kronologi peristiwa jelas</span>
+            </label>
+
+            <!-- Item 5: Unchecked + inline link "Lihat contoh benar" -->
+            <div class="p-gutter-md flex flex-col gap-1">
+              <label class="flex items-start gap-3 cursor-pointer py-1">
+                <input type="checkbox" class="checklist-item sr-only peer">
+                <span class="check-box shrink-0 mt-0.5 w-5 h-5 rounded-sm border border-outline-strong bg-background text-transparent flex items-center justify-center transition-colors duration-state-change">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6L9 17l-5-5"></path>
+                  </svg>
+                </span>
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Bukti foto atau dokumen terlampir</span>
+              </label>
+              <div class="pl-8">
+                <button id="open-contoh-btn" type="button" class="inline-flex items-center min-h-[44px] text-primary font-label text-label-md underline underline-offset-4 decoration-outline-strong hover:decoration-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span data-design-text-token="label-md">Lihat contoh benar</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Item 6: Unchecked -->
+            <label class="p-gutter-md min-h-[52px] flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" class="checklist-item sr-only peer">
+              <span class="check-box shrink-0 w-5 h-5 rounded-sm border border-outline-strong bg-background text-transparent flex items-center justify-center transition-colors duration-state-change">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"></path>
+                </svg>
+              </span>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Analisis awal dugaan pelanggaran terisi</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Bottom Action Bar -->
+        <div class="pt-gutter-xs pb-gutter-md grid grid-cols-3 gap-gutter-sm">
+          <button id="reset-btn" type="button" class="col-span-1 inline-flex items-center justify-center min-h-[48px] px-4 py-3 rounded border border-outline bg-surface text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="label-lg">Reset</span>
+          </button>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="col-span-2 inline-flex items-center justify-center min-h-[48px] px-5 py-3 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+            <span data-design-text-token="label-lg">Simpan catatan</span>
+          </button>
+        </div>
+
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation Bar (4 Tabs) -->
+    <!-- COMPONENT: tabs-with-icon -->
+    <nav data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" aria-label="Navigasi utama" class="lg:hidden fixed bottom-0 inset-x-0 z-20 bg-surface border-t border-outline grid grid-cols-4">
+      <a href="#hari-ini" class="flex flex-col items-center justify-center gap-1 min-h-[56px] py-2 text-on-surface-muted font-label text-label-md border-t-2 border-transparent hover:text-on-surface">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M12 7v5l3 2"></path>
+        </svg>
+        <span data-design-text-token="label-md">Hari Ini</span>
+      </a>
+      <a href="#belajar" class="flex flex-col items-center justify-center gap-1 min-h-[56px] py-2 text-on-surface-muted font-label text-label-md border-t-2 border-transparent hover:text-on-surface">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+        </svg>
+        <span data-design-text-token="label-md">Belajar</span>
+      </a>
+      <a href="#alat-kerja" aria-current="page" class="flex flex-col items-center justify-center gap-1 min-h-[56px] py-2 text-primary font-label text-label-md border-t-2 border-primary">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+          <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+        </svg>
+        <span data-design-text-token="label-md">Alat Kerja</span>
+      </a>
+      <a href="#progres" class="flex flex-col items-center justify-center gap-1 min-h-[56px] py-2 text-on-surface-muted font-label text-label-md border-t-2 border-transparent hover:text-on-surface">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <circle cx="12" cy="12" r="5"></circle>
+        </svg>
+        <span data-design-text-token="label-md">Progres</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <!-- Example Bottom Sheet (hidden by default) -->
+  <div id="contoh-sheet" class="hidden fixed inset-0 z-30 flex items-end justify-center bg-on-surface/30" role="dialog" aria-modal="true" aria-labelledby="contoh-title">
+    <div class="w-full max-w-xl bg-surface border-t border-outline rounded-t p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-4">
+        <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">CONTOH LAMPIRAN BENAR</span>
+        <button id="close-contoh-btn" type="button" aria-label="Tutup contoh" class="-mr-2 inline-flex items-center justify-center w-11 h-11 rounded text-on-surface hover:bg-surface-subtle">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h2 id="contoh-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+        Bukti Foto dan Dokumen Pendukung
+      </h2>
+      <p class="font-body text-body-md text-on-surface-subtle text-pretty" data-design-text-token="body-md">
+        Lampirkan minimal dua foto bertanda waktu dan lokasi yang jelas, disertai salinan dokumen atau surat undangan kegiatan yang diawasi.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var checkboxes = document.querySelectorAll('.checklist-item');
+      var resetBtn = document.getElementById('reset-btn');
+      var openBtn = document.getElementById('open-contoh-btn');
+      var closeBtn = document.getElementById('close-contoh-btn');
+      var sheet = document.getElementById('contoh-sheet');
+
+      function syncBox(cb) {
+        var box = cb.nextElementSibling;
+        if (cb.checked) {
+          box.classList.remove('border-outline-strong', 'bg-background', 'text-transparent');
+          box.classList.add('border-secondary', 'bg-secondary', 'text-on-secondary');
+        } else {
+          box.classList.remove('border-secondary', 'bg-secondary', 'text-on-secondary');
+          box.classList.add('border-outline-strong', 'bg-background', 'text-transparent');
+        }
+      }
+
+      checkboxes.forEach(function (cb) {
+        cb.addEventListener('change', function () {
+          syncBox(cb);
+        });
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          checkboxes.forEach(function (cb) {
+            cb.checked = false;
+            syncBox(cb);
+          });
+        });
+      }
+
+      if (openBtn && closeBtn && sheet) {
+        openBtn.addEventListener('click', function () {
+          sheet.classList.remove('hidden');
+        });
+        closeBtn.addEventListener('click', function () {
+          sheet.classList.add('hidden');
+        });
+        sheet.addEventListener('click', function (e) {
+          if (e.target === sheet) sheet.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

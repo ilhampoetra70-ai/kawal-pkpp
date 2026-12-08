@@ -1,0 +1,414 @@
+{
+  "id": "d02-uraian-tugas-pkpp",
+  "code": "D02",
+  "title": "Uraian Tugas & Batas Jenjang PKPP",
+  "shortSubtitle": "Mandat PermenPAN-RB 10/2026, batas Ahli Pertama vs Muda, pengelolaan kinerja, dan promosi.",
+  "stage": "inti_jabatan",
+  "workContext": "fondasi",
+  "targetRanks": ["ahli_pertama", "ahli_muda"],
+  "isCoreForRank": true,
+  "prerequisiteDomainIds": ["d01-fondasi-uu-pemilu"],
+  "order": 2,
+  "contentVersion": 3,
+  "updatedAt": "2026-12-08",
+  "verificationStatus": "draft",
+  "primaryClauseIds": [
+    "uu-7-2017-pemilu:p93",
+    "permenpan-10-2026:p3",
+    "permenpan-10-2026:p5",
+    "permenpan-10-2026:p7",
+    "permenpan-10-2026:p11",
+    "permenpan-10-2026:p12",
+    "permenpan-10-2026:p14",
+    "permenpan-10-2026:p15",
+    "permenpan-10-2026:p17",
+    "permenpan-10-2026:p18",
+    "permenpan-10-2026:p21"
+  ],
+  "units": [
+    {
+      "id": "d02-u01-batas-wewenang-jenjang",
+      "domainId": "d02-uraian-tugas-pkpp",
+      "order": 1,
+      "title": "Tugas Pokok, Pengelolaan Kinerja & Kenaikan Jenjang PKPP",
+      "estimatedMinutes": {
+        "deepDive": 14,
+        "quiz": 7,
+        "caseSim": 6
+      },
+      "contentVersion": 3,
+      "requireDeepDiveBeforeQuiz": false,
+      "deepDive": {
+        "id": "dd-d02-u01",
+        "title": "Mandat Pengawasan, Batas Jenjang & Karier PKPP dalam PermenPAN-RB 10/2026",
+        "workplaceTrigger": "Pimpinan unit meminta tim menyusun matriks kerawanan tahapan beserta draf rekomendasi teknisnya, sementara rekan Anda bingung bagaimana konversi kinerja dan syarat kenaikan jenjang dihitung setelah PermenPAN-RB 41/2022 dicabut. Sejauh mana batas tugas Anda sebagai PKPP Ahli Pertama dan bagaimana jalur karier resmi Anda?",
+        "legalCascadeOrder": ["uu_pemilu", "permenpan_pkpp"],
+        "sections": [
+          {
+            "id": "sec-1-uu-pemilu",
+            "order": 1,
+            "layer": "uu_pemilu",
+            "heading": "1. Payung Hukum Tugas Bawaslu & Kedudukan Fungsional PKPP",
+            "paragraphs": [
+              "Pasal 93 UU No. 7 Tahun 2017 menetapkan bahwa [[term:Bawaslu]] menyusun standar tata laksana pengawasan, melaksanakan pencegahan serta penindakan pelanggaran dan sengketa proses, mengawasi persiapan dan pelaksanaan seluruh tahapan Pemilu, hingga mengelola serta memelihara arsip dan peralatan pengawasan.",
+              "Tugas kelembagaan yang luas tersebut menuntut dukungan aparatur teknis yang profesional dan netral di bidang pengawasan. Untuk itu, Pasal 2 hingga Pasal 5 PermenPAN-RB No. 10 Tahun 2026 menetapkan Jabatan Fungsional PKPP sebagai jabatan karier PNS yang masuk dalam klasifikasi rumpun jabatan manajemen pada [[term:Kesekretariatan Bawaslu]].",
+              "Secara struktural berdasarkan Pasal 3, PKPP berkedudukan sebagai pelaksana teknis fungsional yang berada dan bertanggung jawab secara langsung kepada pejabat pimpinan tinggi pratama, pejabat administrator, pejabat pengawas, atau pejabat fungsional yang memimpin unit organisasi kesekretariatan.",
+              "Jabatan Fungsional PKPP termasuk kategori keahlian dengan empat jenjang berurutan: [[term:Ahli Pertama]], Ahli Muda, Ahli Madya, dan Ahli Utama. Setiap jenjang memiliki kedalaman analisis dan bobot tanggung jawab teknis yang terukur agar pembagian kerja tim di pusat maupun daerah tidak tumpang tindih."
+            ],
+            "verbatimClauseIds": [
+              "uu-7-2017-pemilu:p93",
+              "permenpan-10-2026:p3",
+              "permenpan-10-2026:p5"
+            ],
+            "criticalNotes": [
+              "PKPP hanya dapat diduduki oleh Pegawai Negeri Sipil (PNS) yang berkedudukan di Kesekretariatan Bawaslu, bukan oleh penyelenggara ad hoc di tingkat kecamatan atau kelurahan.",
+              "Tanggung jawab langsung PKPP secara kepegawaian adalah kepada pimpinan unit organisasi kesekretariatan (Pasal 3 ayat 2)."
+            ],
+            "criticalPerspective": "Di lapangan daerah, staf fungsional PKPP sering diminta langsung menandatangani surat keluar atau bertindak seolah mewakili anggota komisioner dalam forum eksternal. Pembedaan garis mandat Pasal 93 UU 7/2017 dan Pasal 3 PermenPAN-RB 10/2026 penting dipahami agar PKPP tetap kokoh pada perannya sebagai penopang teknis fungsional tanpa mengambil alih kewenangan komisioner."
+          },
+          {
+            "id": "sec-2-permenpan-ruang-lingkup",
+            "order": 2,
+            "layer": "permenpan_pkpp",
+            "heading": "2. Empat Ruang Lingkup, Batas Jenjang & Sistem Ekspektasi Kinerja",
+            "paragraphs": [
+              "PermenPAN-RB No. 10 Tahun 2026 mulai berlaku pada [[deadline:8 Juli 2026]] dan melalui Pasal 21 secara tegas mencabut PermenPAN-RB No. 41 Tahun 2022. Pembaruan regulasi ini menghapus daftar panjang butir kegiatan kaku dan menggantinya dengan desain kinerja berbasis ruang lingkup pengawasan serta [[term:Ekspektasi Kinerja]] pimpinan.",
+              "Pasal 7 menetapkan [[deadline:4 ruang lingkup]] kegiatan utama PKPP yang mencerminkan siklus kerja Bawaslu: pencegahan, pengawasan tahapan, penanganan pelanggaran, dan penyelesaian sengketa proses. Setiap jenjang bergerak pada keempat ruang lingkup tersebut dengan kedalaman peran yang berbeda secara bertingkat.",
+              "PKPP [[term:Ahli Pertama]] melaksanakan identifikasi, pengolahan data dan informasi, serta penyiapan bahan pengelolaan pengawasan. Sebaliknya, analisis substantif serta penyusunan telaah dan rekomendasi teknis berada pada PKPP Ahli Muda, analisis strategis lintas sektor di Ahli Madya, dan desain besar atau peta jalan sistem pengawasan di Ahli Utama.",
+              "Dalam pengelolaan kinerja Pasal 15, siklus kerja meliputi perencanaan dan klarifikasi ekspektasi, pemantauan kinerja, evaluasi ke dalam predikat kinerja yang dikonversi menjadi Angka Kredit, dan tindak lanjut. PKPP juga memperoleh tambahan Angka Kredit [[deadline:25%]] dari AK kenaikan pangkat apabila meraih ijazah lebih tinggi untuk 1 kali penilaian, atau sebesar 25% untuk setiap kenaikan pangkat selama bertugas di daerah terpencil, rawan, konflik, tertinggal, terluar, atau perbatasan.",
+              "Bagi Anda yang menjabat Ahli Pertama, implikasi praktisnya sangat jelas: saat bekerja satu tim bersama Ahli Muda, pastikan kualitas identifikasi sumber data, validasi tabulasi kerawanan, dan penyiapan berkas awal akurat, lalu serahkan penyusunan telaah dan rekomendasi teknis kepada Ahli Muda sambil belajar memahami kerangka analisisnya untuk bekal promosi."
+            ],
+            "verbatimClauseIds": [
+              "permenpan-10-2026:p7",
+              "permenpan-10-2026:p15",
+              "permenpan-10-2026:p21"
+            ],
+            "comparisonTable": {
+              "leftHeader": "PKPP Ahli Pertama",
+              "rightHeader": "PKPP Ahli Muda",
+              "rows": [
+                {
+                  "left": "Identifikasi data, dokumen awal, dan potensi kerawanan",
+                  "right": "Analisis substantif atas hasil pengawasan dan temuan"
+                },
+                {
+                  "left": "Pengolahan data dan informasi pengawasan",
+                  "right": "Penyusunan telaah teknis hukum dan pengawasan"
+                },
+                {
+                  "left": "Penyiapan bahan pengelolaan pencegahan s.d. sengketa",
+                  "right": "Penyusunan rekomendasi teknis untuk pimpinan"
+                }
+              ]
+            },
+            "criticalNotes": [
+              "Tambahan Angka Kredit [[deadline:25%]] untuk ijazah lebih tinggi hanya diberikan untuk 1 kali penilaian, sedangkan tambahan 25% tugas di daerah khusus berlaku untuk setiap kenaikan pangkat selama penugasan (Pasal 15 ayat 3–4).",
+              "Ketentuan pelaksanaan PermenPAN-RB 41/2022 tetap berlaku terbatas sepanjang tidak bertentangan dengan PermenPAN-RB 10/2026 (Pasal 20)."
+            ],
+            "criticalPerspective": "Banyak pegawai masih mengira setiap aktivitas lapangan otomatis menghasilkan poin kredit kecil-kecil seperti skema DUPAK lama. Di bawah PermenPAN-RB 10/2026, perolehan Angka Kredit bergantung pada pencapaian Ekspektasi Kinerja pimpinan dalam dialog kinerja tahunan; artinya kualitas hasil olahan bahan kerja jauh lebih menentukan daripada banyaknya jumlah laporan terpecah."
+          },
+          {
+            "id": "sec-3-pengangkatan-promosi-pemberhentian",
+            "order": 3,
+            "layer": "permenpan_pkpp",
+            "heading": "3. Jalur Pengangkatan, Syarat Promosi, Kenaikan Pangkat & Pemberhentian",
+            "paragraphs": [
+              "Pasal 9 mengatur pengangkatan ke dalam Jabatan Fungsional PKPP melalui tiga jalur: pengangkatan pertama dari CPNS (syarat ijazah minimal S-1/D-IV untuk Ahli Pertama atau S-3 untuk Ahli Muda pada Pasal 10), perpindahan dari jabatan lain, serta promosi.",
+              "Untuk jalur perpindahan dari jabatan lain (Pasal 11), PNS wajib lulus uji kompetensi, memiliki pengalaman tugas di bidang pengelolaan pengawasan Pemilu paling singkat [[deadline:2 tahun]], berpredikat kinerja paling rendah baik dalam 2 tahun terakhir, dan memenuhi batas usia serta kualifikasi pendidikan sesuai jenjang.",
+              "Pada jalur promosi kenaikan jenjang (Pasal 12 ayat 3 dan ayat 5), terdapat urutan ketat: PKPP wajib memenuhi [[term:Angka Kredit Kumulatif]] kenaikan jenjang dan berpredikat kinerja minimal baik dalam 1 tahun terakhir [[exception:lebih dulu]], baru dapat mengikuti dan lulus uji kompetensi. Apabila Angka Kredit Kumulatif dan kompetensi sudah terpenuhi tetapi lowongan jenjang belum tersedia, Pasal 17 ayat (2) tetap membuka ruang kenaikan pangkat 1 tingkat lebih tinggi setelah lulus uji kompetensi.",
+              "PKPP dapat diberhentikan dari jabatan fungsional karena enam alasan pada Pasal 14, antara lain mengundurkan diri, cuti di luar tanggungan negara, tugas belajar lebih dari 6 bulan, atau ditugaskan penuh di jabatan manajerial/pelaksana. Untuk empat alasan non-pengunduran diri tersebut, pegawai dapat diangkat kembali sesuai jenjang terakhir bila tersedia formasi dengan memakai Angka Kredit Kumulatif terakhir.",
+              "Sebagai pegangan manajemen karier, Pasal 18 menetapkan [[term:Sekretariat Jenderal Bawaslu]] sebagai Instansi Pembina PKPP yang menyusun standar kompetensi teknis hingga pedoman formasi, sementara Pasal 19 mewajibkan pembentukan organisasi profesi PKPP paling lama 5 tahun sejak peraturan diundangkan."
+            ],
+            "verbatimClauseIds": [
+              "permenpan-10-2026:p11",
+              "permenpan-10-2026:p12",
+              "permenpan-10-2026:p14",
+              "permenpan-10-2026:p17",
+              "permenpan-10-2026:p18"
+            ],
+            "criticalNotes": [
+              "Pengangkatan PKPP Ahli Pertama hingga Ahli Madya ditetapkan oleh Pejabat Pembina Kepegawaian (PPK) atas usulan Pejabat yang Berwenang (PyB), sedangkan Ahli Utama ditetapkan oleh Presiden (Pasal 13).",
+              "Mengundurkan diri atau diberhentikan karena tidak memenuhi syarat jabatan tidak termasuk alasan yang otomatis memakai skema pengangkatan kembali Pasal 14 ayat (2)."
+            ],
+            "criticalPerspective": "Jebakan klasik persiapan kenaikan jenjang Ahli Pertama ke Ahli Muda adalah mendaftar uji kompetensi sebelum konversi Angka Kredit Kumulatif kenaikan jenjang terbit di sistem kepegawaian. Selain itu, pahami pula Pasal 17 ayat (2): ketiadaan lowongan formasi jenjang Ahli Muda tidak selalu menghentikan kenaikan pangkat reguler Anda selama AK Kumulatif dan uji kompetensi dipenuhi."
+          }
+        ]
+      },
+      "quizQuestions": [
+        {
+          "id": "q-d02-u01-01",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "Dalam tim pengawasan kampanye, Anda ditugaskan sebagai PKPP Ahli Pertama bersama rekan Ahli Muda. Pekerjaan mana yang merupakan ruang lingkup utama Anda menurut Pasal 7 ayat (3) huruf a PermenPAN-RB 10/2026?",
+          "options": [
+            { "key": "A", "text": "Menyusun analisis substantif dan draf rekomendasi teknis kepada pimpinan." },
+            { "key": "B", "text": "Melaksanakan identifikasi data, pengolahan informasi, dan penyiapan bahan pengawasan." },
+            { "key": "C", "text": "Merumuskan rekomendasi strategis lintas divisi tingkat kebijakan." },
+            { "key": "D", "text": "Menyusun desain besar dan peta jalan pengembangan sistem pengawasan." }
+          ],
+          "correctKey": "B",
+          "optionFeedback": {
+            "A": "Analisis substantif, telaah, dan rekomendasi teknis adalah ruang lingkup PKPP Ahli Muda (Pasal 7 ayat 3 huruf b).",
+            "C": "Analisis dan penyusunan rekomendasi strategis adalah ruang lingkup PKPP Ahli Madya (Pasal 7 ayat 3 huruf c).",
+            "D": "Desain besar (grand design) dan peta jalan (road map) adalah ruang lingkup PKPP Ahli Utama (Pasal 7 ayat 3 huruf d)."
+          },
+          "explanation": "Pasal 7 ayat (3) huruf a menetapkan [[term:Ahli Pertama]] melaksanakan identifikasi, pengolahan data dan informasi, serta penyiapan bahan.",
+          "clauseIds": ["permenpan-10-2026:p7"],
+          "linkedFlashcardId": "fc-d02-u01-01"
+        },
+        {
+          "id": "q-d02-u01-02",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "Seorang PKPP Ahli Pertama memiliki predikat kinerja Baik selama 1 tahun terakhir, tetapi Angka Kredit Kumulatif kenaikan jenjangnya baru tercapai 90%. Bisakah ia langsung mengikuti uji kompetensi promosi ke Ahli Muda menurut Pasal 12 ayat (5) PermenPAN-RB 10/2026?",
+          "options": [
+            { "key": "A", "text": "Bisa, asalkan memenuhi kekurangan 10% Angka Kredit setelah lulus uji kompetensi." },
+            { "key": "B", "text": "Tidak bisa, karena wajib memenuhi Angka Kredit Kumulatif kenaikan jenjang terlebih dahulu sebelum mengikuti uji kompetensi." },
+            { "key": "C", "text": "Bisa, karena predikat kinerja Baik sudah cukup menggantikan syarat Angka Kredit Kumulatif." },
+            { "key": "D", "text": "Tidak bisa, karena syarat pengalaman untuk promosi ke Ahli Muda minimal 8 tahun masa kerja." }
+          ],
+          "correctKey": "B",
+          "optionFeedback": {
+            "A": "Pasal 12 ayat (5) mensyaratkan Angka Kredit Kumulatif sudah terpenuhi sebelum mengikuti uji kompetensi, bukan dipenuhi menyusul.",
+            "C": "Pasal 12 ayat (3) menetapkan syarat promosi bersifat kumulatif: uji kompetensi, predikat kinerja min. baik 1 tahun terakhir, ijazah, dan AK Kumulatif.",
+            "D": "Pasal 12 ayat (3) mensyaratkan predikat kinerja minimal baik dalam 1 tahun terakhir dan terpenuhinya Angka Kredit Kumulatif, bukan 8 tahun."
+          },
+          "explanation": "Pasal 12 ayat (5) menegaskan uji kompetensi kenaikan jenjang hanya dapat diikuti [[exception:setelah]] memenuhi Angka Kredit Kumulatif kenaikan jenjang.",
+          "clauseIds": ["permenpan-10-2026:p12"],
+          "linkedFlashcardId": "fc-d02-u01-03"
+        },
+        {
+          "id": "q-d02-u01-03",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "type": "authority_match",
+          "targetRank": "ahli_muda",
+          "prompt": "Tentukan jenjang PKPP yang tepat untuk tugas berikut sesuai Pasal 7 ayat (3) PermenPAN-RB No. 10 Tahun 2026:",
+          "taskStatement": "Melaksanakan analisis substantif serta penyusunan telaah dan rekomendasi teknis pada ruang lingkup pengawasan tahapan Pemilu.",
+          "choices": [
+            { "rank": "ahli_pertama", "label": "PKPP Ahli Pertama" },
+            { "rank": "ahli_muda", "label": "PKPP Ahli Muda" },
+            { "rank": "ahli_madya", "label": "PKPP Ahli Madya" },
+            { "rank": "ahli_utama", "label": "PKPP Ahli Utama" }
+          ],
+          "correctRank": "ahli_muda",
+          "explanation": "Analisis substantif serta penyusunan telaah dan rekomendasi teknis adalah ruang lingkup [[term:PKPP Ahli Muda]] (Pasal 7 ayat 3 huruf b).",
+          "clauseIds": ["permenpan-10-2026:p7"],
+          "linkedFlashcardId": "fc-d02-u01-02"
+        },
+        {
+          "id": "q-d02-u01-04",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "Seorang PKPP Ahli Pertama bertugas di kabupaten perbatasan yang masuk kategori daerah rawan dan terpencil, lalu ia juga baru menamatkan studi S-2 yang relevan dengan tugas pengawasan. Bagaimana ketentuan tambahan Angka Kredit menurut Pasal 15 ayat (3)–(4) PermenPAN-RB 10/2026?",
+          "options": [
+            { "key": "A", "text": "Tambahan 25% untuk ijazah lebih tinggi diberikan untuk 1 kali penilaian, sedangkan tambahan 25% penugasan di daerah khusus diberikan untuk setiap kenaikan pangkat selama bertugas di sana." },
+            { "key": "B", "text": "Kedua tambahan 25% tersebut hanya dapat diambil salah satu dan hanya berlaku satu kali sepanjang masa karier PNS." },
+            { "key": "C", "text": "Tambahan ijazah lebih tinggi berlaku berulang setiap kenaikan pangkat, sedangkan tugas di daerah khusus hanya diberikan sekali saja." },
+            { "key": "D", "text": "Tambahan Angka Kredit hanya berlaku dalam sistem DUPAK lama PermenPAN-RB 41/2022 dan dihapus total dalam aturan baru." }
+          ],
+          "correctKey": "A",
+          "optionFeedback": {
+            "B": "Pasal 15 mengatur dua dasar tambahan berbeda pada ayat (3) dan ayat (4) dengan ketentuan frekuensi masing-masing.",
+            "C": "Terbalik: ijazah lebih tinggi diberikan untuk 1 kali penilaian (ayat 3), sedangkan daerah khusus berlaku untuk setiap kenaikan pangkat selama bertugas di daerah tersebut (ayat 4).",
+            "D": "Justru Pasal 15 ayat (3)–(4) PermenPAN-RB No. 10 Tahun 2026 sendiri yang secara eksplisit menetapkan kedua tambahan 25% tersebut."
+          },
+          "explanation": "Pasal 15 membedakan tambahan [[deadline:25%]] ijazah lebih tinggi (1 kali penilaian) dan [[deadline:25%]] penugasan daerah terpencil/rawan/konflik (setiap kenaikan pangkat selama bertugas).",
+          "clauseIds": ["permenpan-10-2026:p15"],
+          "linkedFlashcardId": "fc-d02-u01-04"
+        },
+        {
+          "id": "q-d02-u01-05",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "PKPP Ahli Pertama telah memenuhi Angka Kredit Kumulatif untuk kenaikan pangkat sekaligus kenaikan jenjang serta memenuhi standar kompetensi Ahli Muda, namun belum tersedia lowongan jabatan Ahli Muda di unit kerjanya. Apa solusi hukum dalam Pasal 17 ayat (2) PermenPAN-RB 10/2026?",
+          "options": [
+            { "key": "A", "text": "Ia dapat diberikan kenaikan pangkat 1 tingkat lebih tinggi setelah mengikuti dan lulus uji kompetensi." },
+            { "key": "B", "text": "Kenaikan pangkatnya dibekukan permanen sampai ia pindah ke Bawaslu provinsi lain yang punya formasi." },
+            { "key": "C", "text": "Ia wajib diberhentikan dari Jabatan Fungsional PKPP menjadi pelaksana umum terlebih dahulu." },
+            { "key": "D", "text": "Ia otomatis diangkat sebagai Ahli Muda tanpa memerlukan penetapan PPK." }
+          ],
+          "correctKey": "A",
+          "optionFeedback": {
+            "B": "Pasal 17 ayat (2) secara khusus memberi jalan agar pegawai tidak mandek pangkat akibat belum tersedianya lowongan jenjang jabatan.",
+            "C": "Pemberhentian sementara dari jabatan bukan syarat kenaikan pangkat saat formasi jenjang belum tersedia.",
+            "D": "Pengangkatan kenaikan jenjang tetap mensyaratkan ketersediaan kebutuhan/lowongan jenjang jabatan yang akan diduduki."
+          },
+          "explanation": "Pasal 17 ayat (2) memungkinkan [[term:kenaikan pangkat]] 1 tingkat lebih tinggi setelah lulus uji kompetensi walau lowongan jenjang berikutnya belum tersedia.",
+          "clauseIds": ["permenpan-10-2026:p17"],
+          "linkedFlashcardId": "fc-d02-u01-05"
+        }
+      ],
+      "caseScenarios": [
+        {
+          "id": "case-d02-u01-01",
+          "caseCode": "KASUS-D02-01",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "targetRank": "ahli_pertama",
+          "title": "Batas Peran di Tim Kerja & Perencanaan Kenaikan Jenjang",
+          "isFictionalized": true,
+          "entryNodeId": "node-1",
+          "clauseIds": ["permenpan-10-2026:p7", "permenpan-10-2026:p12", "permenpan-10-2026:p17"],
+          "nodes": {
+            "node-1": {
+              "stepNumber": 1,
+              "situationText": "Pimpinan unit fiktif menugaskan tim menyusun bahan rapat pemetaan kerawanan kampanye. Anda (PKPP Ahli Pertama) menerima data mentah dari 12 kecamatan, dan seorang rekan struktural meminta Anda sekalian menandatangani konsep akhir rekomendasi teknis kebijakan agar cepat dibawa ke rapat pleno komisioner.",
+              "attachments": [
+                {
+                  "id": "att-pkpp-1",
+                  "title": "Disposisi pembagian kerja tim",
+                  "kind": "catatan",
+                  "summary": "Anggota tim terdiri dari 1 PKPP Ahli Pertama (Anda) dan 1 PKPP Ahli Muda yang sedang menunggu bahan olahan data kecamatan."
+                }
+              ],
+              "choices": [
+                {
+                  "id": "ch-1a",
+                  "label": "Identifikasi kerawanan, olah data 12 kecamatan, dan siapkan matriks bahan pengawasan untuk ditelaah serta disusun rekomendasi teknisnya oleh PKPP Ahli Muda.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Bahan tersaji akurat, rekan Ahli Muda langsung menyusun telaah dan rekomendasi teknisnya, dan dokumen tim selaras Pasal 7 PermenPAN-RB 10/2026.",
+                  "sopFeedback": "Tepat. Sesuai pembagian ruang lingkup kerja PKPP Ahli Pertama vs Ahli Muda pada Pasal 7 ayat (3) huruf a–b.",
+                  "clauseIds": ["permenpan-10-2026:p7"],
+                  "nextNodeId": "node-2a"
+                },
+                {
+                  "id": "ch-1b",
+                  "label": "Langsung susun rekomendasi teknis final dan lewati koordinasi telaah dengan Ahli Muda agar berkas lebih cepat naik ke pimpinan.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Draf rekomendasi kurang tajam secara substantif dan melewati alur telaah teknis yang menjadi porsi PKPP Ahli Muda.",
+                  "sopFeedback": "Kurang tepat. Penyiapan bahan dan pengolahan data berada di Ahli Pertama, sedangkan telaah dan rekomendasi teknis adalah peran Ahli Muda.",
+                  "clauseIds": ["permenpan-10-2026:p7"],
+                  "nextNodeId": "node-2b"
+                }
+              ]
+            },
+            "node-2a": {
+              "stepNumber": 2,
+              "situationText": "Setahun berjalan dengan predikat kinerja Baik, Anda berencana mengajukan promosi ke PKPP Ahli Muda. Angka Kredit Kumulatif Anda saat ini baru mencapai 95% dari ambang batas kenaikan jenjang, sementara jadwal uji kompetensi dibuka minggu depan. Apa langkah yang sesuai aturan?",
+              "attachments": [
+                {
+                  "id": "att-pkpp-2",
+                  "title": "Catatan kepegawaian pribadi",
+                  "kind": "dokumen",
+                  "summary": "Ijazah S-1, predikat kinerja Baik 1 tahun terakhir, Angka Kredit Kumulatif tercapai 95% dari syarat kenaikan jenjang."
+                }
+              ],
+              "choices": [
+                {
+                  "id": "ch-2a",
+                  "label": "Tunda pengusulan uji kompetensi sampai konversi Angka Kredit Kumulatif kenaikan jenjang terpenuhi 100% sesuai Pasal 12 ayat (5).",
+                  "isSopCompliant": true,
+                  "consequenceText": "Berkas pengusulan uji kompetensi memenuhi seluruh syarat administratif saat diajukan ke Instansi Pembina (Sekjen Bawaslu).",
+                  "sopFeedback": "Tepat. Pasal 12 ayat (5) menetapkan uji kompetensi baru dapat diikuti setelah Angka Kredit Kumulatif kenaikan jenjang terpenuhi.",
+                  "clauseIds": ["permenpan-10-2026:p12", "permenpan-10-2026:p18"],
+                  "nextNodeId": null
+                },
+                {
+                  "id": "ch-2b",
+                  "label": "Daftar uji kompetensi minggu depan dulu sambil menunggu penilaian konversi Angka Kredit berikutnya turun.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Usulan dikembalikan secara administratif karena syarat Angka Kredit Kumulatif belum terpenuhi sebelum pendaftaran uji kompetensi.",
+                  "sopFeedback": "Keliru. Berbeda dari skema lama, Pasal 12 ayat (5) mewajibkan Angka Kredit Kumulatif terpenuhi lebih dulu sebelum mengikuti uji kompetensi.",
+                  "clauseIds": ["permenpan-10-2026:p12"],
+                  "nextNodeId": null
+                }
+              ]
+            },
+            "node-2b": {
+              "stepNumber": 2,
+              "situationText": "Rekan Ahli Muda mengingatkan agar pembagian kerja dikembalikan ke porsi masing-masing sesuai Pasal 7. Di sisi lain, Anda sedang bersiap untuk promosi ke Ahli Muda pada periode berikutnya dengan Angka Kredit Kumulatif baru mencapai 95%. Bagaimana sikap Anda?",
+              "choices": [
+                {
+                  "id": "ch-2ra",
+                  "label": "Perbaiki matriks bahan awal untuk Ahli Muda, lalu penuhi 100% Angka Kredit Kumulatif lebih dulu sebelum mendaftar uji kompetensi.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Kinerja tim kembali selaras SOP dan persiapan administrasi promosi ke Ahli Muda terjaga tertib.",
+                  "sopFeedback": "Tepat. Selaras Pasal 7 ayat (3) dan Pasal 12 ayat (5) PermenPAN-RB 10/2026.",
+                  "clauseIds": ["permenpan-10-2026:p7", "permenpan-10-2026:p12"],
+                  "nextNodeId": null
+                },
+                {
+                  "id": "ch-2rb",
+                  "label": "Tetap ajukan diri mengikuti uji kompetensi minggu depan karena predikat kinerja tahun terakhir sudah bernilai Baik.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Pengusulan ditolak karena predikat kinerja saja tidak menggugurkan syarat keterpenuhan Angka Kredit Kumulatif sebelum uji kompetensi.",
+                  "sopFeedback": "Keliru. Syarat kenaikan jenjang bersifat kumulatif dan wajib memenuhi Angka Kredit terlebih dahulu (Pasal 12 ayat 3 & 5).",
+                  "clauseIds": ["permenpan-10-2026:p12"],
+                  "nextNodeId": null
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-d02-u01-01",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "factType": "authority",
+          "frontPrompt": "Apa 3 ruang lingkup kegiatan PKPP Ahli Pertama menurut Pasal 7 ayat (3) PermenPAN-RB 10/2026?",
+          "backHighlight": "Identifikasi, pengolahan data, penyiapan bahan",
+          "backContext": "Berlaku pada 4 lingkup: pencegahan, pengawasan tahapan, penanganan pelanggaran, dan sengketa proses.",
+          "clauseIds": ["permenpan-10-2026:p7"]
+        },
+        {
+          "id": "fc-d02-u01-02",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "factType": "authority",
+          "frontPrompt": "Apa perbedaan utama ruang lingkup PKPP Ahli Muda dibanding Ahli Pertama?",
+          "backHighlight": "Analisis substantif & rekomendasi teknis",
+          "backContext": "Ahli Muda menyusun telaah dan rekomendasi teknis berdasarkan bahan olahan Ahli Pertama.",
+          "clauseIds": ["permenpan-10-2026:p7"]
+        },
+        {
+          "id": "fc-d02-u01-03",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "factType": "exception",
+          "frontPrompt": "Kapan PKPP dapat mengikuti uji kompetensi promosi kenaikan jenjang menurut Pasal 12 ayat (5)?",
+          "backHighlight": "Setelah Angka Kredit Kumulatif terpenuhi",
+          "backContext": "Ditambah predikat kinerja minimal Baik 1 tahun terakhir dan kualifikasi pendidikan sesuai jenjang.",
+          "clauseIds": ["permenpan-10-2026:p12"]
+        },
+        {
+          "id": "fc-d02-u01-04",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "factType": "deadline",
+          "frontPrompt": "Apa syarat pengalaman perpindahan jabatan ke PKPP (Pasal 11) dan tambahan AK daerah khusus (Pasal 15)?",
+          "backHighlight": "Pengalaman min. 2 tahun · Tambahan AK 25%",
+          "backContext": "Perpindahan butuh pengalaman 2 tahun & predikat baik 2 tahun; tugas di daerah khusus mendapat tambahan AK 25% tiap naik pangkat.",
+          "clauseIds": ["permenpan-10-2026:p11", "permenpan-10-2026:p15"]
+        },
+        {
+          "id": "fc-d02-u01-05",
+          "domainId": "d02-uraian-tugas-pkpp",
+          "unitId": "d02-u01-batas-wewenang-jenjang",
+          "factType": "exception",
+          "frontPrompt": "Apa solusi Pasal 17 ayat (2) jika AK kenaikan pangkat & jenjang cukup tetapi lowongan jenjang belum tersedia?",
+          "backHighlight": "Bisa naik pangkat 1 tingkat setelah lulus ukom",
+          "backContext": "Berlaku bila PKPP memenuhi AK Kumulatif dan kualifikasi kompetensi pada jenjang yang akan diduduki.",
+          "clauseIds": ["permenpan-10-2026:p17"]
+        }
+      ]
+    }
+  ],
+  "moduleMasteryCheck": {
+    "id": "check-d02",
+    "domainId": "d02-uraian-tugas-pkpp",
+    "passScorePercent": 80,
+    "questionIds": ["q-d02-u01-01", "q-d02-u01-02", "q-d02-u01-03", "q-d02-u01-04", "q-d02-u01-05"],
+    "caseScenarioId": "case-d02-u01-01"
+  }
+}

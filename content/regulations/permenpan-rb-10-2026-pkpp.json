@@ -1,0 +1,370 @@
+{
+  "id": "permenpan-10-2026",
+  "shortTitle": "PermenPAN-RB No. 10 Tahun 2026 (PKPP)",
+  "officialTitle": "Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Republik Indonesia Nomor 10 Tahun 2026 tentang Jabatan Fungsional Penata Kelola Pengawasan Pemilihan Umum",
+  "layer": "permenpan_pkpp",
+  "number": "10",
+  "year": 2026,
+  "effectiveDate": "2026-07-08",
+  "status": "berlaku",
+  "sourceUrl": "https://peraturan.bpk.go.id/Details/351341/permen-panrb-no-10-tahun-2026",
+  "verificationStatus": "draft",
+  "notes": "Diekstrak verbatim dari sources/01-permenpan-rb-10-2026-pkpp.pdf (ditetapkan 6 Juli 2026, diundangkan 8 Juli 2026, BN 2026 No. 455). Mencabut PermenPAN-RB No. 41 Tahun 2022 (Pasal 21). Ubah verificationStatus ke 'verified' setelah ditinjau pengguna.",
+  "clauses": [
+    {
+      "id": "permenpan-10-2026:p1",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 1",
+      "sectionTitle": "Ketentuan Umum (Definisi)",
+      "verbatimText": "Dalam Peraturan Menteri ini yang dimaksud dengan:\n1. Aparatur Sipil Negara yang selanjutnya disingkat ASN adalah profesi bagi pegawai negeri sipil dan pegawai pemerintah dengan perjanjian kerja yang bekerja pada instansi pemerintah.\n2. Pegawai Negeri Sipil yang selanjutnya disingkat PNS adalah warga negara Indonesia yang memenuhi syarat tertentu, diangkat sebagai Pegawai Negeri Sipil secara tetap oleh Pejabat Pembina Kepegawaian untuk menduduki jabatan pemerintahan.\n3. Jabatan Fungsional adalah sekelompok jabatan yang berisi fungsi dan tugas berkaitan dengan pelayanan fungsional yang berdasarkan pada keahlian dan keterampilan tertentu.\n4. Jabatan Fungsional Penata Kelola Pengawasan Pemilihan Umum yang selanjutnya disebut Jabatan Fungsional PKPP adalah jabatan yang mempunyai tugas dan ruang lingkup kegiatan untuk melaksanakan pengelolaan pengawasan di bidang pemilihan umum.\n5. Pejabat Fungsional Penata Kelola Pengawasan Pemilihan Umum yang selanjutnya disebut PKPP adalah PNS yang diberikan tugas, tanggung jawab, dan wewenang untuk melaksanakan pengelolaan pengawasan di bidang pemilihan umum.\n6. Pejabat yang Berwenang yang selanjutnya disingkat PyB adalah pejabat yang mempunyai kewenangan melaksanakan proses pengangkatan, pemindahan, dan pemberhentian pegawai ASN sesuai dengan ketentuan peraturan perundang-undangan.\n7. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi yang merupakan lingkup urusan pemerintahan di bidang aparatur negara.\n8. Pejabat Pembina Kepegawaian yang selanjutnya disingkat PPK adalah pejabat yang mempunyai kewenangan menetapkan pengangkatan, pemindahan dan pemberhentian pegawai ASN, dan pembinaan manajemen ASN di instansi pemerintah sesuai dengan ketentuan peraturan perundang-undangan.\n9. Unit Organisasi adalah bagian dari struktur organisasi yang dapat dipimpin oleh pejabat pimpinan tinggi madya, pejabat pimpinan tinggi pratama, pejabat administrator, pejabat pengawas, atau pejabat fungsional yang diangkat untuk memimpin suatu unit kerja mandiri berdasarkan ketentuan peraturan perundang-undangan.\n10. Badan Pengawas Pemilihan Umum yang selanjutnya disebut Bawaslu adalah lembaga penyelenggaraan pemilihan umum yang mengawasi penyelenggaraan pemilihan umum di seluruh wilayah Negara Kesatuan Republik Indonesia.\n11. Kesekretariatan Bawaslu adalah Sekretariat Jenderal, Sekretariat Bawaslu Provinsi, Sekretariat Panitia Pengawas Pemilihan Umum Provinsi Aceh, Sekretariat Bawaslu Kabupaten/Kota, dan Sekretariat Panitia Pengawas Pemilihan Umum Kabupaten/Kota di wilayah Aceh.\n12. Ekspektasi Kinerja yang selanjutnya disebut Ekspektasi adalah harapan atas hasil kerja dan perilaku kerja pegawai ASN.\n13. Angka Kredit adalah nilai kuantitatif dari kinerja PKPP.\n14. Angka Kredit Kumulatif adalah akumulasi nilai Angka Kredit yang harus dicapai oleh PKPP sebagai salah satu syarat kenaikan pangkat dan jabatan.",
+      "steSummary": "Menetapkan definisi istilah baku Jabatan Fungsional PKPP, Bawaslu, Kesekretariatan Bawaslu, Ekspektasi Kinerja, dan Angka Kredit.",
+      "keywords": [
+        "definisi",
+        "pkpp",
+        "bawaslu",
+        "kesekretariatan bawaslu",
+        "ekspektasi kinerja",
+        "angka kredit"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p2",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 2",
+      "sectionTitle": "Status Jabatan Karier PNS",
+      "verbatimText": "Jabatan Fungsional PKPP merupakan jabatan karier PNS.",
+      "steSummary": "Menetapkan Jabatan Fungsional PKPP sebagai jabatan karier PNS.",
+      "keywords": [
+        "jabatan karier",
+        "pns",
+        "pkpp"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p3",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 3",
+      "sectionTitle": "Kedudukan dan Tanggung Jawab PKPP",
+      "verbatimText": "(1) PKPP berkedudukan sebagai pelaksana teknis fungsional di bidang pengelolaan pengawasan pemilihan umum pada Kesekretariatan Bawaslu.\n(2) PKPP sebagaimana dimaksud pada ayat (1) berkedudukan di bawah dan bertanggung jawab secara langsung kepada pejabat pimpinan tinggi madya, pejabat pimpinan tinggi pratama, pejabat administrator, atau pejabat pengawas yang memiliki keterkaitan dengan pelaksanaan tugas Jabatan Fungsional PKPP.\n(3) Dalam hal Unit Organisasi dipimpin oleh pejabat fungsional, PKPP sebagaimana dimaksud pada ayat (1) dapat berkedudukan di bawah dan bertanggung jawab secara langsung kepada pejabat fungsional lain yang memimpin Unit Organisasi.",
+      "steSummary": "PKPP berkedudukan sebagai pelaksana teknis fungsional pada Kesekretariatan Bawaslu dan bertanggung jawab langsung kepada pimpinan unit.",
+      "keywords": [
+        "kedudukan",
+        "tanggung jawab",
+        "kesekretariatan bawaslu",
+        "pelaksana teknis fungsional"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p4",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 4",
+      "sectionTitle": "Klasifikasi dan Rumpun Jabatan",
+      "verbatimText": "Jabatan Fungsional PKPP termasuk dalam klasifikasi/rumpun jabatan manajemen.",
+      "steSummary": "Jabatan Fungsional PKPP masuk dalam klasifikasi rumpun jabatan manajemen.",
+      "keywords": [
+        "klasifikasi",
+        "rumpun manajemen"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p5",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 5",
+      "sectionTitle": "Kategori Keahlian dan Jenjang Jabatan",
+      "verbatimText": "(1) Jabatan Fungsional PKPP merupakan Jabatan Fungsional kategori keahlian.\n(2) Jenjang Jabatan Fungsional PKPP sebagaimana dimaksud pada ayat (1) terdiri atas:\na. PKPP ahli pertama;\nb. PKPP ahli muda;\nc. PKPP ahli madya; dan\nd. PKPP ahli utama.",
+      "steSummary": "Jabatan Fungsional PKPP termasuk kategori keahlian dengan 4 jenjang: Ahli Pertama, Ahli Muda, Ahli Madya, dan Ahli Utama.",
+      "keywords": [
+        "kategori keahlian",
+        "jenjang jabatan",
+        "ahli pertama",
+        "ahli muda",
+        "ahli madya",
+        "ahli utama"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p6",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 6",
+      "sectionTitle": "Jenjang Pangkat PKPP",
+      "verbatimText": "Jenjang pangkat untuk Jabatan Fungsional PKPP sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "Jenjang pangkat Jabatan Fungsional PKPP mengikuti ketentuan peraturan perundang-undangan.",
+      "keywords": [
+        "jenjang pangkat",
+        "pkpp"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p7",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 7",
+      "sectionTitle": "Tugas Jabatan dan Ruang Lingkup Kegiatan per Jenjang",
+      "verbatimText": "(1) Tugas Jabatan Fungsional PKPP yaitu melaksanakan kegiatan pengelolaan pengawasan di bidang pemilihan umum.\n(2) Tugas Jabatan Fungsional PKPP sebagaimana dimaksud pada ayat (1) dilaksanakan dengan memperhatikan ruang lingkup kegiatan meliputi:\na. pencegahan potensi pelanggaran dan sengketa proses pemilihan umum;\nb. pengawasan tahapan pemilihan umum;\nc. penanganan pelanggaran pemilihan umum; dan\nd. penyelesaian sengketa proses pemilihan umum.\n(3) Ruang lingkup kegiatan sebagaimana dimaksud pada ayat (2) pada setiap jenjang Jabatan Fungsional PKPP meliputi:\na. PKPP ahli pertama melaksanakan identifikasi, pengolahan data dan informasi, serta penyiapan bahan di bidang pengelolaan pengawasan pemilihan umum;\nb. PKPP ahli muda melaksanakan analisis substantif, serta penyusunan telaah dan rekomendasi teknis di bidang pengelolaan pengawasan pemilihan umum;\nc. PKPP ahli madya melaksanakan analisis, dan penyusunan rekomendasi strategis di bidang pengelolaan pengawasan pemilihan umum; dan\nd. PKPP ahli utama melaksanakan penyusunan desain besar (grand design) dan peta jalan (road map) pengembangan sistem pengelolaan pengawasan pemilihan umum, pengembangan inovasi dan sinergi nasional dalam pengelolaan pengawasan pemilihan umum, serta penjaminan mutu kinerja organisasi.\n(4) Selain tugas yang dilaksanakan dengan memperhatikan ruang lingkup kegiatan sebagaimana dimaksud pada ayat (3), Jabatan Fungsional PKPP dapat diberikan tugas lainnya sesuai dengan ketentuan peraturan perundang-undangan.\n(5) Tugas, ruang lingkup kegiatan, dan tugas lainnya dilaksanakan untuk memenuhi Ekspektasi Kinerja pada Kesekretariatan Bawaslu guna pencapaian target organisasi.\n(6) Ekspektasi sebagaimana dimaksud pada ayat (5) ditetapkan berdasarkan prinsip pengelolaan kinerja pegawai ASN sesuai dengan ketentuan peraturan perundang-undangan.\n(7) Dalam hal kegiatan Jabatan Fungsional PKPP mensyaratkan sertifikasi, Jabatan Fungsional PKPP harus memiliki sertifikat sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "Mengatur 4 ruang lingkup pengawasan pemilu serta batas tugas spesifik tiap jenjang dari Ahli Pertama hingga Ahli Utama.",
+      "keywords": [
+        "tugas jabatan",
+        "ruang lingkup",
+        "pencegahan",
+        "pengawasan tahapan",
+        "penanganan pelanggaran",
+        "sengketa proses",
+        "ahli pertama",
+        "ahli muda",
+        "ahli madya",
+        "ahli utama",
+        "identifikasi",
+        "pengolahan data",
+        "penyiapan bahan"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p8",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 8",
+      "sectionTitle": "Indikator dan Pedoman Perhitungan Kebutuhan PNS",
+      "verbatimText": "(1) Penetapan kebutuhan PNS dalam Jabatan Fungsional PKPP dihitung dan ditentukan berdasarkan indikator:\na. indeks kerawanan pemilihan umum berdasarkan perhitungan instansi pembina;\nb. jumlah program pencegahan dan strategi pencegahan pelanggaran dan sengketa proses pemilihan umum;\nc. jumlah kegiatan pengawasan tahapan pemilihan umum;\nd. jumlah penanganan pelanggaran pemilihan umum;\ne. jumlah penyelesaian sengketa proses pemilihan umum; dan\nf. jumlah wilayah pengelolaan pengawasan pemilihan umum yang ditetapkan oleh Kesekretariatan Bawaslu.\n(2) Pedoman perhitungan kebutuhan Jabatan Fungsional PKPP sebagaimana dimaksud ayat (1) ditetapkan oleh Sekretaris Jenderal Bawaslu setelah mendapatkan persetujuan dari Menteri.\n(3) Pengangkatan dalam Jabatan Fungsional PKPP tidak dapat dilakukan sebelum pedoman perhitungan kebutuhan Jabatan Fungsional PKPP sebagaimana dimaksud pada ayat (2) ditetapkan.",
+      "steSummary": "Penetapan kebutuhan PKPP dihitung berdasarkan 6 indikator dan pedoman dari Sekjen Bawaslu dengan persetujuan Menteri.",
+      "keywords": [
+        "kebutuhan pns",
+        "indeks kerawanan",
+        "pedoman formasi",
+        "sekjen bawaslu"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p9",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 9",
+      "sectionTitle": "Jalur Pengangkatan Jabatan Fungsional PKPP",
+      "verbatimText": "Pengangkatan PNS dalam Jabatan Fungsional PKPP dapat dilakukan melalui:\na. pengangkatan pertama;\nb. perpindahan dari jabatan lain; dan\nc. promosi.",
+      "steSummary": "Pengangkatan PKPP dilakukan melalui pengangkatan pertama, perpindahan dari jabatan lain, dan promosi.",
+      "keywords": [
+        "pengangkatan",
+        "pengangkatan pertama",
+        "perpindahan",
+        "promosi"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p10",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 10",
+      "sectionTitle": "Persyaratan Pengangkatan Pertama",
+      "verbatimText": "(1) Pengangkatan dalam Jabatan Fungsional PKPP melalui pengangkatan pertama sebagaimana dimaksud dalam Pasal 9 huruf a harus memenuhi persyaratan:\na. berstatus PNS;\nb. memiliki integritas dan moralitas yang baik;\nc. sehat jasmani dan rohani;\nd. memiliki predikat kinerja paling rendah bernilai baik dalam 1 (satu) tahun terakhir; dan\ne. berijazah paling rendah:\n1. S-1 (strata satu) atau D-IV (diploma empat) sesuai dengan kualifikasi di rumpun ilmu sosial, rumpun ilmu terapan, dan rumpun ilmu humaniora bagi Jabatan Fungsional PKPP ahli pertama; dan\n2. S-3 (strata tiga) sesuai dengan kualifikasi di rumpun ilmu sosial, rumpun ilmu terapan, dan rumpun ilmu humaniora bagi Jabatan Fungsional PKPP ahli muda.\n(2) Pengangkatan pertama sebagaimana dimaksud pada ayat (1) merupakan pengangkatan untuk mengisi lowongan kebutuhan jabatan dari calon PNS bagi:\na. Jabatan Fungsional PKPP pada jenjang ahli pertama; atau\nb. Jabatan Fungsional PKPP pada jenjang ahli muda.\n(3) Pengangkatan pertama sebagaimana dimaksud pada ayat (2) harus mencantumkan nomenklatur Jabatan Fungsional PKPP dalam keputusan pengangkatan calon PNS dan diberikan kelas jabatan sesuai dengan ketentuan peraturan perundang-undangan.\n(4) Penetapan kebutuhan untuk pengangkatan pertama sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.\n(5) Sekretaris Jenderal Bawaslu menyusun dan menyampaikan rincian kualifikasi pendidikan kepada Menteri sebagai rekomendasi kualifikasi pendidikan dalam pengangkatan Jabatan Fungsional PKPP melalui pengangkatan pertama.",
+      "steSummary": "Mengatur syarat pengangkatan pertama dari CPNS, termasuk ijazah minimal S-1/D-IV untuk Ahli Pertama dan S-3 untuk Ahli Muda.",
+      "keywords": [
+        "pengangkatan pertama",
+        "cpns",
+        "syarat ijazah",
+        "s-1",
+        "d-iv",
+        "s-3"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p11",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 11",
+      "sectionTitle": "Persyaratan Perpindahan dari Jabatan Lain",
+      "verbatimText": "(1) Pengangkatan dalam Jabatan Fungsional PKPP melalui perpindahan dari jabatan lain sebagaimana dimaksud dalam Pasal 9 huruf b harus memenuhi persyaratan:\na. berstatus PNS;\nb. memiliki integritas dan moralitas yang baik;\nc. sehat jasmani dan rohani;\nd. mengikuti dan lulus uji kompetensi sesuai dengan ketentuan peraturan perundang-undangan;\ne. memiliki pengalaman dalam pelaksanaan tugas di bidang pengelolaan pengawasan pemilihan umum paling singkat 2 (dua) tahun;\nf. memiliki predikat kinerja paling rendah bernilai baik dalam 2 (dua) tahun terakhir;\ng. berijazah paling rendah:\n1. S-1 (strata satu) atau D-IV (diploma empat) pada rumpun ilmu sosial, rumpun ilmu terapan, rumpun ilmu humaniora, atau rumpun lain yang relevan, yang ditetapkan oleh Instansi Pembina sesuai dengan tugas Jabatan Fungsional PKPP ahli pertama dan Jabatan Fungsional PKPP ahli muda; dan\n2. S-2 (strata dua) pada rumpun ilmu sosial, rumpun ilmu terapan, rumpun ilmu humaniora, atau rumpun lain yang relevan, yang ditetapkan oleh Instansi Pembina sesuai dengan tugas Jabatan Fungsional PKPP ahli madya dan Jabatan Fungsional PKPP ahli utama; dan\nh. berusia paling tinggi:\n1. 53 (lima puluh tiga) tahun untuk Jabatan Fungsional PKPP ahli pertama dan Jabatan Fungsional PKPP ahli muda;\n2. 55 (lima puluh lima) tahun untuk Jabatan Fungsional PKPP ahli madya; dan\n3. 60 (enam puluh) tahun untuk Jabatan Fungsional PKPP ahli utama bagi PNS yang telah menduduki jabatan pimpinan tinggi.\n(2) Pengangkatan dalam Jabatan Fungsional PKPP melalui perpindahan dari jabatan lain dilaksanakan bagi:\na. pejabat pimpinan tinggi utama, pejabat pimpinan tinggi madya, pejabat pimpinan tinggi pratama ke dalam Jabatan Fungsional PKPP ahli utama;\nb. pejabat administrator ke dalam Jabatan Fungsional PKPP ahli madya;\nc. pejabat pengawas ke dalam Jabatan Fungsional PKPP ahli muda; dan\nd. pejabat pelaksana ke dalam Jabatan Fungsional PKPP ahli pertama.\n(3) Selain perpindahan sebagaimana dimaksud pada ayat (2), perpindahan juga dilaksanakan antar Jabatan Fungsional dalam jenjang yang setara dengan ketentuan:\na. perpindahan Jabatan Fungsional ahli utama lain ke dalam Jabatan Fungsional PKPP ahli utama paling tinggi berusia 63 (enam puluh tiga) tahun;\nb. perpindahan Jabatan Fungsional jenjang ahli pertama, ahli muda dan ahli madya lain ke dalam Jabatan Fungsional PKPP ahli pertama, Jabatan Fungsional PKPP ahli muda, dan Jabatan Fungsional PKPP ahli madya paling tinggi berusia 1 (satu) tahun sebelum batas usia pensiun jabatan yang diduduki; dan\nc. perpindahan antar Jabatan Fungsional wajib memperhatikan kesesuaian kualifikasi kompetensi dan pengalaman bidang tugas serta kebutuhan organisasi.\n(4) Dalam hal penataan birokrasi atau kebutuhan strategis organisasi, persyaratan pengalaman sebagaimana dimaksud pada ayat (1) huruf e dapat dipertimbangkan menjadi paling singkat 1 (satu) tahun secara kumulatif.\n(5) Pengusulan untuk pengangkatan Jabatan Fungsional PKPP ahli utama dilaksanakan paling lama 1 (satu) tahun sebelum batas persyaratan usia sebagaimana pada ayat (1) huruf h angka 3.\n(6) Pengangkatan Jabatan Fungsional PKPP melalui perpindahan dari jabatan lain harus mempertimbangkan ketersediaan lowongan kebutuhan.\n(7) Penetapan kebutuhan untuk pengangkatan melalui perpindahan sebagaimana dimaksud pada ayat (6) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.\n(8) Sekretaris Jenderal Bawaslu menyusun dan menyampaikan rincian kualifikasi pendidikan kepada Menteri sebagai rekomendasi kualifikasi pendidikan dalam pengangkatan Jabatan Fungsional PKPP melalui perpindahan dari jabatan lain.",
+      "steSummary": "Mengatur syarat perpindahan dari jabatan lain, pengalaman minimal 2 tahun, batas usia, dan perpindahan antarjabatan fungsional.",
+      "keywords": [
+        "perpindahan jabatan",
+        "uji kompetensi",
+        "pengalaman 2 tahun",
+        "batas usia"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p12",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 12",
+      "sectionTitle": "Persyaratan Promosi dan Kenaikan Jenjang",
+      "verbatimText": "(1) Pengangkatan dalam Jabatan Fungsional PKPP melalui promosi sebagaimana dimaksud dalam Pasal 9 huruf c dilaksanakan melalui:\na. promosi ke dalam atau dari Jabatan Fungsional PKPP; dan\nb. kenaikan jenjang Jabatan Fungsional PKPP.\n(2) Pengangkatan dalam Jabatan Fungsional PKPP melalui promosi sebagaimana dimaksud pada ayat (1) huruf a harus memenuhi persyaratan:\na. berijazah paling rendah:\n1. S-1 (strata satu) atau D-IV (diploma empat) pada rumpun ilmu sosial, rumpun ilmu terapan, rumpun ilmu humaniora, atau rumpun lain yang relevan, yang ditetapkan oleh instansi pembina sesuai dengan tugas Jabatan Fungsional PKPP ahli pertama dan Jabatan Fungsional PKPP ahli muda; atau\n2. S-2 (strata dua) pada rumpun ilmu sosial, rumpun ilmu terapan, rumpun ilmu humaniora, atau rumpun lain yang relevan, yang ditetapkan oleh instansi pembina sesuai dengan tugas Jabatan Fungsional PKPP ahli madya dan Jabatan Fungsional PKPP ahli utama;\nb. mengikuti dan lulus uji kompetensi sesuai dengan ketentuan peraturan perundang-undangan;\nc. memiliki predikat kinerja paling rendah bernilai sangat baik dalam 2 (dua) tahun terakhir;\nd. memiliki rekam jejak yang baik;\ne. tidak sedang menjalani proses hukuman disiplin PNS;\nf. tidak pernah dikenakan hukuman karena melakukan pelanggaran kode etik dan profesi PNS dalam kurun waktu 3 (tiga) tahun terakhir; dan\ng. tidak pernah dikenakan hukuman disiplin PNS tingkat sedang atau berat dalam kurun waktu 3 (tiga) tahun terakhir.\n(3) Promosi untuk kenaikan jenjang Jabatan Fungsional PKPP sebagaimana dimaksud pada ayat (1) huruf b harus memenuhi persyaratan:\na. memenuhi Angka Kredit Kumulatif kenaikan jenjang jabatan;\nb. mengikuti dan lulus uji kompetensi sesuai dengan ketentuan peraturan perundang-undangan;\nc. memiliki predikat kinerja paling rendah bernilai baik dalam 1 (satu) tahun terakhir; dan\nd. berijazah paling rendah:\n1. S-1 (strata satu) atau D-IV (diploma empat) pada rumpun ilmu sosial, rumpun ilmu terapan, rumpun ilmu humaniora, atau rumpun lain yang relevan, yang ditetapkan oleh Instansi Pembina sesuai dengan tugas Jabatan Fungsional PKPP ahli pertama dan Jabatan Fungsional PKPP ahli muda; atau\n2. S-2 (strata dua) pada rumpun ilmu sosial, rumpun ilmu terapan, rumpun ilmu humaniora, atau rumpun lain yang relevan, yang ditetapkan oleh Instansi Pembina sesuai dengan tugas Jabatan Fungsional PKPP ahli madya dan Jabatan Fungsional PKPP ahli utama.\n(4) Promosi sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan pertimbangan rekomendasi tim penilai kinerja.\n(5) Uji kompetensi sebagaimana dimaksud pada ayat (3) huruf b dapat diikuti setelah PKPP memenuhi Angka Kredit Kumulatif kenaikan jenjang jabatan sebagaimana dimaksud pada ayat (3) huruf a.\n(6) Angka Kredit Kumulatif dan mekanisme kenaikan jenjang jabatan sebagaimana dimaksud pada ayat (3) huruf a dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.\n(7) Pengangkatan dalam Jabatan Fungsional PKPP melalui promosi sebagaimana dimaksud pada ayat (1) dilakukan dengan mempertimbangkan lowongan kebutuhan jabatan untuk jenjang Jabatan Fungsional PKPP yang akan diduduki.\n(8) Penetapan kebutuhan untuk pengangkatan melalui promosi sebagaimana dimaksud pada ayat (7) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.\n(9) Pengangkatan dalam Jabatan Fungsional PKPP melalui promosi dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "Mengatur syarat promosi ke/dari PKPP serta promosi kenaikan jenjang yang mewajibkan Angka Kredit Kumulatif dan lulus uji kompetensi.",
+      "keywords": [
+        "promosi",
+        "kenaikan jenjang",
+        "angka kredit kumulatif",
+        "uji kompetensi",
+        "predikat kinerja"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p13",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 13",
+      "sectionTitle": "Mekanisme Penetapan Pengangkatan",
+      "verbatimText": "(1) Pengangkatan dalam Jabatan Fungsional PKPP ditetapkan oleh PPK atas usulan PyB, bagi:\na. Jabatan Fungsional PKPP ahli pertama;\nb. Jabatan Fungsional PKPP ahli muda; dan\nc. Jabatan Fungsional PKPP ahli madya.\n(2) Pengangkatan dalam Jabatan Fungsional PKPP ahli utama ditetapkan oleh Presiden atas usulan PPK setelah mendapatkan:\na. pertimbangan teknis dari kepala lembaga pemerintahan nonkementerian yang diberi kewenangan perumusan dan penetapan kebijakan teknis, pembinaan, penyelenggaraan pelayanan, dan pengendalian atas pelaksanaan kebijakan teknis manajemen ASN; dan\nb. penetapan kebutuhan dari Menteri.\n(3) Pengangkatan dalam Jabatan Fungsional PKPP dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "Pengangkatan Ahli Pertama hingga Madya ditetapkan PPK atas usulan PyB; Ahli Utama ditetapkan Presiden.",
+      "keywords": [
+        "mekanisme pengangkatan",
+        "ppk",
+        "pyb",
+        "presiden"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p14",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 14",
+      "sectionTitle": "Pemberhentian dan Pengangkatan Kembali",
+      "verbatimText": "(1) PKPP diberhentikan dari jabatannya apabila:\na. mengundurkan diri dari jabatan;\nb. diberhentikan sementara sebagai PNS;\nc. menjalani cuti di luar tanggungan negara;\nd. menjalani tugas belajar lebih dari 6 (enam) bulan;\ne. ditugaskan secara penuh pada jabatan pimpinan tinggi, jabatan administrator, jabatan pengawas, dan jabatan pelaksana; atau\nf. tidak memenuhi persyaratan Jabatan Fungsional PKPP.\n(2) PKPP yang diberhentikan karena alasan sebagaimana dimaksud pada ayat (1) huruf b sampai dengan huruf e dapat diangkat kembali sesuai dengan jenjang jabatan terakhir apabila tersedia kebutuhan Jabatan Fungsional PKPP.\n(3) Pengangkatan kembali dalam Jabatan Fungsional PKPP sebagaimana dimaksud pada ayat (2) dilakukan dengan menggunakan Angka Kredit Kumulatif terakhir yang dimiliki dalam jenjang jabatannya dan dapat ditambah dari hasil penilaian kinerja selama menjalankan tugas di bidang pengelolaan pengawasan pemilihan umum selama diberhentikan.\n(4) PKPP yang diberhentikan karena ditugaskan pada jabatan sebagaimana dimaksud pada ayat (1) huruf e dapat disesuaikan pada jenjang sesuai dengan pangkat terakhir pada jabatannya paling singkat 1 (satu) tahun setelah diangkat kembali pada jenjang terakhir yang didudukinya dengan hasil evaluasi kinerja paling rendah berpredikat baik setelah mengikuti dan lulus uji kompetensi apabila tersedia kebutuhan Jabatan Fungsional PKPP.\n(5) PKPP yang diberhentikan dari jabatannya sebagaimana dimaksud pada ayat (1) huruf a dan ayat (1) huruf f harus diperiksa terlebih dahulu dan mendapatkan izin dari PyB sebelum ditetapkan pemberhentiannya.\n(6) Mekanisme pemberhentian dan pengangkatan kembali dalam Jabatan Fungsional PKPP dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "Mengatur 6 alasan pemberhentian dari Jabatan Fungsional PKPP serta syarat pengangkatan kembali.",
+      "keywords": [
+        "pemberhentian",
+        "tugas belajar 6 bulan",
+        "pengangkatan kembali"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p15",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 15",
+      "sectionTitle": "Pengelolaan Kinerja dan Konversi Angka Kredit",
+      "verbatimText": "(1) Pengelolaan kinerja PKPP terdiri atas:\na. perencanaan kinerja yang meliputi penetapan dan klarifikasi ekspektasi;\nb. pelaksanaan, pemantauan, dan pembinaan kinerja;\nc. penilaian kinerja yang meliputi evaluasi kinerja; dan\nd. tindak lanjut hasil evaluasi kinerja.\n(2) Evaluasi kinerja sebagaimana dimaksud pada ayat (1) huruf c ditetapkan dalam predikat kinerja untuk dikonversi ke dalam perolehan Angka Kredit.\n(3) Dalam hal PKPP memperoleh ijazah pendidikan formal yang lebih tinggi, diberikan tambahan Angka Kredit sebesar 25% (dua puluh lima persen) dari Angka Kredit Kumulatif kenaikan pangkat sesuai jenjangnya untuk 1 (satu) kali penilaian.\n(4) PKPP dapat diberikan Angka Kredit 25% (dua puluh lima persen) dari Angka Kredit Kumulatif kenaikan pangkat sesuai jenjangnya untuk setiap kenaikan pangkat, selama melaksanakan tugas di daerah terpencil, berbahaya, rawan, konflik, tertinggal, terdepan, dan/atau terluar sesuai dengan ketentuan peraturan perundang-undangan.\n(5) Konversi Angka Kredit sebagaimana dimaksud pada ayat\n(2) sampai dengan ayat (4) dan pengelolaan kinerja PKPP dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "Mengatur 4 tahap pengelolaan kinerja, konversi predikat kinerja ke Angka Kredit, dan tambahan 25% untuk ijazah lebih tinggi atau daerah khusus.",
+      "keywords": [
+        "pengelolaan kinerja",
+        "angka kredit",
+        "konversi",
+        "tambahan 25%",
+        "daerah 3t"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p16",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 16",
+      "sectionTitle": "Pengembangan dan Standar Kompetensi",
+      "verbatimText": "(1) PKPP wajib mengembangkan kompetensi secara berkelanjutan sesuai dengan pemenuhan minimal standar kompetensi, minat, dan kebutuhan pelaksanaan tugas Jabatan Fungsional PKPP dalam sistem pembelajaran terintegrasi sesuai dengan ketentuan peraturan perundang-undangan.\n(2) PKPP wajib memenuhi standar kompetensi sebagaimana dimaksud pada ayat (1) yang terdiri atas:\na. kompetensi teknis;\nb. kompetensi manajerial; dan\nc. kompetensi sosial kultural.\n(3) Standar kompetensi sebagaimana dimaksud pada ayat (1) dan ayat (2) disusun dan ditetapkan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "PKPP wajib mengembangkan kompetensi berkelanjutan dan memenuhi standar kompetensi teknis, manajerial, dan sosial kultural.",
+      "keywords": [
+        "pengembangan kompetensi",
+        "kompetensi teknis",
+        "manajerial",
+        "sosial kultural"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p17",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 17",
+      "sectionTitle": "Kenaikan Pangkat dan Kenaikan Pangkat Istimewa",
+      "verbatimText": "(1) Kenaikan pangkat 1 (satu) tingkat lebih tinggi dapat diberikan dan dipertimbangkan apabila telah memenuhi paling sedikit Angka Kredit Kumulatif kenaikan pangkat.\n(2) Dalam hal PKPP telah memenuhi Angka Kredit Kumulatif untuk kenaikan pangkat bersamaan dengan kenaikan jenjang dan memenuhi kualifikasi kompetensi pada jenjang yang akan diduduki, namun belum tersedia lowongan pada jenjang jabatan yang akan diduduki, PKPP yang telah memenuhi Angka Kredit Kumulatif untuk kenaikan pangkat dapat diberikan kenaikan pangkat 1 (satu) tingkat lebih tinggi setelah mengikuti dan lulus uji kompetensi.\n(3) PKPP yang memiliki penilaian kinerja dan keahlian yang luar biasa dalam menjalankan tugas jabatannya dapat diberikan penghargaan berupa kenaikan pangkat istimewa.\n(4) Perolehan Angka Kredit Kumulatif sebagaimana dimaksud pada ayat (1), mekanisme kenaikan pangkat, dan kenaikan pangkat istimewa dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "Mengatur syarat kenaikan pangkat reguler, kenaikan pangkat saat lowongan jenjang belum tersedia, dan kenaikan pangkat istimewa.",
+      "keywords": [
+        "kenaikan pangkat",
+        "kenaikan pangkat istimewa",
+        "angka kredit kumulatif"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p18",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 18",
+      "sectionTitle": "Instansi Pembina (Sekretariat Jenderal Bawaslu)",
+      "verbatimText": "(1) Instansi pembina Jabatan Fungsional PKPP yaitu Sekretariat Jenderal Bawaslu.\n(2) Instansi pembina sebagaimana dimaksud pada ayat (1) mempunyai tugas sebagai berikut:\na. menyusun pedoman formasi Jabatan Fungsional PKPP;\nb. menyusun standar kompetensi Jabatan Fungsional PKPP;\nc. menyusun petunjuk pelaksanaan dan petunjuk teknis Jabatan Fungsional PKPP;\nd. menyusun standar kualitas hasil kerja dan pedoman penilaian kualitas hasil kerja PKPP;\ne. menyusun pedoman penulisan karya tulis/karya ilmiah yang bersifat inovatif di bidang tugas pengelolaan pengawasan pemilihan umum;\nf. menyusun kurikulum pelatihan Jabatan Fungsional PKPP;\ng. menyelenggarakan pelatihan Jabatan Fungsional PKPP;\nh. membina penyelenggaraan pelatihan fungsional pada lembaga pelatihan;\ni. menyelenggarakan uji kompetensi Jabatan Fungsional PKPP;\nj. menganalisis kebutuhan pelatihan fungsional di bidang tugas Jabatan Fungsional PKPP;\nk. melakukan sosialisasi petunjuk pelaksanaan dan petunjuk teknis Jabatan Fungsional PKPP;\nl. mengembangkan sistem informasi Jabatan Fungsional PKPP;\nm. memfasilitasi pelaksanaan tugas pokok Jabatan Fungsional PKPP;\nn. memfasilitasi pembentukan organisasi profesi Jabatan Fungsional PKPP;\no. memfasilitasi penyusunan dan penetapan kode etik profesi dan kode perilaku Jabatan Fungsional PKPP;\np. melakukan akreditasi pelatihan fungsional dengan mengacu kepada ketentuan yang telah ditetapkan oleh lembaga pemerintah nonkementerian yang mempunyai tugas menyelenggarakan tugas pemerintahan di bidang perumusan dan penetapan kebijakan teknis dan pembinaan, penyelenggaraan, dan pengendalian atas pelaksanaan kebijakan teknis pengembangan kapasitas dan pembelajaran ASN;\nq. melakukan pemantauan dan evaluasi penerapan Jabatan Fungsional PKPP di seluruh Unit Organisasi yang menggunakan Jabatan Fungsional PKPP;\nr. melakukan koordinasi dengan Unit Organisasi pengguna dalam rangka pembinaan karier PKPP; dan\ns. menyusun informasi faktor jabatan untuk evaluasi jabatan.\n(3) Pelaksanaan tugas sebagaimana dimaksud pada ayat (2) dan pelaporan hasil pembinaan Jabatan Fungsional PKPP sesuai dengan ketentuan peraturan perundang-undangan.",
+      "steSummary": "Menetapkan Sekretariat Jenderal Bawaslu sebagai Instansi Pembina PKPP beserta 19 tugas pembinaannya.",
+      "keywords": [
+        "instansi pembina",
+        "sekretariat jenderal bawaslu",
+        "uji kompetensi",
+        "kurikulum pelatihan"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p19",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 19",
+      "sectionTitle": "Organisasi Profesi Jabatan Fungsional PKPP",
+      "verbatimText": "(1) Jabatan Fungsional PKPP harus memiliki organisasi profesi.\n(2) PKPP harus menjadi anggota organisasi profesi Jabatan Fungsional PKPP.\n(3) Pembentukan organisasi profesi sebagaimana dimaksud pada ayat (1), serta pelaksanaan tugas dan hubungan kerja antara organisasi profesi Jabatan Fungsional PKPP dengan instansi pembina sesuai dengan ketentuan peraturan perundang-undangan.\n(4) Pembentukan organisasi profesi sebagaimana dimaksud pada ayat (1) difasilitasi oleh instansi pembina dan dilaksanakan paling lama 5 (lima) tahun terhitung sejak Peraturan Menteri ini diundangkan.",
+      "steSummary": "PKPP wajib memiliki dan menjadi anggota organisasi profesi yang dibentuk paling lama 5 tahun sejak peraturan diundangkan.",
+      "keywords": [
+        "organisasi profesi",
+        "5 tahun",
+        "keanggotaan"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p20",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 20",
+      "sectionTitle": "Ketentuan Peralihan Peraturan Pelaksanaan",
+      "verbatimText": "Pada saat Peraturan Menteri ini mulai berlaku, semua ketentuan yang merupakan pelaksanaan dari Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 41 Tahun 2022 tentang Jabatan Fungsional Penata Kelola Pengawasan Pemilihan Umum (Berita Negara Republik Indonesia Tahun 2022 Nomor 870) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Peraturan Menteri ini.",
+      "steSummary": "Ketentuan pelaksanaan PermenPAN-RB Nomor 41 Tahun 2022 tetap berlaku sepanjang tidak bertentangan dengan peraturan ini.",
+      "keywords": [
+        "ketentuan peralihan",
+        "permenpan 41 tahun 2022"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p21",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 21",
+      "sectionTitle": "Pencabutan PermenPAN-RB Nomor 41 Tahun 2022",
+      "verbatimText": "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 41 Tahun 2022 tentang Jabatan Fungsional Penata Kelola Pengawasan Pemilihan Umum (Berita Negara Republik Indonesia Tahun 2022 Nomor 870), dicabut dan dinyatakan tidak berlaku.",
+      "steSummary": "Mencabut dan menyatakan tidak berlaku PermenPAN-RB Nomor 41 Tahun 2022.",
+      "keywords": [
+        "pencabutan",
+        "permenpan 41 tahun 2022"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    },
+    {
+      "id": "permenpan-10-2026:p22",
+      "documentId": "permenpan-10-2026",
+      "articleLabel": "Pasal 22",
+      "sectionTitle": "Tanggal Mulai Berlaku",
+      "verbatimText": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
+      "steSummary": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan (8 Juli 2026).",
+      "keywords": [
+        "mulai berlaku",
+        "tanggal diundangkan"
+      ],
+      "effectiveDate": "2026-07-08",
+      "status": "berlaku"
+    }
+  ]
+}
