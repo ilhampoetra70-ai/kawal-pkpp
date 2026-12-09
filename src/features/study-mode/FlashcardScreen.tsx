@@ -1,6 +1,51 @@
 import React, { useState } from "react";
 import type { FlashcardItem, FlashcardRating } from "../../../schemas/types";
-import { IconClose, IconDoc } from "../../components/Icons";
+import { SemanticText } from "../../components/SemanticText";
+import {
+  IconAlert,
+  IconBook,
+  IconClock,
+  IconClose,
+  IconDoc,
+  IconListOrder,
+  IconRankSeal,
+} from "../../components/Icons";
+
+const FACT_TYPE_META: Record<
+  FlashcardItem["factType"],
+  { label: string; bg: string; color: string; icon: React.ReactNode }
+> = {
+  deadline: {
+    label: "Tenggat Waktu",
+    bg: "var(--emphasis-deadline-bg)",
+    color: "var(--emphasis-deadline-text)",
+    icon: <IconClock className="w-3.5 h-3.5" />,
+  },
+  authority: {
+    label: "Wewenang Jenjang",
+    bg: "var(--accent-brass-bg)",
+    color: "var(--accent-brass-text)",
+    icon: <IconRankSeal className="w-3.5 h-3.5" />,
+  },
+  exception: {
+    label: "Pengecualian & Larangan",
+    bg: "var(--status-error-bg)",
+    color: "var(--status-error)",
+    icon: <IconAlert className="w-3.5 h-3.5" />,
+  },
+  sequence: {
+    label: "Urutan Prosedur",
+    bg: "var(--bg-subtle)",
+    color: "var(--text-subtle)",
+    icon: <IconListOrder className="w-3.5 h-3.5" />,
+  },
+  definition: {
+    label: "Konsep & Definisi",
+    bg: "var(--bg-subtle)",
+    color: "var(--text-subtle)",
+    icon: <IconBook className="w-3.5 h-3.5" />,
+  },
+};
 
 interface FlashcardScreenProps {
   cards: FlashcardItem[];
@@ -85,18 +130,26 @@ export const FlashcardScreen: React.FC<FlashcardScreenProps> = ({
             borderColor: "var(--border-hairline)",
           }}
         >
-          <div className="flex flex-col gap-2">
-            <span
-              className="text-[11px] font-semibold uppercase tracking-[0.8px]"
-              style={{ color: "var(--text-muted)" }}
-            >
-              ULASAN RETENSI · {card.factType.toUpperCase()}
-            </span>
+          <div className="flex flex-col gap-2.5">
+            {(() => {
+              const meta = FACT_TYPE_META[card.factType];
+              return (
+                <div className="flex items-center gap-2 flex-wrap">
+                  <span
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[4px] text-[11px] font-semibold uppercase tracking-[0.7px]"
+                    style={{ backgroundColor: meta.bg, color: meta.color }}
+                  >
+                    {meta.icon}
+                    <span>{meta.label}</span>
+                  </span>
+                </div>
+              );
+            })()}
             <h1
               className="font-headline text-[22px] leading-[31px] font-semibold m-0"
               style={{ color: "var(--text-primary)" }}
             >
-              {card.frontPrompt}
+              <SemanticText text={card.frontPrompt} />
             </h1>
           </div>
 
@@ -125,12 +178,12 @@ export const FlashcardScreen: React.FC<FlashcardScreenProps> = ({
                     color: "var(--emphasis-deadline-text)",
                   }}
                 >
-                  {card.backHighlight}
+                  {card.backHighlight ? <SemanticText text={card.backHighlight} /> : null}
                 </span>
               </div>
 
               <p className="text-[15px] leading-[23px] m-0" style={{ color: "var(--text-primary)" }}>
-                {card.backContext}
+                <SemanticText text={card.backContext} />
               </p>
 
               {card.clauseIds[0] && (

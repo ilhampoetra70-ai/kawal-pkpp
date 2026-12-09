@@ -1,0 +1,1885 @@
+{
+  "id": "w02-teori-permainan-pengawasan",
+  "code": "W02",
+  "title": "Teori Permainan untuk Pengawasan Pemilu",
+  "shortSubtitle": "Membaca insentif, Nash equilibrium, dan desain pengawasan secara intuitif.",
+  "stage": "pengayaan",
+  "workContext": "wawasan",
+  "targetRanks": [
+    "ahli_pertama",
+    "ahli_muda",
+    "ahli_madya",
+    "ahli_utama"
+  ],
+  "isCoreForRank": false,
+  "prerequisiteDomainIds": [],
+  "order": 100,
+  "contentVersion": 1,
+  "updatedAt": "2026-12-09",
+  "verificationStatus": "draft",
+  "primaryClauseIds": [
+    "uu-7-2017-pemilu:p94",
+    "uu-7-2017-pemilu:p523",
+    "perbawaslu-5-2022:p18",
+    "perbawaslu-1-2025:p6",
+    "perbawaslu-7-2022:p15",
+    "perbawaslu-9-2022:p42",
+    "permenpan-10-2026:p7",
+    "peraturan-dkpp-2-2017:p15"
+  ],
+  "units": [
+    {
+      "id": "w02-u01-insentif-dan-nash-equilibrium",
+      "domainId": "w02-teori-permainan-pengawasan",
+      "order": 1,
+      "title": "Anatomi Insentif, Dilema Tahanan & Nash Equilibrium",
+      "estimatedMinutes": {
+        "deepDive": 11,
+        "quiz": 5,
+        "caseSim": 5
+      },
+      "contentVersion": 1,
+      "requireDeepDiveBeforeQuiz": false,
+      "deepDive": {
+        "id": "dd-w02-u01",
+        "title": "Memahami Mengapa Pelanggaran Terjadi Lewat Kacamata Insentif",
+        "workplaceTrigger": "Di lapangan, Anda sering menjumpai dua tim kampanye yang sebenarnya sama-sama lelah mengeluarkan biaya politik uang, tetapi tetap melakukannya karena takut kalah dari lawan. Memahami peta insentif membantu PKPP merancang pencegahan yang menyasar akar perhitungan perilaku, bukan sekadar mengimbau di permukaan.",
+        "legalCascadeOrder": [
+          "literatur_pemilu",
+          "uu_pemilu",
+          "perbawaslu"
+        ],
+        "sections": [
+          {
+            "id": "sec-w02-u01-dasar",
+            "order": 1,
+            "layer": "literatur_pemilu",
+            "heading": "1. Membaca Pengawasan Tanpa Rumus: Pemain, Strategi, dan Hasil",
+            "paragraphs": [
+              "Dalam ilmu strategi, istilah [[term:teori permainan]] bukan berarti menganggap pemilu sebagai mainan, melainkan cara membaca situasi ketika hasil keputusan satu pihak bergantung pada keputusan pihak lain. Di meja kerja pengawasan, peserta pemilu, penyelenggara teknis, pelapor, dan pengawas selalu saling menebak langkah lawan sebelum bertindak.",
+              "Anda tidak perlu rumus matematika untuk memakai alat pikir ini. Cukup pecah satu situasi lapangan ke dalam tiga unsur sederhana: siapa pemainnya, pilihan strategi apa yang tersedia, dan apa nilai hasil ([[term:payoff]]) yang diterima masing-masing pihak dari setiap kombinasi pilihan.",
+              "Angka pada tabel hasil di modul ini bersifat ilustratif agar perbandingan untung-rugi mudah terlihat sekilas. Skor positif menggambarkan keuntungan seperti perolehan suara aman atau hemat biaya, sedangkan skor negatif menggambarkan kerugian seperti sanksi administratif, pidana pemilu, atau kehilangan kepercayaan publik.",
+              "Cara pandang ini selaras dengan mandat pencegahan dalam Pasal 94 UU Pemilu. Pencegahan yang tajam tidak hanya mengingatkan larangan, tetapi memetakan titik kerawanan ketika godaan melanggar terasa lebih menguntungkan daripada mematuhi aturan."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 2,
+                "caption": "Tiga Unsur Dasar Permainan Strategis (Versi Non-Ekonom)",
+                "layout": "grid",
+                "items": [
+                  {
+                    "code": "01",
+                    "label": "Pemain (Aktor)",
+                    "detail": "Pihak yang mengambil keputusan, misalnya Peserta A vs Peserta B, atau Pengawas vs Pelaksana Tahapan.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "02",
+                    "label": "Pilihan Strategi",
+                    "detail": "Tindakan nyata yang dapat dipilih tiap pemain, misalnya kampanye bersih atau bagi uang; periksa atau tidak periksa.",
+                    "tone": "brass"
+                  },
+                  {
+                    "code": "03",
+                    "label": "Nilai Hasil (Payoff)",
+                    "detail": "Perkiraan untung-rugi bersih tiap pihak (suara, biaya, risiko sanksi, reputasi) pada tiap kombinasi langkah.",
+                    "tone": "success"
+                  },
+                  {
+                    "code": "04",
+                    "label": "Titik Keseimbangan",
+                    "detail": "Kondisi akhir saat tidak ada pihak yang merasa untung jika mengubah langkahnya sendirian.",
+                    "tone": "neutral"
+                  }
+                ]
+              }
+            ],
+            "verbatimClauseIds": [
+              "uu-7-2017-pemilu:p94",
+              "uu-7-2017-pemilu:p280"
+            ],
+            "criticalNotes": [
+              "Seluruh angka skor pada matriks di modul ini adalah ilustrasi fiktif untuk melatih intuisi perbandingan untung-rugi, bukan data empiris.",
+              "Jangan menyamakan rasionalitas ekonomi dengan pembenaran hukum: pelanggaran tetap dilarang oleh Pasal 280 dan Pasal 523 UU Pemilu apa pun hitungannya."
+            ],
+            "criticalPerspective": "Model permainan menyederhanakan realitas lapangan menjadi 2 pihak dan 2 pilihan agar pola insentif terlihat jelas. Dalam praktik PKPP, keputusan tindakan tetap mengacu pada fakta hukum dan prosedur resmi, bukan semata angka ilustrasi."
+          },
+          {
+            "id": "sec-w02-u01-dilema-tahanan",
+            "order": 2,
+            "layer": "literatur_pemilu",
+            "heading": "2. Dilema Tahanan & Nash Equilibrium pada Politik Uang",
+            "paragraphs": [
+              "Bayangkan dua kandidat, Peserta A dan Peserta B, bersaing di daerah yang pengawasannya lemah. Jika keduanya berkampanye bersih, keduanya bersaing adil dan hemat biaya (skor +3 dan +3). Namun jika satu pihak diam-diam membagi uang sementara lawan tetap bersih, pihak yang curang unggul telak (+5) dan pihak bersih kalah telak (0).",
+              "Sekarang lihat perhitungan Peserta A dari kedua kemungkinan langkah lawan. Jika B bersih, A lebih untung membagi uang (+5 dibanding +3). Jika B ternyata juga membagi uang, A tetap merasa harus membagi uang agar tidak kalah telak (+1 dibanding 0). Pilihan yang selalu lebih menguntungkan apa pun langkah lawan disebut [[term:strategi dominan]].",
+              "Karena Peserta B memiliki hitungan cermin yang sama, keduanya terjebak pada kotak kanan-bawah: sama-sama membagi uang dengan hasil akhir (+1, +1). Titik inilah yang disebut [[term:Nash equilibrium]]—posisi stabil ketika tidak satu pun pihak berani kembali patuh sendirian karena takut langsung dikalahkan lawan.",
+              "Pelajaran paling penting bagi pengawas dari model [[term:Dilema Tahanan]] ini sangat tajam: tanpa pengawasan yang kredibel, perhitungan rasional individu justru melahirkan hasil kolektif yang buruk bagi semua pihak. Pemilu rusak, biaya politik membengkak, dan keadilan pemilih tergerus."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "payoff_matrix",
+                "afterParagraph": 2,
+                "caption": "Ilustrasi 1 — Dilema Tahanan Politik Uang (Tanpa Pengawasan Efektif)",
+                "readingGuide": "Pilih baris Peserta A di kiri, lalu cocokkan kolom Peserta B di atas. Skor bersifat fiktif: angka lebih besar berarti hasil lebih menarik bagi pemain tersebut.",
+                "rowPlayer": "Peserta A",
+                "colPlayer": "Peserta B",
+                "rowStrategies": [
+                  "Kampanye Bersih",
+                  "Bagi Uang"
+                ],
+                "colStrategies": [
+                  "Kampanye Bersih",
+                  "Bagi Uang"
+                ],
+                "cells": [
+                  [
+                    {
+                      "rowPayoff": "+3",
+                      "colPayoff": "+3",
+                      "outcome": "Bersaing adil, biaya hemat, legitimasi tinggi.",
+                      "badge": "IDEAL KOLEKTIF",
+                      "tone": "success"
+                    },
+                    {
+                      "rowPayoff": "0",
+                      "colPayoff": "+5",
+                      "outcome": "B curang dan unggul sendiri; A rugi besar.",
+                      "tone": "neutral"
+                    }
+                  ],
+                  [
+                    {
+                      "rowPayoff": "+5",
+                      "colPayoff": "0",
+                      "outcome": "A curang dan unggul sendiri; B rugi besar.",
+                      "tone": "neutral"
+                    },
+                    {
+                      "rowPayoff": "+1",
+                      "colPayoff": "+1",
+                      "outcome": "Sama-sama boros, saling curiga, pemilu rusak.",
+                      "isEquilibrium": true,
+                      "badge": "NASH EQUILIBRIUM",
+                      "tone": "danger"
+                    }
+                  ]
+                ],
+                "takeaway": "Walau (+3, +3) paling baik bersama, keduanya terdorong ke (+1, +1) karena masing-masing takut kalah bila patuh sendirian."
+              }
+            ],
+            "verbatimClauseIds": [
+              "uu-7-2017-pemilu:p523",
+              "perbawaslu-8-2022:p56"
+            ],
+            "criticalNotes": [
+              "Nash equilibrium tidak otomatis berarti hasil terbaik bagi masyarakat; pada Dilema Tahanan, keseimbangan justru terjadi di titik yang merugikan semua pihak.",
+              "Imbauan moral saja jarang memutus Dilema Tahanan karena peserta takut pihak lawan tidak ikut mematuhi imbauan."
+            ],
+            "criticalPerspective": "Model Dilema Tahanan menjelaskan mengapa imbauan tanpa penegakan sering lemah, tetapi tidak berarti setiap peserta pasti berniat melanggar. Integritas pribadi, norma sosial, dan pengawasan publik tetap berperan nyata di luar matriks 2x2."
+          },
+          {
+            "id": "sec-w02-u01-geser-ekuilibrium",
+            "order": 3,
+            "layer": "perbawaslu",
+            "heading": "3. Menggeser Keseimbangan: Pengawas Sebagai Pengubah Payoff",
+            "paragraphs": [
+              "Di sinilah peran strategis Bawaslu dan PKPP terlihat utuh. Pengawas hadir bukan untuk mengharap semua peserta menjadi malaikat, melainkan untuk mengubah nilai hasil di dalam matriks sehingga kepatuhan menjadi pilihan yang paling masuk akal.",
+              "Ketika pengawasan lapangan berjalan aktif dan penegakan sanksi—mulai pidana politik uang Pasal 523 UU 7/2017 hingga diskualifikasi administratif TSM Pasal 284 UU 7/2017 dan Perbawaslu 8/2022—benar-benar ditegakkan, skor keuntungan curang terpangkas drastis oleh risiko hukuman dan pembatalan pencalonan.",
+              "Perhatikan pergeseran angka pada matriks kedua di bawah ini. Saat risiko tertindak memotong skor kecurangan sebesar 6 poin, hasil membagi uang jatuh menjadi minus (-1 atau -5). Kini, baik saat lawan bersih maupun curang, memilih [[term:kampanye bersih]] selalu memberi hasil lebih tinggi.",
+              "Begitu strategi dominan berbalik, [[term:Nash equilibrium]] berpindah secara alami dari kotak kanan-bawah ke kotak kiri-atas (+3, +3). Penegakan hukum yang tegas dan adil justru melindungi peserta yang jujur agar tidak dihukum oleh kecurangan lawannya."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "payoff_matrix",
+                "afterParagraph": 2,
+                "caption": "Ilustrasi 2 — Pergeseran Nash Equilibrium Setelah Sanksi Kredibel",
+                "readingGuide": "Pengawasan aktif + sanksi pidana/TSM mengurangi skor pihak yang membagi uang sebesar 6 poin. Bandingkan titik keseimbangan baru dengan Ilustrasi 1.",
+                "rowPlayer": "Peserta A",
+                "colPlayer": "Peserta B",
+                "rowStrategies": [
+                  "Kampanye Bersih",
+                  "Bagi Uang"
+                ],
+                "colStrategies": [
+                  "Kampanye Bersih",
+                  "Bagi Uang"
+                ],
+                "cells": [
+                  [
+                    {
+                      "rowPayoff": "+3",
+                      "colPayoff": "+3",
+                      "outcome": "Bersaing adil, bebas sanksi, biaya terjaga.",
+                      "isEquilibrium": true,
+                      "badge": "NASH EQUILIBRIUM BARU",
+                      "tone": "success"
+                    },
+                    {
+                      "rowPayoff": "+2",
+                      "colPayoff": "-1",
+                      "outcome": "B tertangkap & kena sanksi; A tetap aman.",
+                      "tone": "neutral"
+                    }
+                  ],
+                  [
+                    {
+                      "rowPayoff": "-1",
+                      "colPayoff": "+2",
+                      "outcome": "A tertangkap & kena sanksi; B tetap aman.",
+                      "tone": "neutral"
+                    },
+                    {
+                      "rowPayoff": "-5",
+                      "colPayoff": "-5",
+                      "outcome": "Keduanya ditindak dan berisiko diskualifikasi.",
+                      "tone": "danger"
+                    }
+                  ]
+                ],
+                "takeaway": "Kepatuhan kini menjadi strategi dominan: pengawasan efektif membuat peserta yang jujur tidak lagi dirugikan."
+              }
+            ],
+            "verbatimClauseIds": [
+              "uu-7-2017-pemilu:p284",
+              "perbawaslu-8-2022:p69"
+            ],
+            "criticalNotes": [
+              "Sanksi berat di atas kertas tidak menggeser matriks jika peluang terdeteksi mendekati nol; pencegahan dan pembuktian harus berjalan beriringan.",
+              "Penindakan harus setara bagi semua peserta—penegakan yang tebang pilih justru merusak keseimbangan karena salah satu pihak tetap merasa aman melanggar."
+            ],
+            "criticalPerspective": "Batas model: matriks ini hanya menunjukkan arah insentif. Dalam praktik hukum, penjatuhan sanksi administratif TSM maupun pidana pemilu tetap wajib melewati alat bukti sah, syarat formil-materil, dan putusan majelis sesuai UU 7/2017 dan Perbawaslu 8/2022."
+          }
+        ]
+      },
+      "quizQuestions": [
+        {
+          "id": "w02-u01-q01",
+          "unitId": "w02-u01-insentif-dan-nash-equilibrium",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "Dalam ilustrasi Dilema Tahanan politik uang tanpa pengawasan efektif, mengapa dua peserta tetap memilih membagi uang padahal sama-sama lebih hemat jika berkampanye bersih?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Karena masing-masing takut dirugikan telak jika patuh sendirian saat lawan curang, sehingga melanggar menjadi strategi dominan."
+            },
+            {
+              "key": "B",
+              "text": "Karena teori permainan selalu menganggap peserta pemilu tidak peduli pada biaya kampanye."
+            },
+            {
+              "key": "C",
+              "text": "Karena Nash equilibrium selalu menghasilkan kondisi paling adil bagi semua pemilih."
+            },
+            {
+              "key": "D",
+              "text": "Karena UU Pemilu tidak mengatur larangan pemberian uang pada masa kampanye."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Ketika tidak ada risiko sanksi kredibel, melanggar memberi skor lebih tinggi baik saat lawan bersih maupun curang, sehingga kedua pihak terjebak pada keseimbangan yang merugikan bersama.",
+          "optionFeedback": {
+            "B": "Sebaliknya, kedua pihak justru menghitung biaya, tetapi rasa takut kalah sepihak mendorong mereka keluar dari titik hemat.",
+            "C": "Keliru; pada Dilema Tahanan, Nash equilibrium justru terjadi di titik yang lebih buruk dibanding kerja sama patuh.",
+            "D": "Keliru; Pasal 280, 284 UU 7/2017, dan 523 UU Pemilu tegas melarang politik uang."
+          },
+          "clauseIds": [
+            "uu-7-2017-pemilu:p523"
+          ],
+          "linkedFlashcardId": "w02-u01-fc02"
+        },
+        {
+          "id": "w02-u01-q02",
+          "unitId": "w02-u01-insentif-dan-nash-equilibrium",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_muda",
+          "prompt": "Dari sudut pandang perancangan pengawasan, syarat utama agar Nash equilibrium bergeser dari 'saling melanggar' ke 'saling patuh' adalah...",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mengubah nilai hasil kecurangan menjadi negatif melalui peluang deteksi nyata dan sanksi yang ditegakkan setara."
+            },
+            {
+              "key": "B",
+              "text": "Mengirim surat imbauan seremonial tanpa tindak lanjut pengawasan lapangan."
+            },
+            {
+              "key": "C",
+              "text": "Menyerahkan sepenuhnya kepatuhan pada kesepakatan lisan antar-tim kampanye."
+            },
+            {
+              "key": "D",
+              "text": "Menindak satu peserta saja sebagai contoh sambil membiarkan pelanggaran serupa dari pihak lain."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Keseimbangan hanya bergeser bila risiko terdeteksi dan kepastian sanksi membuat skor melanggar lebih rendah dibanding patuh bagi seluruh peserta secara setara.",
+          "optionFeedback": {
+            "B": "Imbauan tanpa pengawasan lapangan tidak mengubah angka payoff di matriks.",
+            "C": "Kesepakatan lisan rentan dikhianati karena insentif curang sepihak tetap lebih besar.",
+            "D": "Penindakan tebang pilih merusak rasa keadilan dan mempertahankan insentif curang bagi pihak yang merasa kebal."
+          },
+          "clauseIds": [
+            "uu-7-2017-pemilu:p94",
+            "perbawaslu-8-2022:p69"
+          ],
+          "linkedFlashcardId": "w02-u01-fc03"
+        },
+        {
+          "id": "w02-u01-q03",
+          "unitId": "w02-u01-insentif-dan-nash-equilibrium",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "Apa makna paling tepat dari istilah 'Nash equilibrium' dalam bahasa kerja pengawas pemilu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kondisi stabil ketika tidak satu pun pihak merasa diuntungkan bila mengubah pilihannya sendirian."
+            },
+            {
+              "key": "B",
+              "text": "Kondisi ketika seluruh peserta pemilu memperoleh jumlah suara yang persis sama."
+            },
+            {
+              "key": "C",
+              "text": "Aturan resmi Bawaslu tentang pembagian wilayah kerja pengawasan."
+            },
+            {
+              "key": "D",
+              "text": "Rumus penghitungan ambang batas pelanggaran TSM di Perbawaslu."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Nash equilibrium adalah titik kestabilan strategi: selama langkah lawan tetap, setiap pemain tidak punya alasan untuk berpindah pilihan sendirian.",
+          "clauseIds": [
+            "uu-7-2017-pemilu:p94"
+          ],
+          "linkedFlashcardId": "w02-u01-fc01"
+        }
+      ],
+      "caseScenarios": [
+        {
+          "id": "w02-c01-dilema-politik-uang",
+          "caseCode": "KASUS-GT01",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u01-insentif-dan-nash-equilibrium",
+          "targetRank": "ahli_muda",
+          "title": "Memutus Dilema Politik Uang pada Masa Tenang",
+          "isFictionalized": true,
+          "relatedChecklistId": "form-a-pengawasan",
+          "entryNodeId": "n1",
+          "nodes": {
+            "n1": {
+              "id": "n1",
+              "stepNumber": 1,
+              "situationText": "Dua hari menjelang pemungutan suara di Kecamatan X (fiktif), tim pemantau melaporkan kedua kubu peserta saling mencurigai adanya pembagian amplop pada masa tenang. Perhatikan peta insentif sementara di bawah ini. Sebagai PKPP yang menyiapkan bahan strategi pencegahan dan pengawasan, analisis awal apa yang paling tepat?",
+              "visualBlock": {
+                "kind": "payoff_matrix",
+                "caption": "Peta Insentif Awal Kecamatan X (Fiktif · Tanpa Patroli Masa Tenang)",
+                "readingGuide": "Lihat angka masing-masing kubu sebelum intervensi Bawaslu.",
+                "rowPlayer": "Kubu A",
+                "colPlayer": "Kubu B",
+                "rowStrategies": [
+                  "Taat Masa Tenang",
+                  "Sebar Amplop"
+                ],
+                "colStrategies": [
+                  "Taat Masa Tenang",
+                  "Sebar Amplop"
+                ],
+                "cells": [
+                  [
+                    {
+                      "rowPayoff": "+3",
+                      "colPayoff": "+3",
+                      "outcome": "Masa tenang bersih, biaya hemat.",
+                      "badge": "IDEAL",
+                      "tone": "success"
+                    },
+                    {
+                      "rowPayoff": "0",
+                      "colPayoff": "+5",
+                      "outcome": "Kubu B curi start, Kubu A kalah.",
+                      "tone": "neutral"
+                    }
+                  ],
+                  [
+                    {
+                      "rowPayoff": "+5",
+                      "colPayoff": "0",
+                      "outcome": "Kubu A curi start, Kubu B kalah.",
+                      "tone": "neutral"
+                    },
+                    {
+                      "rowPayoff": "+1",
+                      "colPayoff": "+1",
+                      "outcome": "Perang uang terjadi di kedua kubu.",
+                      "isEquilibrium": true,
+                      "badge": "JEBAKAN NASH",
+                      "tone": "danger"
+                    }
+                  ]
+                ]
+              },
+              "choices": [
+                {
+                  "id": "c1a",
+                  "label": "Petakan titik rawan untuk patroli pengawasan nyata dan sampaikan peringatan tertulis konsekuensi Pasal 523 UU 7/2017 serta TSM secara setara ke semua peserta.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Kehadiran patroli terukur dan kepastian penindakan memangkas ekspektasi keuntungan curang kedua kubu secara bersamaan.",
+                  "sopFeedback": "Tepat. Pencegahan efektif (Pasal 94 UU Pemilu) mengubah ekspektasi risiko di lapangan, didukung dokumentasi Form A sesuai Perbawaslu 5/2022.",
+                  "clauseIds": [
+                    "uu-7-2017-pemilu:p94",
+                    "uu-7-2017-pemilu:p523"
+                  ],
+                  "nextNodeId": "n2"
+                },
+                {
+                  "id": "c1b",
+                  "label": "Cukup minta kedua kubu menandatangani deklarasi damai tanpa patroli lapangan agar anggaran hemat.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Kedua kubu tetap saling curiga pada malam hari karena tidak ada mekanisme deteksi yang mengubah payoff kecurangan.",
+                  "sopFeedback": "Belum cukup. Deklarasi tanpa pengawasan langsung tidak memutus Dilema Tahanan; pengawasan melekat tetap wajib direncanakan sesuai Perbawaslu 5/2022.",
+                  "clauseIds": [
+                    "perbawaslu-5-2022:p15",
+                    "perbawaslu-5-2022:p18"
+                  ],
+                  "nextNodeId": "n2"
+                }
+              ]
+            },
+            "n2": {
+              "id": "n2",
+              "stepNumber": 2,
+              "situationText": "Pada malam masa tenang, tim patroli menemukan indikasi nyata pembagian paket uang oleh relawan salah satu kubu di titik rawan. Langkah PKPP yang tepat agar komitmen pengawasan tetap kredibel sekaligus taat hukum positif adalah...",
+              "choices": [
+                {
+                  "id": "c2a",
+                  "label": "Tuangkan seluruh kronologi, identitas saksi, dan bukti awal ke dalam Form A sebagai bahan penetapan temuan dan kajian awal sesuai Perbawaslu 7/2022.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Temuan tercatat rapi, proses penanganan berjalan terukur, dan sinyal ketegasan Bawaslu terasa nyata di seluruh wilayah.",
+                  "sopFeedback": "Benar. Perubahan payoff hanya kredibel jika dugaan pelanggaran benar-benar didokumentasikan lewat Form A dan diproses sesuai prosedur hukum positif.",
+                  "clauseIds": [
+                    "perbawaslu-5-2022:p18",
+                    "perbawaslu-7-2022:p2"
+                  ],
+                  "nextNodeId": null
+                },
+                {
+                  "id": "c2b",
+                  "label": "Berikan teguran lisan saja agar situasi kondusif tanpa perlu mencatat dalam Form A.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Pelanggar membaca bahwa ancaman sanksi tidak kredibel, sehingga pada tahapan berikutnya godaan melanggar justru menguat.",
+                  "sopFeedback": "Keliru. Setiap kegiatan pengawasan wajib dituangkan dalam Form A (Pasal 18 Perbawaslu 5/2022) dan dugaan pelanggaran tidak boleh diabaikan secara informal.",
+                  "clauseIds": [
+                    "perbawaslu-5-2022:p18",
+                    "uu-7-2017-pemilu:p523"
+                  ],
+                  "nextNodeId": null
+                }
+              ]
+            }
+          },
+          "clauseIds": [
+            "uu-7-2017-pemilu:p94",
+            "uu-7-2017-pemilu:p523",
+            "perbawaslu-5-2022:p18"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "w02-u01-fc01",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u01-insentif-dan-nash-equilibrium",
+          "factType": "definition",
+          "frontPrompt": "Apa arti Nash equilibrium dalam bahasa sederhana bagi pengawas pemilu?",
+          "backHighlight": "Titik stabil tanpa insentif pindah sendirian",
+          "backContext": "Kondisi saat tiap pihak tidak mendapat hasil lebih baik jika mengubah strateginya sendirian selama langkah pihak lain tetap.",
+          "clauseIds": [
+            "uu-7-2017-pemilu:p94"
+          ]
+        },
+        {
+          "id": "w02-u01-fc02",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u01-insentif-dan-nash-equilibrium",
+          "factType": "definition",
+          "frontPrompt": "Mengapa Dilema Tahanan membuat dua peserta tetap curang walau sama-sama rugi?",
+          "backHighlight": "Melanggar jadi strategi dominan saat pengawasan lemah",
+          "backContext": "Tanpa risiko sanksi kredibel, tiap pihak takut kalah telak jika patuh sendirian ketika lawan memilih curang.",
+          "clauseIds": [
+            "uu-7-2017-pemilu:p523"
+          ]
+        },
+        {
+          "id": "w02-u01-fc03",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u01-insentif-dan-nash-equilibrium",
+          "factType": "exception",
+          "frontPrompt": "Mengapa sanksi berat di undang-undang belum cukup menggeser Nash equilibrium?",
+          "backHighlight": "Wajib disertai deteksi nyata & penegakan setara",
+          "backContext": "Jika peluang terdeteksi mendekati nol atau penindakan tebang pilih, ekspektasi payoff kecurangan tetap terasa positif.",
+          "clauseIds": [
+            "uu-7-2017-pemilu:p284",
+            "perbawaslu-8-2022:p69"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w02-u02-permainan-pengawasan-dan-komitmen",
+      "domainId": "w02-teori-permainan-pengawasan",
+      "order": 2,
+      "title": "Inspection Game, Pohon Keputusan & Komitmen Kredibel",
+      "estimatedMinutes": {
+        "deepDive": 11,
+        "quiz": 5,
+        "caseSim": 5
+      },
+      "contentVersion": 1,
+      "requireDeepDiveBeforeQuiz": false,
+      "deepDive": {
+        "id": "dd-w02-u02",
+        "title": "Merancang Pengawasan yang Tidak Mudah Ditebak dan Ancaman yang Dipercaya",
+        "workplaceTrigger": "Jumlah pengawas dan anggaran perjalanan dinas selalu terbatas dibanding ratusan kelurahan atau TPS yang harus diawasi dalam PDPB maupun tahapan pemilu. Model Inspection Game dan berpikir mundur (backward induction) membantu menjelaskan mengapa uji petik yang tidak terduga dan kepastian tenggat kerja sangat menentukan efektivitas pengawasan.",
+        "legalCascadeOrder": [
+          "literatur_pemilu",
+          "perbawaslu"
+        ],
+        "sections": [
+          {
+            "id": "sec-w02-u02-inspection-game",
+            "order": 1,
+            "layer": "literatur_pemilu",
+            "heading": "1. Inspection Game: Mengapa Jadwal Pemeriksaan yang Mudah Ditebak Lemah?",
+            "paragraphs": [
+              "Dalam pengawasan lapangan seperti [[term:uji petik]] PDPB atau pemantauan kampanye, pengawas menghadapi dilema sumber daya. Memeriksa setiap titik setiap saat membutuhkan biaya dan tenaga besar, tetapi tidak memeriksa sama sekali membuka celah pelanggaran.",
+              "Situasi ini disebut [[term:Inspection Game]] (permainan pemeriksaan). Perhatikan matriks di bawah ini: jika pengawas selalu memeriksa, pihak yang diawasi akan patuh sehingga pengawas merasa membuang tenaga. Namun begitu pengawas berhenti memeriksa untuk berhemat, pihak yang diawasi tergoda mengabaikan prosedur.",
+              "Uniknya, permainan ini tidak memiliki satu kotak keseimbangan tetap. Jika jadwal pemeriksaan diumumkan kaku dan mudah ditebak, objek pengawasan cukup tertib pada hari pemeriksaan lalu abai di waktu lain. Solusinya adalah [[term:strategi campuran]]: pemeriksaan tidak terduga berbasis sampel risiko.",
+              "Intuisi terpenting bagi PKPP non-ekonom: Anda tidak perlu memeriksa 100% lokasi sekaligus untuk memicu kepatuhan. Selama peluang diperiksa secara acak cukup tinggi melampaui ambang untung-rugi pelanggar, mematuhi prosedur sejak awal menjadi pilihan paling aman. Prinsip inilah yang sejalan dengan instrumen uji petik Pasal 6 Perbawaslu 1/2025."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "payoff_matrix",
+                "afterParagraph": 2,
+                "caption": "Ilustrasi 3 — Permainan Pemeriksaan (Inspection Game)",
+                "readingGuide": "Amati mengapa tidak ada 1 sel tetap yang stabil: setiap kali satu pihak yakin pada langkah lawan, pihak lain justru ingin berpindah.",
+                "rowPlayer": "Pengawas",
+                "colPlayer": "Objek Diawasi",
+                "rowStrategies": [
+                  "Periksa / Uji Petik",
+                  "Tidak Periksa"
+                ],
+                "colStrategies": [
+                  "Patuh Prosedur",
+                  "Abaikan / Langgar"
+                ],
+                "cells": [
+                  [
+                    {
+                      "rowPayoff": "-1",
+                      "colPayoff": "0",
+                      "outcome": "Tertib, namun tenaga & biaya pemeriksaan terpakai.",
+                      "tone": "neutral"
+                    },
+                    {
+                      "rowPayoff": "+3",
+                      "colPayoff": "-5",
+                      "outcome": "Kelalaian/pelanggaran tertangkap & dikoreksi.",
+                      "badge": "TERDETEKSI",
+                      "tone": "success"
+                    }
+                  ],
+                  [
+                    {
+                      "rowPayoff": "0",
+                      "colPayoff": "0",
+                      "outcome": "Tertib dan sumber daya pengawas hemat.",
+                      "tone": "neutral"
+                    },
+                    {
+                      "rowPayoff": "-4",
+                      "colPayoff": "+3",
+                      "outcome": "Pelanggaran lolos tanpa pengawasan.",
+                      "badge": "KECOLONGAN",
+                      "tone": "danger"
+                    }
+                  ]
+                ],
+                "takeaway": "Tidak ada 1 kotak stabil (siklus berputar). Karena itu, uji petik yang tidak mudah ditebak jauh lebih efektif dibanding jadwal pemeriksaan yang kaku."
+              }
+            ],
+            "verbatimClauseIds": [
+              "perbawaslu-1-2025:p6",
+              "perbawaslu-5-2022:p18"
+            ],
+            "criticalNotes": [
+              "Strategi acak/tidak terduga tetap wajib mengikuti metode penentuan sampel dan dokumentasi resmi (surat tugas, Form A) sesuai Perbawaslu 1/2025 dan Perbawaslu 5/2022.",
+              "Sudut pandang modul ini adalah merancang cakupan pengawasan yang efisien dengan sumber daya terbatas, bukan menyembunyikan informasi dari publik secara melawan hukum."
+            ],
+            "criticalPerspective": "Model Inspection Game menunjukkan logika efisiensi uji petik acak, tetapi dalam praktik pemilu terdapat tahapan wajib yang tetap harus diawasi melekat penuh (seperti rekapitulasi suara) dan tidak boleh diundi untuk dilewati."
+          },
+          {
+            "id": "sec-w02-u02-backward-induction",
+            "order": 2,
+            "layer": "literatur_pemilu",
+            "heading": "2. Pohon Keputusan & Berpikir dari Belakang (Backward Induction)",
+            "paragraphs": [
+              "Tidak semua interaksi terjadi serentak seperti tabel 2x2. Penanganan pelanggaran pemilu berlangsung bertahap: pelanggaran dilakukan, laporan masuk, pengawas melakukan kajian awal, lalu majelis memeriksa dan memutus. Interaksi berurutan ini paling mudah dibaca dengan pohon keputusan.",
+              "Cara menganalisis pohon keputusan disebut [[term:backward induction]] atau berpikir mundur dari tahap paling akhir ke awal. Anda bertanya terlebih dahulu: jika suatu pelanggaran sampai ke meja kajian akhir, apa yang realistis akan terjadi?",
+              "Apabila di tahap akhir pengawas sering kehabisan waktu, ragu menindaklanjuti, atau bukti Form A lemah sehingga perkara gugur, maka aktor di tahap awal sudah dapat menebak hasil akhirnya. Akibatnya, peringatan di awal terbaca sebagai [[term:ancaman kosong]] yang tidak perlu ditakuti.",
+              "Sebaliknya, ketika alur pembuktian Form A kuat dan tenggat kajian awal 2 hari pada Perbawaslu 7/2022 selalu ditepati, aktor di tahap awal melihat akhir yang pasti sejak hari pertama. Berpikir mundur membantu PKPP menemukan simpul prosedur mana yang paling sering melemahkan daya cegah."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "decision_branch",
+                "afterParagraph": 2,
+                "caption": "Membaca Mundur Pohon Keputusan Penanganan Pelanggaran",
+                "trigger": "Aktor Mempertimbangkan Melanggar di Tahap Awal",
+                "triggerSublabel": "Tarik garis mundur dari ujung penegakan untuk melihat keputusan di awal",
+                "branches": [
+                  {
+                    "condition": "Jika Ujung Akhir Kredibel",
+                    "target": "Form A Lengkap + Kajian Awal Tepat Waktu",
+                    "detail": "Ancaman sanksi dipercaya sejak awal sehingga aktor cenderung urung melanggar (pencegahan bekerja).",
+                    "tone": "success"
+                  },
+                  {
+                    "condition": "Jika Ujung Akhir Lemah",
+                    "target": "Bukti Kabur atau Tenggat Terlewat",
+                    "detail": "Peringatan awal terbaca sebagai ancaman kosong (empty threat) sehingga pelanggaran berulang.",
+                    "tone": "danger"
+                  }
+                ]
+              }
+            ],
+            "verbatimClauseIds": [
+              "perbawaslu-7-2022:p15",
+              "perbawaslu-7-2022:p26"
+            ],
+            "criticalNotes": [
+              "Kelemahan kecil di hilir (misalnya kronologi Form A kurang rinci) berdampak mundur ke hulu karena menurunkan wibawa pencegahan.",
+              "Menunda-nunda klarifikasi hingga melewati tenggat undang-undang otomatis mengubah sanksi berat menjadi ancaman kosong."
+            ],
+            "criticalPerspective": "Backward induction mengasumsikan semua pihak mampu memprediksi ujung prosedur dengan jernih. Di lapangan, aktor kadang salah menaksir risiko atau bertindak impulsif, sehingga pengawas tetap perlu komunikasi pencegahan yang eksplisit."
+          },
+          {
+            "id": "sec-w02-u02-komitmen-titik-fokus",
+            "order": 3,
+            "layer": "perbawaslu",
+            "heading": "3. Komitmen Kredibel & Titik Fokus Aturan (Schelling Point)",
+            "paragraphs": [
+              "Mengapa peraturan perundang-undangan menetapkan tenggat baku yang ketat—seperti batas [[deadline:2 hari]] kajian awal atau [[deadline:14 hari kerja]] putusan TSM—padahal kadang terasa menekan bagi pelaksana? Dari sisi strategi, aturan yang mengikat tangan pengawas sendiri justru merupakan sumber kekuatan.",
+              "Dalam teori permainan, langkah mengikat diri agar tidak bisa mundur dari janji atau sanksi disebut [[term:komitmen kredibel]]. Ketika pengawas terikat kewajiban hukum dan tenggat publik, pihak yang mencoba melobi untuk menunda perkara tahu bahwa pengawas tidak punya ruang negosiasi.",
+              "Selain itu, norma yang tertulis jelas, dipublikasikan luas, dan ditegakkan konsisten membentuk [[term:titik fokus]] (Schelling point)—patokan bersama yang otomatis dipilih banyak orang tanpa perlu berunding rumit. Contohnya adalah batas jadwal kampanye dan larangan masa tenang yang terang benderang.",
+              "Bagi PKPP, menyusun perencanaan pengawasan yang transparan (Pasal 15 Perbawaslu 5/2022) dan mematuhi tenggat secara disiplin berarti menjaga dua aset sekaligus: kredibilitas komitmen penegakan dan kejelasan titik fokus kepatuhan."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "comparison",
+                "afterParagraph": 2,
+                "caption": "Ancaman Kosong vs Komitmen Kredibel dalam Pengawasan",
+                "panels": [
+                  {
+                    "title": "Ancaman Kosong (Tidak Mengikat)",
+                    "subtitle": "Sanksi tergantung selera atau lobi",
+                    "tone": "danger",
+                    "items": [
+                      "Tenggat sering molor tanpa pencatatan terbuka.",
+                      "Bukti lapangan tidak segera dituangkan ke Form A.",
+                      "Pelanggar menguji batas karena yakin masih bisa dinegosiasi."
+                    ]
+                  },
+                  {
+                    "title": "Komitmen Kredibel (Mengikat Diri)",
+                    "subtitle": "Tenggat & SOP publik menutup celah tekanan",
+                    "tone": "success",
+                    "items": [
+                      "Jadwal kajian awal, registrasi, dan putusan dijalankan baku.",
+                      "Setiap peristiwa dituangkan ke Form A yang dapat diaudit berjenjang.",
+                      "Menjadi titik fokus kepatuhan bersama bagi seluruh peserta."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "verbatimClauseIds": [
+              "perbawaslu-5-2022:p15",
+              "perbawaslu-8-2022:p68"
+            ],
+            "criticalNotes": [
+              "Aturan yang terlalu kabur atau multi-tafsir gagal membentuk titik fokus, sehingga memicu sengketa tafsir di lapangan.",
+              "Kepatuhan pada tenggat hukum melindungi pengawas sendiri dari tekanan eksternal maupun aduan etik."
+            ],
+            "criticalPerspective": "Batas model: komitmen kredibel bukan berarti bersikap kaku tanpa proporsionalitas. Penegakan tetap harus menghormati hak jawab terlapor, asas keadilan, dan kewenangan berjenjang yang diatur Perbawaslu."
+          }
+        ]
+      },
+      "quizQuestions": [
+        {
+          "id": "w02-u02-q01",
+          "unitId": "w02-u02-permainan-pengawasan-dan-komitmen",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "Dalam model Inspection Game, mengapa jadwal pemeriksaan lapangan yang selalu sama dan diumumkan kaku mudah kehilangan efek cegah?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Karena objek pengawasan cukup tertib saat jadwal pemeriksaan dan melanggar di luar jadwal tersebut."
+            },
+            {
+              "key": "B",
+              "text": "Karena pemeriksaan lapangan dilarang dilakukan lebih dari satu kali dalam sebulan."
+            },
+            {
+              "key": "C",
+              "text": "Karena Inspection Game memiliki satu Nash equilibrium murni di mana semua pihak selalu patuh."
+            },
+            {
+              "key": "D",
+              "text": "Karena pengawas tidak memerlukan bukti Form A jika jadwal sudah diumumkan."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Pada Inspection Game tidak ada satu titik keseimbangan tetap; jadwal kaku membuat pihak diawasi mudah memprediksi kapan pengawas absen, sehingga diperlukan sampel uji petik yang tidak mudah ditebak.",
+          "clauseIds": [
+            "perbawaslu-1-2025:p6"
+          ],
+          "linkedFlashcardId": "w02-u02-fc01"
+        },
+        {
+          "id": "w02-u02-q02",
+          "unitId": "w02-u02-permainan-pengawasan-dan-komitmen",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "timeline_order",
+          "targetRank": "ahli_muda",
+          "prompt": "Urutkan langkah penerapan berpikir mundur (backward induction) untuk mengecek apakah pencegahan pelanggaran di wilayah Anda benar-benar kredibel.",
+          "steps": [
+            {
+              "id": "s1",
+              "label": "Periksa ujung akhir: apakah bukti & tenggat kajian sampai putusan selama ini tuntas tepat waktu"
+            },
+            {
+              "id": "s2",
+              "label": "Identifikasi simpul lemah di tengah prosedur yang membuat laporan/temuan sering gugur"
+            },
+            {
+              "id": "s3",
+              "label": "Perkuat standar Form A dan disiplin tenggat di simpul lemah tersebut"
+            },
+            {
+              "id": "s4",
+              "label": "Sampaikan peringatan pencegahan yang kini dipercaya peserta sejak tahap awal"
+            }
+          ],
+          "correctStepOrder": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "explanation": "Berpikir mundur selalu dimulai dari memeriksa kepastian hasil di tahap paling akhir, menelusuri simpul lemah ke belakang, memperbaikinya, lalu menjadikan kepastian itu dasar pencegahan di awal.",
+          "clauseIds": [
+            "perbawaslu-7-2022:p15",
+            "perbawaslu-5-2022:p18"
+          ],
+          "linkedFlashcardId": "w02-u02-fc02"
+        },
+        {
+          "id": "w02-u02-q03",
+          "unitId": "w02-u02-permainan-pengawasan-dan-komitmen",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_muda",
+          "prompt": "Mengapa batas waktu penanganan pelanggaran yang tertulis tegas di peraturan justru memperkuat posisi pengawas menurut konsep komitmen kredibel?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Karena menutup ruang lobi atau penundaan sepihak sehingga semua pihak tahu perkara wajib diproses."
+            },
+            {
+              "key": "B",
+              "text": "Karena membebaskan pengawas dari kewajiban melakukan klarifikasi saksi."
+            },
+            {
+              "key": "C",
+              "text": "Karena memungkinkan pengawas mengganti jenis sanksi di luar undang-undang."
+            },
+            {
+              "key": "D",
+              "text": "Karena membuat setiap laporan otomatis terbukti tanpa kajian awal."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Kewajiban tenggat yang mengikat secara publik membuat pengawas tidak bisa ditekan untuk mengulur waktu, sehingga komitmen penegakan menjadi kredibel.",
+          "clauseIds": [
+            "perbawaslu-8-2022:p68"
+          ],
+          "linkedFlashcardId": "w02-u02-fc03"
+        }
+      ],
+      "caseScenarios": [
+        {
+          "id": "w02-c02-uji-petik-pdpb",
+          "caseCode": "KASUS-GT02",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u02-permainan-pengawasan-dan-komitmen",
+          "targetRank": "ahli_muda",
+          "title": "Merancang Strategi Uji Petik PDPB dengan Tim Terbatas",
+          "isFictionalized": true,
+          "relatedChecklistId": "form-a-pengawasan",
+          "entryNodeId": "n1",
+          "nodes": {
+            "n1": {
+              "id": "n1",
+              "stepNumber": 1,
+              "situationText": "Bawaslu Kabupaten Y (fiktif) membawahi 120 desa, tetapi tim uji petik PDPB triwulanan hanya mampu memeriksa 15 desa per siklus. Selama tiga triwulan terakhir, tim selalu mendatangi 15 desa dekat ibu kota kabupaten dengan urutan yang sama. Berdasarkan pola Inspection Game di bawah ini, perbaikan desain apa yang paling tepat Anda usulkan sebagai PKPP?",
+              "visualBlock": {
+                "kind": "payoff_matrix",
+                "caption": "Peta Inspection Game Uji Petik PDPB (Ilustrasi Fiktif)",
+                "readingGuide": "Jika 105 desa jauh tahu peluang diperiksa = 0%, mereka terdorong ke kolom kanan (Abai Pemutakhiran).",
+                "rowPlayer": "Tim Uji Petik",
+                "colPlayer": "Pengelola Data",
+                "rowStrategies": [
+                  "Lakukan Uji Petik",
+                  "Tidak Uji Petik"
+                ],
+                "colStrategies": [
+                  "Mutakhirkan Tertib",
+                  "Abai Pemutakhiran"
+                ],
+                "cells": [
+                  [
+                    {
+                      "rowPayoff": "-1",
+                      "colPayoff": "0",
+                      "outcome": "Data akurat, biaya survei terpakai.",
+                      "tone": "neutral"
+                    },
+                    {
+                      "rowPayoff": "+3",
+                      "colPayoff": "-5",
+                      "outcome": "Data TMS ditemukan & wajib saran perbaikan.",
+                      "badge": "TERDETEKSI",
+                      "tone": "success"
+                    }
+                  ],
+                  [
+                    {
+                      "rowPayoff": "0",
+                      "colPayoff": "0",
+                      "outcome": "Data akurat, anggaran hemat.",
+                      "tone": "neutral"
+                    },
+                    {
+                      "rowPayoff": "-4",
+                      "colPayoff": "+3",
+                      "outcome": "Pemilih meninggal/pindah tetap lolos di daftar.",
+                      "badge": "KECOLONGAN",
+                      "tone": "danger"
+                    }
+                  ]
+                ]
+              },
+              "choices": [
+                {
+                  "id": "c1a",
+                  "label": "Susun rancangan sampel uji petik berbasis indikator kerawanan ditambah sampel acak lintas kecamatan agar seluruh desa memiliki peluang diperiksa yang nyata.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Seluruh wilayah menyadari risiko pemeriksaan acak dan terarah, sehingga akurasi pemutakhiran data meningkat merata.",
+                  "sopFeedback": "Tepat. Sesuai Pasal 6 Perbawaslu 1/2025, uji petik dirancang efektif untuk menguji akurasi data pemilih, lalu hasilnya dituangkan dalam Form A.",
+                  "clauseIds": [
+                    "perbawaslu-1-2025:p6",
+                    "perbawaslu-5-2022:p18"
+                  ],
+                  "nextNodeId": "n2"
+                },
+                {
+                  "id": "c1b",
+                  "label": "Pertahankan 15 desa dekat kota saja agar biaya transportasi rendah dan target laporan cepat selesai.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Desa di luar rute rutin tidak pernah teruji sehingga pemilih tidak memenuhi syarat menumpuk di wilayah pinggiran.",
+                  "sopFeedback": "Keliru. Pola yang mudah ditebak menghilangkan efek cegah pada 105 desa lain dan melemahkan tujuan pengawasan PDPB yang komprehensif.",
+                  "clauseIds": [
+                    "perbawaslu-1-2025:p3",
+                    "perbawaslu-1-2025:p6"
+                  ],
+                  "nextNodeId": "n2"
+                }
+              ]
+            },
+            "n2": {
+              "id": "n2",
+              "stepNumber": 2,
+              "situationText": "Hasil uji petik acak menemukan 28 data pemilih meninggal yang belum dicoret di dua desa sampel. Agar efek komitmen kredibel bekerja pada siklus berikutnya, tindak lanjut PKPP yang tepat adalah...",
+              "choices": [
+                {
+                  "id": "c2a",
+                  "label": "Catat rinci dalam Form A, susun bahan saran perbaikan tertulis ke KPU Kabupaten/Kota, dan pantau tindak lanjutnya pada rapat rekapitulasi PDPB.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Saran perbaikan tertelusur resmi dan ditindaklanjuti pada rekapitulasi triwulanan berikutnya.",
+                  "sopFeedback": "Benar. Pasal 9 Perbawaslu 1/2025 menegaskan mekanisme saran perbaikan atas kekeliruan penyelenggaraan PDPB.",
+                  "clauseIds": [
+                    "perbawaslu-1-2025:p9",
+                    "perbawaslu-5-2022:p18"
+                  ],
+                  "nextNodeId": null
+                },
+                {
+                  "id": "c2b",
+                  "label": "Simpan data temuan sebagai catatan internal tanpa menyampaikan saran perbaikan tertulis agar hubungan koordinasi tetap santai.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Kekeliruan daftar pemilih tidak pernah dikoreksi dan uji petik berubah menjadi rutinitas tanpa dampak.",
+                  "sopFeedback": "Keliru. Tidak menindaklanjuti kekeliruan yang ditemukan melanggar prinsip efektif dan kewajiban saran perbaikan pada Perbawaslu 1/2025.",
+                  "clauseIds": [
+                    "perbawaslu-1-2025:p9",
+                    "peraturan-dkpp-2-2017:p17"
+                  ],
+                  "nextNodeId": null
+                }
+              ]
+            }
+          },
+          "clauseIds": [
+            "perbawaslu-1-2025:p6",
+            "perbawaslu-1-2025:p9",
+            "perbawaslu-5-2022:p18"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "w02-u02-fc01",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u02-permainan-pengawasan-dan-komitmen",
+          "factType": "definition",
+          "frontPrompt": "Apa inti pelajaran Inspection Game bagi uji petik PDPB dan pengawasan tahapan?",
+          "backHighlight": "Sampel acak/tidak terduga lebih efektif daripada jadwal kaku",
+          "backContext": "Karena tidak ada keseimbangan murni, pemeriksaan yang sulit ditebak menjaga efek cegah meski sumber daya pengawas terbatas.",
+          "clauseIds": [
+            "perbawaslu-1-2025:p6"
+          ]
+        },
+        {
+          "id": "w02-u02-fc02",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u02-permainan-pengawasan-dan-komitmen",
+          "factType": "sequence",
+          "frontPrompt": "Dari mana arah analisis berpikir mundur (backward induction) dimulai?",
+          "backHighlight": "Dari tahap paling akhir ditarik mundur ke awal",
+          "backContext": "Dengan melihat kepastian hasil di hilir (kajian dan putusan), pengawas tahu apakah pencegahan di hulu benar-benar dipercaya.",
+          "clauseIds": [
+            "perbawaslu-7-2022:p15"
+          ]
+        },
+        {
+          "id": "w02-u02-fc03",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u02-permainan-pengawasan-dan-komitmen",
+          "factType": "definition",
+          "frontPrompt": "Apa fungsi tenggat ketat dalam peraturan menurut konsep komitmen kredibel?",
+          "backHighlight": "Mengikat pengawas agar bebas dari tekanan penundaan",
+          "backContext": "Kewajiban tenggat publik menjadikan penegakan hukum kredibel sekaligus titik fokus (Schelling point) kepatuhan bersama.",
+          "clauseIds": [
+            "perbawaslu-8-2022:p68"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w02-u03-informasi-pelaporan-dan-mediasi",
+      "domainId": "w02-teori-permainan-pengawasan",
+      "order": 3,
+      "title": "Dilema Pelapor, Penyaringan Berkas & Negosiasi Mediasi",
+      "estimatedMinutes": {
+        "deepDive": 11,
+        "quiz": 5,
+        "caseSim": 5
+      },
+      "contentVersion": 1,
+      "requireDeepDiveBeforeQuiz": false,
+      "deepDive": {
+        "id": "dd-w02-u03",
+        "title": "Mengurai Masalah Informasi pada Pelaporan Warga dan Mediasi Sengketa",
+        "workplaceTrigger": "Di meja penerimaan laporan, Anda menghadapi dua gejala yang bertolak belakang: di satu sisi banyak warga melihat pelanggaran namun enggan melapor, di sisi lain ada laporan masuk tanpa bukti memadai. Sementara di ruang sengketa proses, sebagian mediasi cepat sepakat namun sebagian lain langsung buntu menuju adjudikasi.",
+        "legalCascadeOrder": [
+          "literatur_pemilu",
+          "uu_pemilu",
+          "perbawaslu"
+        ],
+        "sections": [
+          {
+            "id": "sec-w02-u03-volunteers-dilemma",
+            "order": 1,
+            "layer": "literatur_pemilu",
+            "heading": "1. Volunteer's Dilemma: Saat Semua Melihat, tapi Menunggu Orang Lain Melapor",
+            "paragraphs": [
+              "Pada modul Filsafat Pemilu (`W01`), kita membahas [[term:omisi kolektif]] ketika banyak orang merasa tindakannya sendiri terlalu kecil pengaruhnya. Dalam teori permainan, fenomena serupa saat menyaksikan pelanggaran disebut [[term:Volunteer's Dilemma]] (Dilema Sukarelawan).",
+              "Cukup satu warga yang melapor agar dugaan pelanggaran ditangani (manfaat bersama +5). Namun melapor membutuhkan biaya nyata: waktu, tenaga menyusun berkas, dan risiko rasa tidak nyaman di lingkungan (biaya -3, hasil bersih pelapor +2). Jika orang lain yang melapor, warga yang diam menikmati hasil penuh (+5) tanpa menanggung biaya.",
+              "Lihat matriks di bawah ini: hasilnya adalah dua keseimbangan asimetris (salah satu melapor, yang lain diam). Masalahnya, karena tidak saling mengenal, setiap warga berharap orang lainlah yang menjadi sukarelawan. Akibatnya, semua jatuh ke kotak (Diam, Diam) dengan hasil (0, 0).",
+              "Inilah alasan arsitektur Pasal 454 UU Pemilu menyediakan dua pintu sejajar—[[term:Temuan]] dan [[term:Laporan]]—serta pengawasan partisipatif. Pengawas tidak boleh pasif menunggu keberanian warga, sekaligus perlu memudahkan layanan penerimaan laporan agar biaya psikologis dan administratif pelapor serendah mungkin."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "payoff_matrix",
+                "afterParagraph": 2,
+                "caption": "Ilustrasi 4 — Volunteer's Dilemma pada Pelaporan Masyarakat",
+                "readingGuide": "Manfaat bila pelanggaran ditangani = +5, biaya pribadi melapor = -3. Perhatikan mengapa warga saling menunggu pihak lain maju lebih dulu.",
+                "rowPlayer": "Warga A",
+                "colPlayer": "Warga B",
+                "rowStrategies": [
+                  "Melapor",
+                  "Diam / Menunggu"
+                ],
+                "colStrategies": [
+                  "Melapor",
+                  "Diam / Menunggu"
+                ],
+                "cells": [
+                  [
+                    {
+                      "rowPayoff": "+2",
+                      "colPayoff": "+2",
+                      "outcome": "Pelanggaran ditangani; keduanya menanggung waktu melapor.",
+                      "tone": "neutral"
+                    },
+                    {
+                      "rowPayoff": "+2",
+                      "colPayoff": "+5",
+                      "outcome": "A menanggung biaya; B ikut menikmati hasil tanpa repot.",
+                      "isEquilibrium": true,
+                      "badge": "NASH ASIMETRIS",
+                      "tone": "brass"
+                    }
+                  ],
+                  [
+                    {
+                      "rowPayoff": "+5",
+                      "colPayoff": "+2",
+                      "outcome": "B menanggung biaya; A ikut menikmati hasil tanpa repot.",
+                      "isEquilibrium": true,
+                      "badge": "NASH ASIMETRIS",
+                      "tone": "brass"
+                    },
+                    {
+                      "rowPayoff": "0",
+                      "colPayoff": "0",
+                      "outcome": "Saling menunggu; tidak ada laporan masuk.",
+                      "badge": "OMISI KOLEKTIF",
+                      "tone": "danger"
+                    }
+                  ]
+                ],
+                "takeaway": "Semakin tinggi biaya atau kerumitan melapor, semakin besar peluang semua warga diam. Jalur Temuan pengawas aktif dan layanan ramah memutus kebuntuan ini."
+              }
+            ],
+            "verbatimClauseIds": [
+              "uu-7-2017-pemilu:p454",
+              "dkpp-filsafat-2018:bab15-moralitas-omisi"
+            ],
+            "criticalNotes": [
+              "Menurunkan biaya melapor bukan berarti melonggarkan syarat bukti, melainkan memperjelas panduan formulir dan respons cepat petugas penerima laporan.",
+              "Jika warga ragu melapor, informasi awal tetap dapat ditelusuri melalui mekanisme investigasi/pengawasan aktif menjadi Temuan (Perbawaslu 7/2022)."
+            ],
+            "criticalPerspective": "Model Dilema Sukarelawan membantu menjelaskan rendahnya laporan meski pelanggaran terlihat luas. Namun, faktor sosial-budaya dan perlindungan rasa aman pelapor di lapangan jauh lebih kompleks daripada sekadar angka biaya -3."
+          },
+          {
+            "id": "sec-w02-u03-screening-tipe-error",
+            "order": 2,
+            "layer": "perbawaslu",
+            "heading": "2. Syarat Formil-Materil Sebagai Penyaring & Risiko Dua Jenis Kesalahan",
+            "paragraphs": [
+              "Di sisi lain meja penerimaan, Bawaslu menghadapi [[term:asimetri informasi]]: pelapor tahu apakah aduannya berdasarkan fakta atau sekadar rumor politik, sedangkan pengawas awalnya belum tahu. Dalam ekonomi informasi, syarat formil dan materil (Pasal 11 dan 16 Perbawaslu 7/2022) berfungsi sebagai mekanisme [[term:penyaringan]] (screening).",
+              "Syarat identitas jelas, uraian kejadian, saksi, dan bukti awal menciptakan biaya sinyal yang wajar. Pelapor dengan fakta nyata mampu memenuhi syarat tersebut (atau melengkapinya saat masa perbaikan), sedangkan laporan iseng tanpa dasar tersaring sebelum membebani ruang klarifikasi.",
+              "Namun setiap alat penyaring memiliki dua sisi risiko yang dikenal dalam teori keputusan sebagai [[term:Salah Tolak]] (false negative) dan [[term:Salah Terima]] (false positive). Jika penyaringan terlalu kaku tanpa pemberitahuan perbaikan yang jelas, pelanggaran nyata gugur di meja administrasi. Jika terlalu longgar, sumber daya sidang habis oleh aduan tanpa bukti.",
+              "Di sinilah kebijaksanaan desain Pasal 24 Perbawaslu 7/2022 terlihat jelas: sebelum laporan yang belum lengkap dihentikan, Bawaslu memberi kesempatan perbaikan berkas dalam tenggat resmi. Mekanisme ini menyeimbangkan ketertiban hukum sekaligus mencegah risiko salah tolak."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "comparison",
+                "afterParagraph": 2,
+                "caption": "Dua Risiko Kesalahan pada Meja Kajian Awal",
+                "panels": [
+                  {
+                    "title": "Risiko Salah Tolak (False Negative)",
+                    "subtitle": "Pelanggaran nyata gugur di gerbang awal",
+                    "tone": "danger",
+                    "items": [
+                      "Pelapor awam tidak diberi arahan jelas saat kekurangan berkas.",
+                      "Laporan berpotensi benar berhenti sebelum diperiksa substansinya.",
+                      "Dampak: menurunkan kepercayaan publik dan melemahkan efek cegah."
+                    ]
+                  },
+                  {
+                    "title": "Risiko Salah Terima (False Positive)",
+                    "subtitle": "Aduan tanpa dasar bukti dipaksa lanjut",
+                    "tone": "brass",
+                    "items": [
+                      "Laporan tanpa identitas jelas atau tanpa bukti awal langsung diregistrasi.",
+                      "Menyita waktu klarifikasi, saksi, dan majelis secara tidak proporsional.",
+                      "Dampak: mengganggu kepastian hukum bagi peserta yang patuh."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "verbatimClauseIds": [
+              "perbawaslu-7-2022:p11",
+              "perbawaslu-7-2022:p16",
+              "perbawaslu-7-2022:p24"
+            ],
+            "criticalNotes": [
+              "Memberitahukan kekurangan syarat formil/materil secara transparan pada masa perbaikan bukan bentuk keberpihakan, melainkan kewajiban prosedural.",
+              "Kajian awal wajib tetap berpegang pada unsur objektif Pasal 16 Perbawaslu 7/2022, bukan prasangka pribadi terhadap pelapor."
+            ],
+            "criticalPerspective": "Konsep penyaringan (screening) menjelaskan rasionalitas syarat formil-materil secara konseptual. Dalam pelaksanaan, PKPP tidak boleh menambah syarat di luar ketentuan Perbawaslu 7/2022."
+          },
+          {
+            "id": "sec-w02-u03-mediasi-batna",
+            "order": 3,
+            "layer": "perbawaslu",
+            "heading": "3. Tawar-Menawar di Bawah Bayangan Hukum: Mediasi vs Adjudikasi",
+            "paragraphs": [
+              "Dalam penyelesaian sengketa proses antara peserta pemilu dan KPU (Perbawaslu 9/2022), mediasi wajib ditempuh sebelum adjudikasi. Mengapa sebagian perkara berujung sepakat di ruang mediasi, sementara lainnya ngotot ke adjudikasi? Teori tawar-menawar menjelaskannya lewat konsep [[term:BATNA]] (pilihan terbaik jika perundingan gagal).",
+              "Dalam sengketa proses, BATNA kedua pihak adalah putusan [[term:adjudikasi]]—yang memakan waktu sidang pembuktian lebih panjang dan hasilnya belum tentu memenangkan seluruh tuntutan. Karena itu, perundingan mediasi berlangsung di bawah bayangan hukum putusan adjudikasi.",
+              "Kesepakatan mediasi tercipta ketika ada [[term:ruang temu kesepakatan]] (ZOPA): kedua pihak menilai kesepakatan cepat yang tetap sah menurut peraturan lebih menguntungkan dibanding menanggung risiko kalah dan biaya waktu di adjudikasi. Sebaliknya, jika satu pihak terlalu yakin pasti menang mutlak di adjudikasi, mediasi cenderung buntu.",
+              "Bagi PKPP yang mendukung administrasi dan bahan telaah mediasi (Pasal 42–50 Perbawaslu 9/2022), pemahaman ini membantu menyiapkan peta duduk perkara dan norma rujukan secara jernih agar kedua pihak melihat batas hukum secara realistis—tanpa pernah memaksa kesepakatan yang melanggar undang-undang."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "decision_branch",
+                "afterParagraph": 2,
+                "caption": "Dinamika Mediasi di Bawah Bayangan Adjudikasi (Perbawaslu 9/2022)",
+                "trigger": "Permohonan Sengketa Diregistrasi → Tahap Mediasi (Pasal 42 Perbawaslu 9/2022)",
+                "triggerSublabel": "Kedua pihak membandingkan tawaran mediasi dengan perkiraan hasil adjudikasi (BATNA)",
+                "branches": [
+                  {
+                    "condition": "Ada Ruang Temu (ZOPA) & Sesuai Norma",
+                    "target": "Kesepakatan Mediasi (Pasal 48 & 50 Perbawaslu 9/2022)",
+                    "detail": "Sengketa tuntas lebih cepat, pasti, hemat waktu tahapan, dan dituangkan dalam putusan mediasi yang mengikat.",
+                    "tone": "success"
+                  },
+                  {
+                    "condition": "Tidak Sepakat / Salah Satu Pihak Yakin Menang",
+                    "target": "Lanjut ke Sidang Adjudikasi (Pasal 52 Perbawaslu 9/2022)",
+                    "detail": "Pembuktian formal terbuka di hadapan majelis; kepastian hasil bergantung pada alat bukti dan norma hukum.",
+                    "tone": "brass"
+                  }
+                ]
+              }
+            ],
+            "verbatimClauseIds": [
+              "perbawaslu-9-2022:p42",
+              "perbawaslu-9-2022:p48",
+              "perbawaslu-9-2022:p52"
+            ],
+            "criticalNotes": [
+              "Kesepakatan mediasi dilarang bertentangan dengan ketentuan peraturan perundang-undangan; tidak semua hal dapat dikompromikan.",
+              "Pimpinan mediasi dan jajaran PKPP wajib menjaga sikap netral serta tidak menekan pemohon maupun termohon untuk sepakat."
+            ],
+            "criticalPerspective": "Batas model: BATNA berasal dari literatur negosiasi umum. Pada sengketa pemilu, ruang kompromi dibatasi ketat oleh hukum publik—kesepakatan yang melanggar UU Pemilu atau PKPU tetap tidak sah."
+          }
+        ]
+      },
+      "quizQuestions": [
+        {
+          "id": "w02-u03-q01",
+          "unitId": "w02-u03-informasi-pelaporan-dan-mediasi",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "Apa penyebab utama tidak adanya laporan masyarakat dalam situasi Volunteer's Dilemma meskipun banyak warga menyaksikan pelanggaran?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tiap warga menanggung biaya pribadi jika melapor, sehingga saling berharap warga lain yang melapor lebih dulu."
+            },
+            {
+              "key": "B",
+              "text": "Warga dilarang oleh UU Pemilu untuk menyampaikan laporan pelanggaran."
+            },
+            {
+              "key": "C",
+              "text": "Setiap warga memperoleh keuntungan pribadi lebih besar jika melapor bersama-sama."
+            },
+            {
+              "key": "D",
+              "text": "Bawaslu hanya memproses perkara yang berasal dari laporan peserta pemilu."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Ketika biaya pribadi melapor terasa tinggi sementara manfaatnya dinikmati bersama, setiap orang tergoda menunggu orang lain maju, sehingga berakhir pada diam massal.",
+          "clauseIds": [
+            "uu-7-2017-pemilu:p454"
+          ],
+          "linkedFlashcardId": "w02-u03-fc01"
+        },
+        {
+          "id": "w02-u03-q02",
+          "unitId": "w02-u03-informasi-pelaporan-dan-mediasi",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_muda",
+          "prompt": "Bagaimana mekanisme kesempatan perbaikan syarat formil/materil pada Perbawaslu 7/2022 membantu menyeimbangkan dua jenis kesalahan keputusan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mencegah salah tolak terhadap laporan berdasar fakta yang belum lengkap, sambil tetap menyaring laporan kosong bukti."
+            },
+            {
+              "key": "B",
+              "text": "Menghapus kewajiban melampirkan bukti awal agar semua laporan langsung disidangkan."
+            },
+            {
+              "key": "C",
+              "text": "Menolak permanen setiap laporan yang memiliki kesalahan pengetikan kecil tanpa pemberitahuan."
+            },
+            {
+              "key": "D",
+              "text": "Mengganti peran kajian awal dengan musyawarah informal antara pelapor dan terlapor."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Masa perbaikan menjaga keseimbangan: pelapor beritikad baik terbantu melengkapi berkas (mengurangi salah tolak), sementara aduan tanpa dasar tetap tersaring (mengurangi salah terima).",
+          "clauseIds": [
+            "perbawaslu-7-2022:p16",
+            "perbawaslu-7-2022:p24"
+          ],
+          "linkedFlashcardId": "w02-u03-fc02"
+        },
+        {
+          "id": "w02-u03-q03",
+          "unitId": "w02-u03-informasi-pelaporan-dan-mediasi",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_muda",
+          "prompt": "Dalam penyelesaian sengketa proses menurut Perbawaslu 9/2022, apa yang berfungsi sebagai BATNA (alternatif bila mediasi gagal) bagi pemohon dan termohon?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lanjut ke sidang adjudikasi beserta seluruh biaya waktu dan ketidakpastian putusannya."
+            },
+            {
+              "key": "B",
+              "text": "Menghentikan seluruh tahapan pemilu di kabupaten/kota sampai ada kesepakatan."
+            },
+            {
+              "key": "C",
+              "text": "Meminta mediator memutuskan kompromi yang menyimpang dari undang-undang."
+            },
+            {
+              "key": "D",
+              "text": "Mengulang pencalonan peserta dari awal tanpa dasar hukum."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Bila mediasi tidak mencapai sepakat, perkara otomatis berlanjut ke sidang adjudikasi (Pasal 52 Perbawaslu 9/2022), sehingga perkiraan hasil adjudikasi menjadi acuan tawar-menawar di ruang mediasi.",
+          "clauseIds": [
+            "perbawaslu-9-2022:p42",
+            "perbawaslu-9-2022:p52"
+          ],
+          "linkedFlashcardId": "w02-u03-fc03"
+        }
+      ],
+      "caseScenarios": [
+        {
+          "id": "w02-c03-mediasi-sengketa",
+          "caseCode": "KASUS-GT03",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u03-informasi-pelaporan-dan-mediasi",
+          "targetRank": "ahli_muda",
+          "title": "Membaca Kebuntuan Mediasi Sengketa Verifikasi Dokumen",
+          "isFictionalized": true,
+          "entryNodeId": "n1",
+          "nodes": {
+            "n1": {
+              "id": "n1",
+              "stepNumber": 1,
+              "situationText": "Partai Z (fiktif) mengajukan permohonan sengketa proses atas berita acara verifikasi KPU Kabupaten terkait unggahan berkas yang sempat terkendala sistem. Menjelang mediasi, kedua pihak datang dengan posisi sangat kaku. Sebagai PKPP yang menyiapkan bahan telaah pendukung pimpinan mediasi, bagaimana Anda membantu memetakan ruang penyelesaian secara netral?",
+              "visualBlock": {
+                "kind": "decision_branch",
+                "caption": "Peta Pilihan Mediasi vs Adjudikasi Sengketa Partai Z (Fiktif)",
+                "trigger": "Sidang Mediasi Sengketa Verifikasi Dokumen",
+                "triggerSublabel": "Bandingkan ruang solusi sah dengan risiko proses adjudikasi",
+                "branches": [
+                  {
+                    "condition": "Fokus ke Fakta Teknis & Norma",
+                    "target": "Ruang Temu Sah di Mediasi",
+                    "detail": "Verifikasi ulang log kendala sistem dalam koridor PKPU & Perbawaslu, hemat waktu tahapan.",
+                    "tone": "success"
+                  },
+                  {
+                    "condition": "Saling Bertahan Tanpa Uji Fakta",
+                    "target": "Buntu → Adjudikasi (Pasal 52)",
+                    "detail": "Proses sidang pembuktian panjang dengan risiko putusan tidak sesuai harapan salah satu pihak.",
+                    "tone": "brass"
+                  }
+                ]
+              },
+              "choices": [
+                {
+                  "id": "c1a",
+                  "label": "Susun ringkasan objek sengketa, kronologi kendala sistem, dan rujukan norma PKPU/Perbawaslu secara berimbang agar pimpinan mediasi dapat memfasilitasi dialog berbasis fakta.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Kedua pihak memahami batas norma secara jernih sehingga mulai membuka ruang kesepakatan pemeriksaan teknis yang sah.",
+                  "sopFeedback": "Tepat. Memperjelas informasi norma dan fakta membantu kedua pihak menakar BATNA secara realistis tanpa melanggar netralitas mediator.",
+                  "clauseIds": [
+                    "perbawaslu-9-2022:p42",
+                    "perbawaslu-9-2022:p45"
+                  ],
+                  "nextNodeId": "n2"
+                },
+                {
+                  "id": "c1b",
+                  "label": "Sarankan pimpinan mediasi menekan KPU agar meloloskan berkas Partai Z demi menghindari sidang adjudikasi.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Posisi Bawaslu tampak tidak netral dan berisiko melahirkan kesepakatan yang melanggar aturan verifikasi.",
+                  "sopFeedback": "Keliru. Mediasi tidak boleh menekan salah satu pihak maupun menghasilkan kesepakatan yang bertentangan dengan peraturan perundang-undangan.",
+                  "clauseIds": [
+                    "perbawaslu-9-2022:p42",
+                    "peraturan-dkpp-2-2017:p15"
+                  ],
+                  "nextNodeId": "n2"
+                }
+              ]
+            },
+            "n2": {
+              "id": "n2",
+              "stepNumber": 2,
+              "situationText": "Setelah dialog terbuka, kedua pihak ternyata tetap tidak mencapai kata sepakat karena perbedaan penafsiran aturan batas akhir unggahan. Langkah prosedural berikutnya yang tepat adalah...",
+              "choices": [
+                {
+                  "id": "c2a",
+                  "label": "Siapkan berita acara mediasi tidak mencapai kesepakatan dan dukung transisi berkas ke tahap adjudikasi sesuai Pasal 48 dan Pasal 52 Perbawaslu 9/2022.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Hak hukum kedua pihak terjaga penuh dan sengketa diuji secara terbuka melalui pembuktian adjudikasi.",
+                  "sopFeedback": "Benar. Kebuntuan mediasi bukan kegagalan pengawas; adjudikasi adalah mekanisme hukum yang sah untuk memutus perbedaan tafsir norma.",
+                  "clauseIds": [
+                    "perbawaslu-9-2022:p48",
+                    "perbawaslu-9-2022:p52"
+                  ],
+                  "nextNodeId": null
+                },
+                {
+                  "id": "c2b",
+                  "label": "Perpanjang mediasi secara tidak resmi melewati batas waktu agar kedua pihak akhirnya mau berdamai.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Jadwal penyelesaian sengketa molor dan melanggar kepastian hukum tahapan pemilu.",
+                  "sopFeedback": "Keliru. Penyelesaian sengketa proses terikat tenggat ketat Perbawaslu 9/2022; bila tidak sepakat, segera lanjut ke adjudikasi.",
+                  "clauseIds": [
+                    "perbawaslu-9-2022:p48",
+                    "perbawaslu-9-2022:p52"
+                  ],
+                  "nextNodeId": null
+                }
+              ]
+            }
+          },
+          "clauseIds": [
+            "perbawaslu-9-2022:p42",
+            "perbawaslu-9-2022:p48",
+            "perbawaslu-9-2022:p52"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "w02-u03-fc01",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u03-informasi-pelaporan-dan-mediasi",
+          "factType": "definition",
+          "frontPrompt": "Apa yang dimaksud Volunteer's Dilemma dalam konteks pelaporan pemilu?",
+          "backHighlight": "Semua melihat pelanggaran, tapi saling tunggu melapor",
+          "backContext": "Karena melapor punya biaya pribadi sedangkan hasilnya dinikmati bersama, jalur Temuan aktif Bawaslu dan layanan ramah sangat penting.",
+          "clauseIds": [
+            "uu-7-2017-pemilu:p454"
+          ]
+        },
+        {
+          "id": "w02-u03-fc02",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u03-informasi-pelaporan-dan-mediasi",
+          "factType": "exception",
+          "frontPrompt": "Dua risiko kesalahan apa yang diseimbangkan oleh syarat formil-materil dan masa perbaikan?",
+          "backHighlight": "Salah Tolak (false negative) & Salah Terima (false positive)",
+          "backContext": "Syarat bukti menyaring laporan iseng, sementara masa perbaikan Pasal 24 Perbawaslu 7/2022 mencegah laporan valid gugur karena kekurangan administratif.",
+          "clauseIds": [
+            "perbawaslu-7-2022:p16",
+            "perbawaslu-7-2022:p24"
+          ]
+        },
+        {
+          "id": "w02-u03-fc03",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u03-informasi-pelaporan-dan-mediasi",
+          "factType": "definition",
+          "frontPrompt": "Apa arti BATNA dalam mediasi sengketa proses Bawaslu?",
+          "backHighlight": "Alternatif terbaik bila mediasi gagal (Adjudikasi)",
+          "backContext": "Perkiraan biaya waktu dan risiko kalah pada sidang adjudikasi membentuk ruang temu kesepakatan yang sah di mediasi.",
+          "clauseIds": [
+            "perbawaslu-9-2022:p42",
+            "perbawaslu-9-2022:p52"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w02-u04-desain-mekanisme-reputasi-batas-model",
+      "domainId": "w02-teori-permainan-pengawasan",
+      "order": 4,
+      "title": "Prinsipal-Agen, Reputasi Berulang & Batas Model (Goodhart's Law)",
+      "estimatedMinutes": {
+        "deepDive": 11,
+        "quiz": 5,
+        "caseSim": 5
+      },
+      "contentVersion": 1,
+      "requireDeepDiveBeforeQuiz": false,
+      "deepDive": {
+        "id": "dd-w02-u04",
+        "title": "Merancang Sistem Pengawasan Berjenjang Sekaligus Mengenali Batas Teori",
+        "workplaceTrigger": "Pengawasan pemilu dijalankan berjenjang dari Bawaslu RI hingga Pengawas TPS, sementara kinerja PKPP dievaluasi lewat target tahunan. Memahami hubungan pemberi mandat-pelaksana, nilai reputasi jangka panjang, serta jebakan mengejar angka target (Goodhart's Law) menjaga pengawasan tetap bermutu dan tidak terjebak formalitas.",
+        "legalCascadeOrder": [
+          "literatur_pemilu",
+          "uu_pemilu",
+          "permenpan_pkpp",
+          "peraturan_dkpp"
+        ],
+        "sections": [
+          {
+            "id": "sec-w02-u04-prinsipal-agen",
+            "order": 1,
+            "layer": "uu_pemilu",
+            "heading": "1. Hubungan Prinsipal–Agen dalam Hierarki Pengawasan Berjenjang",
+            "paragraphs": [
+              "Ketika Bawaslu RI menyusun standar tata laksana pengawasan (Pasal 93 UU Pemilu) lalu pelaksanaannya didelegasikan ke Provinsi, Kab/Kota, Panwaslu Kecamatan, hingga PTPS, terbentuk hubungan [[term:prinsipal–agen]] (pemberi mandat dan pelaksana lapangan).",
+              "Tantangan klasik hubungan ini adalah [[term:asimetri informasi]]: pengawas di tingkat bawah melihat langsung kejadian di TPS atau desa, sedangkan jajaran di atasnya tidak selalu melihat fakta rinci secara langsung. Tanpa pelaporan jujur dan terstruktur, potensi kelalaian atau perbedaan standar lapangan sulit terdeteksi.",
+              "Karena itulah Pasal 19 dan 20 Perbawaslu 5/2022 mewajibkan dua mekanisme saling menguatkan: pembinaan dari atas ke bawah serta pelaporan hasil pengawasan (Form A) secara berjenjang dari bawah ke atas.",
+              "Bagi PKPP, membaca hierarki pengawasan lewat kacamata prinsipal–agen menegaskan satu hal praktis: kualitas ringkasan laporan berjenjang bukan sekadar tumpukan arsip, melainkan jembatan informasi agar kebijakan pimpinan tepat sasaran."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "hierarchy",
+                "afterParagraph": 2,
+                "caption": "Jembatan Informasi Prinsipal–Agen pada Pengawasan Berjenjang",
+                "groups": [
+                  {
+                    "groupLabel": "PEMBERI MANDAT & PEMBINAAN (ATAS → BAWAH)",
+                    "style": "solid",
+                    "nodes": [
+                      {
+                        "title": "Bawaslu RI & Bawaslu Provinsi",
+                        "subtitle": "Menetapkan standar tata laksana, supervisi, dan pembinaan (Pasal 93 UU Pemilu, Pasal 19 Perbawaslu 5/2022)",
+                        "badge": "PRINSIPAL",
+                        "highlight": true
+                      },
+                      {
+                        "title": "Bawaslu Kabupaten/Kota",
+                        "subtitle": "Pengendali operasional wilayah & konsolidator laporan pengawasan"
+                      }
+                    ]
+                  },
+                  {
+                    "groupLabel": "PELAKSANA LAPANGAN & SALURAN FORM A (BAWAH → ATAS)",
+                    "style": "dashed",
+                    "nodes": [
+                      {
+                        "title": "Panwaslu Kecamatan, PKD & Pengawas TPS",
+                        "subtitle": "Memegang informasi langsung di lapangan; mengirim bukti Form A berjenjang (Pasal 20 Perbawaslu 5/2022)",
+                        "badge": "AGEN LAPANGAN"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "verbatimClauseIds": [
+              "uu-7-2017-pemilu:p93",
+              "perbawaslu-5-2022:p19",
+              "perbawaslu-5-2022:p20"
+            ],
+            "criticalNotes": [
+              "Masalah prinsipal–agen bukan semata soal niat buruk, melainkan sering muncul karena petunjuk teknis kurang jelas atau beban administrasi menumpuk.",
+              "Supervisi yang bersifat membina lebih efektif mencegah laporan asal-asalan dibanding inspeksi yang sekadar mencari kesalahan."
+            ],
+            "criticalPerspective": "Dalam hukum administrasi Indonesia, hubungan Bawaslu RI hingga jajaran ad hoc adalah delegasi kewenangan publik yang diatur undang-undang, bukan kontrak bisnis swasta. Model prinsipal–agen dipakai sebatas memetakan celah informasi."
+          },
+          {
+            "id": "sec-w02-u04-permainan-berulang",
+            "order": 2,
+            "layer": "peraturan_dkpp",
+            "heading": "2. Permainan Berulang, Reputasi & Penjagaan Kode Etik",
+            "paragraphs": [
+              "Perilaku seseorang sering berubah drastis ketika ia merasa hanya bertemu sekali ([[term:permainan sekali jalan]]) dibanding ketika ia tahu akan terus berinteraksi bertahun-tahun ([[term:permainan berulang]]). Pada interaksi sekali jalan, godaan mengambil jalan pintas jangka pendek jauh lebih tinggi.",
+              "Pengawasan pemilu modern bukanlah interaksi sekali jalan. Pemutakhiran data pemilih berkelanjutan (PDPB) berjalan terus di luar tahapan, dan jabatan fungsional PKPP adalah karier PNS jangka panjang yang terikat Kode Etik Penyelenggara Pemilu (Peraturan DKPP 2/2017).",
+              "Dalam permainan berulang, [[term:reputasi]] menjadi modal utama. Sekali seorang pengawas atau satuan kerja kehilangan integritas akibat pembiaran atau keberpihakan, biaya pemulihan kepercayaan jauh lebih mahal daripada keuntungan sesaat apa pun—termasuk risiko sanksi etik DKPP.",
+              "Karena itu, menjaga kemandirian dan profesionalitas (Pasal 6 dan 15 Peraturan DKPP 2/2017) bukan hanya kewajiban moral seperti dibahas di `W01`, tetapi juga strategi jangka panjang paling rasional untuk menjaga wibawa kelembagaan Bawaslu."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "comparison",
+                "afterParagraph": 2,
+                "caption": "Permainan Sekali Jalan vs Permainan Berulang bagi Penyelenggara",
+                "panels": [
+                  {
+                    "title": "Pola Sekali Jalan (Jangka Pendek)",
+                    "subtitle": "Cenderung memicu jalan pintas",
+                    "tone": "danger",
+                    "items": [
+                      "Fokus hanya menyelesaikan hari ini tanpa memikirkan jejak rekam.",
+                      "Rentan kompromi informal atau pembiaran pelanggaran kecil.",
+                      "Menggerus wibawa lembaga pada tahapan berikutnya."
+                    ]
+                  },
+                  {
+                    "title": "Pola Berulang (Karier & Reputasi)",
+                    "subtitle": "Integritas konsisten menguntungkan jangka panjang",
+                    "tone": "success",
+                    "items": [
+                      "Interaksi PDPB, tahapan beruntun, dan karier PKPP berlangsung panjang.",
+                      "Rekam jejak objektif meningkatkan kepatuhan peserta secara sukarela.",
+                      "Terjaga oleh standar Kode Etik DKPP (Peraturan DKPP 2/2017)."
+                    ]
+                  }
+                ]
+              }
+            ],
+            "verbatimClauseIds": [
+              "peraturan-dkpp-2-2017:p6",
+              "peraturan-dkpp-2-2017:p15",
+              "perbawaslu-1-2025:p2"
+            ],
+            "criticalNotes": [
+              "Jajaran sekretariat dan PKPP terikat penuh pada prinsip Kode Etik Penyelenggara Pemilu sebagaimana diatur Peraturan DKPP 2/2017.",
+              "Reputasi ketegasan yang adil memperingan kerja pencegahan pada pemilu berikutnya karena peserta sudah mengenal standar Bawaslu."
+            ],
+            "criticalPerspective": "Integritas penyelenggara tidak boleh semata-mata bergantung pada hitungan reputasi. Bahkan dalam situasi tanpa sorotan publik, sumpah jabatan dan kode etik tetap menuntut kepatuhan penuh."
+          },
+          {
+            "id": "sec-w02-u04-desain-mekanisme-goodhart",
+            "order": 3,
+            "layer": "permenpan_pkpp",
+            "heading": "3. Desain Mekanisme, Rasionalitas Terbatas & Hukum Goodhart",
+            "paragraphs": [
+              "Rangkuman tertinggi dari seluruh teori permainan adalah [[term:desain mekanisme]]—cara merancang aturan, prosedur, dan ukuran kinerja agar perilaku yang diinginkan (kepatuhan, pencegahan akurat, pelayanan adil) sejalan dengan kepentingan pelaksana. Namun pengawas yang matang juga wajib memahami batas model ini.",
+              "Batas pertama adalah [[term:rasionalitas terbatas]] (bounded rationality). Manusia di lapangan tidak selalu berhitung dingin seperti mesin; emosi, tekanan kelompok, kelelahan saat rekapitulasi, dan salah paham informasi sering memicu keputusan yang tidak sesuai matriks ideal.",
+              "Batas kedua adalah [[term:Hukum Goodhart]] (Goodhart's Law): ketika sebuah angka ukuran dijadikan target tunggal, angka itu berhenti menjadi ukuran yang baik. Dalam pengelolaan kinerja PKPP (Pasal 7 dan 15 PermenPAN-RB 10/2026), jika keberhasilan hanya diukur dari banyaknya jumlah temuan atau surat, muncul godaan mengejar kuantitas kertas sembari melupakan kualitas pencegahan.",
+              "Batas ketiga sekaligus yang paling utama adalah [[term:supremasi norma hukum]]. Teori permainan adalah alat bantu analisis untuk menajamkan telaah PKPP, sedangkan dasar keputusan resmi tetap mutlak merujuk UU Pemilu, Perbawaslu, PermenPAN-RB, dan Kode Etik."
+            ],
+            "visualBlocks": [
+              {
+                "kind": "bullet_list",
+                "afterParagraph": 3,
+                "caption": "Tiga Batas Kritis Teori Permainan bagi PKPP",
+                "layout": "grid",
+                "items": [
+                  {
+                    "code": "01",
+                    "label": "Rasionalitas Terbatas",
+                    "detail": "Aktor lapangan dipengaruhi emosi, kelelahan, dan bias informasi—tidak selalu bertindak sesuai kalkulasi ideal.",
+                    "tone": "neutral"
+                  },
+                  {
+                    "code": "02",
+                    "label": "Hukum Goodhart",
+                    "detail": "Mengejar target angka kuantitas semata (mis. jumlah surat/temuan) dapat membelokkan substansi pencegahan.",
+                    "tone": "brass"
+                  },
+                  {
+                    "code": "03",
+                    "label": "Supremasi Norma Hukum",
+                    "detail": "Model hanya membantu analisis insentif; kewenangan dan putusan resmi mutlak tunduk pada UU & Perbawaslu.",
+                    "tone": "danger"
+                  },
+                  {
+                    "code": "04",
+                    "label": "Sudut Pandang Etis",
+                    "detail": "Selalu digunakan untuk memperbaiki desain pengawasan dan integritas, bukan mencari celah menghindari aturan.",
+                    "tone": "success"
+                  }
+                ]
+              }
+            ],
+            "verbatimClauseIds": [
+              "permenpan-10-2026:p7",
+              "permenpan-10-2026:p15",
+              "peraturan-dkpp-2-2017:p17"
+            ],
+            "criticalNotes": [
+              "Pencegahan yang berhasil justru bisa membuat jumlah pelanggaran menurun—karena itu kualitas dampak harus dinilai lebih tinggi daripada sekadar banyaknya jumlah temuan.",
+              "Gunakan teori permainan sebagai lensa awal penyusunan telaah (Ahli Muda–Utama), lalu selalu verifikasi terhadap bunyi pasal positif."
+            ],
+            "criticalPerspective": "Bagian penutup ini menjadi pengingat penting: memahami teori permainan justru membuat kita lebih rendah hati terhadap angka dan model, serta lebih disiplin menjaga substansi keadilan pemilu."
+          }
+        ]
+      },
+      "quizQuestions": [
+        {
+          "id": "w02-u04-q01",
+          "unitId": "w02-u04-desain-mekanisme-reputasi-batas-model",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_pertama",
+          "prompt": "Apa tantangan utama dalam hubungan prinsipal–agen antara Bawaslu pemberi standar dengan pengawas di tingkat paling bawah?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Asimetri informasi karena pengawas lapangan melihat fakta langsung sedangkan pimpinan di atas bergantung pada laporan berjenjang."
+            },
+            {
+              "key": "B",
+              "text": "Pengawas tingkat bawah tidak wajib membuat laporan hasil pengawasan."
+            },
+            {
+              "key": "C",
+              "text": "Bawaslu RI tidak memiliki wewenang melakukan pembinaan ke daerah."
+            },
+            {
+              "key": "D",
+              "text": "Seluruh pengawas ad hoc memiliki masa kerja tetap seumur hidup."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Jarak pengamatan langsung menciptakan asimetri informasi; karena itu Perbawaslu 5/2022 mewajibkan pembinaan (Pasal 19 Perbawaslu 5/2022) dan pelaporan berjenjang lewat Form A (Pasal 20 Perbawaslu 5/2022).",
+          "clauseIds": [
+            "perbawaslu-5-2022:p19",
+            "perbawaslu-5-2022:p20"
+          ],
+          "linkedFlashcardId": "w02-u04-fc01"
+        },
+        {
+          "id": "w02-u04-q02",
+          "unitId": "w02-u04-desain-mekanisme-reputasi-batas-model",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "single_choice",
+          "targetRank": "ahli_muda",
+          "prompt": "Contoh paling tepat dari risiko Hukum Goodhart (Goodhart's Law) dalam pengelolaan kinerja pengawasan pemilu adalah...",
+          "options": [
+            {
+              "key": "A",
+              "text": "Satuan kerja berlomba memperbanyak surat imbauan seremonial demi mengejar angka target output, tetapi mengabaikan kualitas pencegahan di titik rawan."
+            },
+            {
+              "key": "B",
+              "text": "PKPP menyusun analisis kerawanan berbasis data pemilu sebelumnya untuk memfokuskan patroli."
+            },
+            {
+              "key": "C",
+              "text": "Pengawas menurunkan angka pelanggaran politik uang lewat koordinasi dan patroli masa tenang."
+            },
+            {
+              "key": "D",
+              "text": "Bawaslu melakukan evaluasi berkala atas efektivitas saran perbaikan PDPB."
+            }
+          ],
+          "correctKey": "A",
+          "explanation": "Hukum Goodhart terjadi saat metrik kuantitas (jumlah surat/output) dijadikan tujuan utama sehingga perilaku bergeser menjadi formalitas dan mengorbankan kualitas substansi.",
+          "clauseIds": [
+            "permenpan-10-2026:p15",
+            "peraturan-dkpp-2-2017:p17"
+          ],
+          "linkedFlashcardId": "w02-u04-fc03"
+        },
+        {
+          "id": "w02-u04-q03",
+          "unitId": "w02-u04-desain-mekanisme-reputasi-batas-model",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "type": "authority_match",
+          "targetRank": "ahli_madya",
+          "prompt": "Berdasarkan PermenPAN-RB 10/2026, jenjang PKPP mana yang paling sesuai menyusun peta jalan desain mekanisme pencegahan pengawasan berskala strategis nasional?",
+          "taskStatement": "Merumuskan arah kebijakan dan peta jalan strategis pencegahan berbasis analisis insentif serta evaluasi sistem pengawasan nasional.",
+          "choices": [
+            {
+              "rank": "ahli_pertama",
+              "label": "PKPP Ahli Pertama"
+            },
+            {
+              "rank": "ahli_muda",
+              "label": "PKPP Ahli Muda"
+            },
+            {
+              "rank": "ahli_madya",
+              "label": "PKPP Ahli Madya"
+            },
+            {
+              "rank": "ahli_utama",
+              "label": "PKPP Ahli Utama"
+            }
+          ],
+          "correctRank": "ahli_utama",
+          "explanation": "Penyusunan peta jalan strategis dan perumusan kebijakan pengawasan tingkat tinggi berada pada lingkup PKPP Ahli Utama sesuai Pasal 7 PermenPAN-RB 10/2026.",
+          "clauseIds": [
+            "permenpan-10-2026:p7"
+          ],
+          "linkedFlashcardId": "w02-u04-fc02"
+        }
+      ],
+      "caseScenarios": [
+        {
+          "id": "w02-c04-jebakan-goodhart",
+          "caseCode": "KASUS-GT04",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u04-desain-mekanisme-reputasi-batas-model",
+          "targetRank": "ahli_madya",
+          "title": "Menghindari Jebakan Target Kuantitas Kinerja (Goodhart's Law)",
+          "isFictionalized": true,
+          "entryNodeId": "n1",
+          "nodes": {
+            "n1": {
+              "id": "n1",
+              "stepNumber": 1,
+              "situationText": "Dalam rapat evaluasi kinerja tahunan di Satuan Kerja W (fiktif), muncul usulan agar indikator utama keberhasilan divisi pencegahan hanya diukur dari banyaknya jumlah surat imbauan dan jumlah temuan pelanggaran yang dicatat setiap bulan. Sebagai PKPP yang diminta memberi telaah, apa risiko terbesar dari desain indikator tersebut?",
+              "visualBlock": {
+                "kind": "comparison",
+                "caption": "Perbandingan Desain Ukuran Kinerja Pencegahan",
+                "panels": [
+                  {
+                    "title": "Target Kuantitas Tunggal (Rentan Goodhart)",
+                    "subtitle": "Hanya hitung jumlah surat & temuan",
+                    "tone": "danger",
+                    "items": [
+                      "Memicu surat seremonial berulang tanpa menyentuh akar kerawanan.",
+                      "Ironis: pencegahan sukses (pelanggaran turun) justru terlihat 'kurang temuan'."
+                    ]
+                  },
+                  {
+                    "title": "Ukuran Berimbang (Dampak & Kualitas)",
+                    "subtitle": "Gabungkan akurasi peta kerawanan & tindak lanjut",
+                    "tone": "success",
+                    "items": [
+                      "Menilai ketepatan sasaran mitigasi di titik rawan.",
+                      "Mengukur persentase saran perbaikan yang benar-benar ditindaklanjuti."
+                    ]
+                  }
+                ]
+              },
+              "choices": [
+                {
+                  "id": "c1a",
+                  "label": "Usulkan indikator kinerja berimbang yang menilai ketepatan pemetaan kerawanan, kualitas dokumentasi Form A, dan tingkat tindak lanjut saran perbaikan—bukan semata banyaknya surat.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Tim fokus pada pencegahan substantif yang menurunkan pelanggaran nyata sekaligus tetap memenuhi pengelolaan kinerja terukur.",
+                  "sopFeedback": "Tepat. Selaras dengan prinsip efektif (Pasal 17 Peraturan DKPP 2/2017) dan pengelolaan kinerja berbasis hasil nyata pada PermenPAN-RB 10/2026.",
+                  "clauseIds": [
+                    "permenpan-10-2026:p15",
+                    "peraturan-dkpp-2-2017:p17"
+                  ],
+                  "nextNodeId": "n2"
+                },
+                {
+                  "id": "c1b",
+                  "label": "Setujui target jumlah surat terbanyak agar laporan kinerja mudah dinilai tinggi tanpa perlu verifikasi dampak lapangan.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Terjadi inflasi surat seremonial yang tidak dibaca peserta pemilu (Hukum Goodhart), sementara titik rawan utama luput diawasi.",
+                  "sopFeedback": "Keliru. Menjadikan kuantitas administratif sebagai tujuan tunggal mengorbankan efektivitas pengawasan yang diamanatkan regulasi.",
+                  "clauseIds": [
+                    "permenpan-10-2026:p15",
+                    "perbawaslu-5-2022:p15"
+                  ],
+                  "nextNodeId": "n2"
+                }
+              ]
+            },
+            "n2": {
+              "id": "n2",
+              "stepNumber": 2,
+              "situationText": "Seorang rekan menyarankan agar rekomendasi penanganan pelanggaran di wilayah tertentu ditunda sementara karena menurut hitung-hitungan model strategi, efek jera lebih besar jika diumumkan serentak akhir bulan. Sikap PKPP yang tepat terhadap usulan ini adalah...",
+              "choices": [
+                {
+                  "id": "c2a",
+                  "label": "Tolak penundaan karena batas waktu kajian dan tindak lanjut sudah diatur tegas oleh Perbawaslu; model analisis tidak boleh mengalahkan norma hukum positif.",
+                  "isSopCompliant": true,
+                  "consequenceText": "Penanganan tetap berjalan tepat tenggat, integritas terjaga, dan risiko pelanggaran etik terhindari.",
+                  "sopFeedback": "Benar. Supremasi norma hukum dan disiplin tenggat mutlak berada di atas simulasi model apa pun.",
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p15",
+                    "peraturan-dkpp-2-2017:p15"
+                  ],
+                  "nextNodeId": null
+                },
+                {
+                  "id": "c2b",
+                  "label": "Ikuti saran penundaan tersebut demi memaksimalkan efek psikologis pengumuman serentak.",
+                  "isSopCompliant": false,
+                  "consequenceText": "Perkara melewati tenggat kedaluwarsa penanganan dan menimbulkan risiko sanksi etik DKPP.",
+                  "sopFeedback": "Keliru. Teori permainan tidak pernah memberi kewenangan untuk menunda prosedur yang sudah dibatasi tenggat oleh UU Pemilu dan Perbawaslu.",
+                  "clauseIds": [
+                    "perbawaslu-7-2022:p15",
+                    "peraturan-dkpp-2-2017:p21"
+                  ],
+                  "nextNodeId": null
+                }
+              ]
+            }
+          },
+          "clauseIds": [
+            "permenpan-10-2026:p15",
+            "peraturan-dkpp-2-2017:p17",
+            "perbawaslu-7-2022:p15"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "w02-u04-fc01",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u04-desain-mekanisme-reputasi-batas-model",
+          "factType": "definition",
+          "frontPrompt": "Bagaimana Perbawaslu 5/2022 menjembatani masalah prinsipal–agen dalam pengawasan berjenjang?",
+          "backHighlight": "Pembinaan berjenjang & laporan Form A",
+          "backContext": "Pembinaan (Pasal 19 Perbawaslu 5/2022) dan pelaporan berjenjang (Pasal 20 Perbawaslu 5/2022) mengurangi asimetri informasi antara pimpinan dan pengawas lapangan.",
+          "clauseIds": [
+            "perbawaslu-5-2022:p19",
+            "perbawaslu-5-2022:p20"
+          ]
+        },
+        {
+          "id": "w02-u04-fc02",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u04-desain-mekanisme-reputasi-batas-model",
+          "factType": "authority",
+          "frontPrompt": "Apa batas tertinggi penggunaan teori permainan bagi PKPP?",
+          "backHighlight": "Norma hukum positif & Kode Etik di atas model",
+          "backContext": "Model hanya alat bantu menajamkan telaah; setiap keputusan resmi tetap tunduk pada UU Pemilu, Perbawaslu, dan Peraturan DKPP.",
+          "clauseIds": [
+            "permenpan-10-2026:p7",
+            "peraturan-dkpp-2-2017:p15"
+          ]
+        },
+        {
+          "id": "w02-u04-fc03",
+          "domainId": "w02-teori-permainan-pengawasan",
+          "unitId": "w02-u04-desain-mekanisme-reputasi-batas-model",
+          "factType": "exception",
+          "frontPrompt": "Apa peringatan utama Hukum Goodhart (Goodhart's Law) bagi target kinerja pengawas?",
+          "backHighlight": "Angka yang jadi target tunggal rusak maknanya",
+          "backContext": "Mengejar banyaknya jumlah surat atau temuan semata dapat menggeser fokus dari kualitas pencegahan yang sesungguhnya.",
+          "clauseIds": [
+            "permenpan-10-2026:p15",
+            "peraturan-dkpp-2-2017:p17"
+          ]
+        }
+      ]
+    }
+  ],
+  "moduleMasteryCheck": {
+    "id": "mmc-w02-teori-permainan",
+    "domainId": "w02-teori-permainan-pengawasan",
+    "passScorePercent": 80,
+    "questionIds": [
+      "w02-u01-q01",
+      "w02-u01-q02",
+      "w02-u02-q01",
+      "w02-u02-q03",
+      "w02-u03-q01",
+      "w02-u04-q02"
+    ],
+    "caseScenarioId": "w02-c01-dilema-politik-uang"
+  }
+}

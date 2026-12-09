@@ -536,7 +536,7 @@ export const ProfileSetupScreen: React.FC<ProfileSetupScreenProps> = ({
 
       {/* Sticky Bottom Confirmation Bar */}
       <footer
-        className="fixed bottom-0 inset-x-0 z-20 border-t"
+        className="mobile-sticky-footer fixed bottom-0 inset-x-0 z-20 border-t"
         style={{
           backgroundColor: "var(--bg-surface)",
           borderColor: "var(--border-hairline)",

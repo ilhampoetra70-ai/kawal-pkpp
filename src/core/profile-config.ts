@@ -75,6 +75,12 @@ export const FOCUS_TOPIC_OPTIONS: ReadonlyArray<{
     shortLabel: "Etika & Filsafat",
     domainIds: ["w01-filsafat-pemilu"],
   },
+  {
+    id: "teori_permainan",
+    label: "Game Theory Pengawasan",
+    shortLabel: "Game Theory",
+    domainIds: ["w02-teori-permainan-pengawasan"],
+  },
 ];
 
 export const DAILY_TARGET_OPTIONS: ReadonlyArray<{

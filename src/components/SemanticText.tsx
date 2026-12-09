@@ -1,9 +1,25 @@
 import React from "react";
-import { parseSemanticText } from "../core/markup-parser";
+import { parseItalicRuns, parseSemanticText } from "../core/markup-parser";
 
 interface SemanticTextProps {
   text: string;
   className?: string;
+}
+
+function renderWithItalics(value: string, keyPrefix: string): React.ReactNode {
+  const runs = parseItalicRuns(value);
+  if (runs.length === 1 && !runs[0].italic) {
+    return runs[0].value;
+  }
+  return runs.map((run, rIdx) =>
+    run.italic ? (
+      <em key={`${keyPrefix}-${rIdx}`} className="italic">
+        {run.value}
+      </em>
+    ) : (
+      <React.Fragment key={`${keyPrefix}-${rIdx}`}>{run.value}</React.Fragment>
+    )
+  );
 }
 
 export const SemanticText: React.FC<SemanticTextProps> = ({ text, className }) => {
@@ -21,7 +37,7 @@ export const SemanticText: React.FC<SemanticTextProps> = ({ text, className }) =
                 color: "var(--emphasis-deadline-text)",
               }}
             >
-              {seg.value}
+              {renderWithItalics(seg.value, `d-${idx}`)}
             </mark>
           );
         }
@@ -35,7 +51,7 @@ export const SemanticText: React.FC<SemanticTextProps> = ({ text, className }) =
                 borderColor: "var(--emphasis-term-underline)",
               }}
             >
-              {seg.value}
+              {renderWithItalics(seg.value, `t-${idx}`)}
             </strong>
           );
         }
@@ -50,11 +66,15 @@ export const SemanticText: React.FC<SemanticTextProps> = ({ text, className }) =
                 borderColor: "var(--emphasis-exception-border)",
               }}
             >
-              {seg.value}
+              {renderWithItalics(seg.value, `e-${idx}`)}
             </span>
           );
         }
-        return <React.Fragment key={idx}>{seg.value}</React.Fragment>;
+        return (
+          <React.Fragment key={idx}>
+            {renderWithItalics(seg.value, `p-${idx}`)}
+          </React.Fragment>
+        );
       })}
     </span>
   );

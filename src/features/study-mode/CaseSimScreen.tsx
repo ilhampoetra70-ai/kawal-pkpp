@@ -1,8 +1,9 @@
 import React, { useMemo, useRef, useState } from "react";
 import type { CaseChoice, CaseScenario } from "../../../schemas/types";
 import { SemanticText } from "../../components/SemanticText";
+import { VisualBlockRenderer } from "../../components/DeepDiveVisuals";
 import { BottomSheet } from "../../components/BottomSheet";
-import { IconClipboard, IconClose, IconDoc } from "../../components/Icons";
+import { IconBriefcase, IconClipboard, IconClose, IconDoc, IconDossierSeal } from "../../components/Icons";
 
 interface CaseSimScreenProps {
   scenario: CaseScenario;
@@ -46,6 +47,9 @@ export const CaseSimScreen: React.FC<CaseSimScreenProps> = ({
   const [decisionTrail, setDecisionTrail] = useState<
     Array<{ stepNumber: number; isSopCompliant: boolean }>
   >([]);
+  const [completedSummary, setCompletedSummary] = useState<{
+    compliantAll: boolean;
+  } | null>(null);
 
   const node = scenario.nodes[nodeId];
 
@@ -72,9 +76,134 @@ export const CaseSimScreen: React.FC<CaseSimScreenProps> = ({
       setChosen(null);
       window.scrollTo({ top: 0, behavior: "instant" });
     } else {
-      onFinish(!hadError && chosen.isSopCompliant);
+      setCompletedSummary({ compliantAll: !hadError && chosen.isSopCompliant });
+      window.scrollTo({ top: 0, behavior: "instant" });
     }
   };
+
+  if (completedSummary) {
+    return (
+      <div className="min-h-dvh flex flex-col">
+        <header className="w-full max-w-xl mx-auto px-5 pt-4 pb-2 flex items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={() => onFinish(completedSummary.compliantAll)}
+            aria-label="Selesai simulasi kasus"
+            className="-ml-2 inline-flex items-center justify-center w-11 h-11 rounded-[4px] cursor-pointer"
+            style={{ color: "var(--text-primary)" }}
+          >
+            <IconClose className="w-5 h-5" />
+          </button>
+          <span
+            className="font-mono-code text-[12px] uppercase"
+            style={{ color: "var(--text-muted)" }}
+          >
+            {scenario.caseCode} · SELESAI
+          </span>
+        </header>
+
+        <main className="flex-1 w-full max-w-xl mx-auto px-5 py-8 flex flex-col justify-center">
+          <article
+            className="reward-card-enter rounded-[6px] border border-t-[3px] p-6 flex flex-col items-center text-center gap-5"
+            style={{
+              backgroundColor: "var(--bg-surface)",
+              borderColor: "var(--border-hairline)",
+              borderTopColor: completedSummary.compliantAll
+                ? "var(--status-success)"
+                : "var(--accent-brass)",
+            }}
+          >
+            <div
+              className="reward-seal-enter w-16 h-16 rounded-full border-2 flex items-center justify-center"
+              style={{
+                borderColor: completedSummary.compliantAll
+                  ? "var(--status-success)"
+                  : "var(--accent-brass)",
+                backgroundColor: completedSummary.compliantAll
+                  ? "var(--status-success-bg)"
+                  : "var(--accent-brass-bg)",
+                color: completedSummary.compliantAll
+                  ? "var(--status-success)"
+                  : "var(--accent-brass)",
+              }}
+            >
+              <IconDossierSeal className="w-11 h-11" />
+            </div>
+
+            <div className="flex flex-col gap-1.5">
+              <span
+                className="font-mono-code text-[11px] font-semibold uppercase tracking-[0.8px]"
+                style={{
+                  color: completedSummary.compliantAll
+                    ? "var(--status-success)"
+                    : "var(--accent-brass-text)",
+                }}
+              >
+                {completedSummary.compliantAll
+                  ? "SESUAI SOP TANPA REVISI"
+                  : "SIMULASI SELESAI DENGAN REVISI"}
+              </span>
+              <h1
+                className="font-headline text-[24px] leading-[32px] font-semibold m-0"
+                style={{ color: "var(--text-primary)" }}
+              >
+                Simulasi Kasus Tuntas
+              </h1>
+              <p className="text-[14px] leading-[21px] m-0" style={{ color: "var(--text-subtle)" }}>
+                <SemanticText text={scenario.title} />
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-center gap-2">
+              {completedSummary.compliantAll && (
+                <span
+                  className="px-2.5 py-1 rounded-[4px] border font-mono-code text-[12px] font-semibold tabular-nums"
+                  style={{
+                    backgroundColor: "var(--accent-brass-bg)",
+                    borderColor: "var(--accent-brass)",
+                    color: "var(--accent-brass-text)",
+                  }}
+                >
+                  +50 XP SOP tepat
+                </span>
+              )}
+              {decisionTrail.map((d, i) => (
+                <span
+                  key={i}
+                  className="px-2 py-1 rounded-[4px] text-[11px] font-semibold tabular-nums border"
+                  style={{
+                    backgroundColor: d.isSopCompliant
+                      ? "var(--status-success-bg)"
+                      : "var(--status-error-bg)",
+                    borderColor: d.isSopCompliant
+                      ? "var(--status-success)"
+                      : "var(--status-error)",
+                    color: d.isSopCompliant
+                      ? "var(--status-success)"
+                      : "var(--status-error)",
+                  }}
+                >
+                  Tahap {d.stepNumber} · {d.isSopCompliant ? "SOP" : "Revisi"}
+                </span>
+              ))}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => onFinish(completedSummary.compliantAll)}
+              className="w-full min-h-[48px] px-5 py-3 rounded-[6px] text-[15px] font-medium cursor-pointer"
+              style={{
+                backgroundColor: "var(--action-primary-bg)",
+                color: "var(--action-primary-text)",
+              }}
+            >
+              Kembali ke Ruang Belajar
+            </button>
+          </article>
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-dvh flex flex-col">
@@ -133,10 +262,11 @@ export const CaseSimScreen: React.FC<CaseSimScreenProps> = ({
           }}
         >
           <span
-            className="text-[11px] font-semibold uppercase tracking-[0.8px]"
+            className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.8px]"
             style={{ color: "var(--text-muted)" }}
           >
-            BERKAS KASUS FIKTIF
+            <IconBriefcase className="w-3.5 h-3.5" />
+            <span>BERKAS KASUS FIKTIF</span>
           </span>
           <h1
             className="font-headline text-[22px] leading-[30px] font-semibold m-0"
@@ -147,6 +277,8 @@ export const CaseSimScreen: React.FC<CaseSimScreenProps> = ({
           <p className="reading-prose m-0" style={{ color: "var(--text-primary)" }}>
             <SemanticText text={node.situationText} />
           </p>
+
+          {node.visualBlock && <VisualBlockRenderer block={node.visualBlock} />}
 
           <div className="flex flex-wrap items-center gap-2 pt-1">
             {node.attachments && node.attachments.length > 0 && (

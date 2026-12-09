@@ -10,7 +10,14 @@ import {
 } from "../../core/regulation-registry";
 import { db } from "../../storage/db";
 import { BottomSheet } from "../../components/BottomSheet";
-import { IconCheck, IconDoc, IconSearch } from "../../components/Icons";
+import {
+  IconBook,
+  IconCheck,
+  IconClipboard,
+  IconClose,
+  IconDoc,
+  IconSearch,
+} from "../../components/Icons";
 import type { ChecklistItem } from "../../../schemas/types";
 
 interface WorkToolsTabProps {
@@ -116,8 +123,8 @@ export const WorkToolsTab: React.FC<WorkToolsTabProps> = ({ onOpenClause }) => {
       >
         {(
           [
-            { id: "search", label: "Tanya Regulasi" },
-            { id: "checklist", label: "Checklist Dokumen" },
+            { id: "search", label: "Tanya Regulasi", icon: <IconSearch className="w-4 h-4" /> },
+            { id: "checklist", label: "Checklist Dokumen", icon: <IconClipboard className="w-4 h-4" /> },
           ] as const
         ).map((t) => {
           const active = subTab === t.id;
@@ -128,13 +135,14 @@ export const WorkToolsTab: React.FC<WorkToolsTabProps> = ({ onOpenClause }) => {
               role="tab"
               aria-selected={active}
               onClick={() => setSubTab(t.id)}
-              className="min-h-[40px] rounded-[4px] text-[14px] font-medium cursor-pointer transition-colors"
+              className="min-h-[40px] rounded-[4px] inline-flex items-center justify-center gap-2 text-[14px] font-medium cursor-pointer transition-colors"
               style={{
                 backgroundColor: active ? "var(--bg-surface)" : "transparent",
                 color: active ? "var(--text-primary)" : "var(--text-muted)",
               }}
             >
-              {t.label}
+              {t.icon}
+              <span>{t.label}</span>
             </button>
           );
         })}
@@ -168,13 +176,24 @@ export const WorkToolsTab: React.FC<WorkToolsTabProps> = ({ onOpenClause }) => {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Cari pasal, tenggat, atau istilah (mis. uji petik, kajian awal, ahli pertama)..."
-                className="w-full min-h-[48px] pl-10 pr-4 py-2.5 rounded-[6px] border text-[15px]"
+                className="w-full min-h-[48px] pl-10 pr-11 py-2.5 rounded-[6px] border text-[15px]"
                 style={{
                   backgroundColor: "var(--bg-surface)",
                   borderColor: "var(--border-strong)",
                   color: "var(--text-primary)",
                 }}
               />
+              {query.length > 0 && (
+                <button
+                  type="button"
+                  aria-label="Hapus kata kunci pencarian"
+                  onClick={() => setQuery("")}
+                  className="absolute right-1.5 top-1/2 -translate-y-1/2 w-9 h-9 inline-flex items-center justify-center rounded-[4px] cursor-pointer"
+                  style={{ color: "var(--text-muted)" }}
+                >
+                  <IconClose className="w-4 h-4" />
+                </button>
+              )}
             </div>
 
             <select
@@ -257,31 +276,55 @@ export const WorkToolsTab: React.FC<WorkToolsTabProps> = ({ onOpenClause }) => {
               <span className="text-[12px] tabular-nums" style={{ color: "var(--text-muted)" }}>
                 Menampilkan {results.length} pasal paling relevan
               </span>
-              {results.map((c) => (
+              {results.map((c) => {
+                const isLiterature = c.docLayer === "literatur_pemilu";
+                return (
                 <article
                   key={c.id}
                   className="rounded-[6px] border border-l-2 p-4 flex flex-col gap-2"
                   style={{
                     backgroundColor: "var(--bg-surface)",
                     borderColor: "var(--border-hairline)",
-                    borderLeftColor: "var(--action-primary-bg)",
+                    borderLeftColor: isLiterature
+                      ? "var(--accent-brass)"
+                      : "var(--action-primary-bg)",
                   }}
                 >
-                  <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-start justify-between gap-2">
                     <span
-                      className="text-[12px] font-semibold"
+                      className="inline-flex items-center gap-1.5 text-[12px] font-semibold"
                       style={{ color: "var(--text-primary)" }}
                     >
-                      {c.articleLabel} · {c.docShortTitle}
+                      <span style={{ color: isLiterature ? "var(--accent-brass)" : "var(--text-muted)" }}>
+                        {isLiterature ? (
+                          <IconBook className="w-3.5 h-3.5" />
+                        ) : (
+                          <IconDoc className="w-3.5 h-3.5" />
+                        )}
+                      </span>
+                      <span>
+                        {c.articleLabel} · {c.docShortTitle}
+                      </span>
                     </span>
                     <span
-                      className="text-[11px] font-mono-code shrink-0"
-                      style={{ color: "var(--text-muted)" }}
+                      className="px-1.5 py-0.5 rounded-[3px] text-[10px] font-semibold uppercase tracking-[0.5px] shrink-0"
+                      style={{
+                        backgroundColor: isLiterature
+                          ? "var(--accent-brass-bg)"
+                          : c.docStatus === "berlaku"
+                          ? "var(--status-success-bg)"
+                          : "var(--bg-subtle)",
+                        color: isLiterature
+                          ? "var(--accent-brass-text)"
+                          : c.docStatus === "berlaku"
+                          ? "var(--status-success)"
+                          : "var(--text-muted)",
+                      }}
                     >
-                      {c.docLayer === "literatur_pemilu"
-                        ? "Referensi"
+                      {isLiterature
+                        ? "Literatur"
                         : c.docStatus === "berlaku"
-                        ? "Berlaku"
+                        ? "Norma Berlaku"
                         : "Diubah"}
                     </span>
                   </div>
@@ -304,14 +347,13 @@ export const WorkToolsTab: React.FC<WorkToolsTabProps> = ({ onOpenClause }) => {
                     >
                       <IconDoc className="w-3.5 h-3.5" />
                       <span>
-                        {c.docLayer === "literatur_pemilu"
-                          ? "Buka kutipan utuh"
-                          : "Buka pasal utuh"}
+                        {isLiterature ? "Buka kutipan utuh" : "Buka pasal utuh"}
                       </span>
                     </button>
                   </div>
                 </article>
-              ))}
+                );
+              })}
             </div>
           )}
         </div>

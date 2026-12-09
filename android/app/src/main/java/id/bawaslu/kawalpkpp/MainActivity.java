@@ -12,6 +12,7 @@ import androidx.core.view.WindowInsetsControllerCompat;
 import com.getcapacitor.BridgeActivity;
 
 public class MainActivity extends BridgeActivity {
+    private boolean lastImeVisible = false;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -30,6 +31,20 @@ public class MainActivity extends BridgeActivity {
                         | WindowInsetsCompat.Type.ime()
                 );
                 v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
+
+                boolean imeVisible = windowInsets.isVisible(WindowInsetsCompat.Type.ime());
+                if (imeVisible != lastImeVisible) {
+                    lastImeVisible = imeVisible;
+                    if (getBridge() != null && getBridge().getWebView() != null) {
+                        final String js =
+                            "document.documentElement.setAttribute('data-ime-open','"
+                                + (imeVisible ? "true" : "false")
+                                + "');";
+                        getBridge().getWebView().post(() ->
+                            getBridge().getWebView().evaluateJavascript(js, null)
+                        );
+                    }
+                }
                 return WindowInsetsCompat.CONSUMED;
             });
             ViewCompat.requestApplyInsets(content);

@@ -1,7 +1,15 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import type { QuizQuestion } from "../../../schemas/types";
 import { SemanticText } from "../../components/SemanticText";
-import { IconCheck, IconClose, IconDoc } from "../../components/Icons";
+import {
+  IconCheck,
+  IconClose,
+  IconDoc,
+  IconListOrder,
+  IconQuizCheck,
+  IconRankSeal,
+  IconShieldCheck,
+} from "../../components/Icons";
 
 interface QuizResult {
   scorePercent: number;
@@ -284,23 +292,42 @@ export const QuizScreen: React.FC<QuizScreenProps> = ({
       </header>
 
       <main className="flex-1 w-full max-w-xl mx-auto px-5 pt-4 pb-60 flex flex-col gap-5">
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center justify-between gap-2 flex-wrap">
           <span
-            className="text-[11px] font-semibold uppercase tracking-[0.8px]"
-            style={{ color: "var(--text-muted)" }}
+            className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[4px] border text-[11px] font-semibold uppercase tracking-[0.7px]"
+            style={{
+              backgroundColor: "var(--bg-subtle)",
+              borderColor: "var(--border-hairline)",
+              color: "var(--text-subtle)",
+            }}
           >
-            {q.type === "authority_match"
-              ? "BEDAKAN WEWENANG JENJANG"
-              : q.type === "timeline_order"
-              ? "URUTKAN LANGKAH PROSEDUR"
-              : "PILIH SATU JAWABAN"}
+            {q.type === "authority_match" ? (
+              <>
+                <IconRankSeal className="w-3.5 h-3.5" />
+                <span>Bedakan Wewenang Jenjang</span>
+              </>
+            ) : q.type === "timeline_order" ? (
+              <>
+                <IconListOrder className="w-3.5 h-3.5" />
+                <span>Urutkan Langkah Prosedur</span>
+              </>
+            ) : (
+              <>
+                <IconQuizCheck className="w-3.5 h-3.5" />
+                <span>Pilihan Analitis</span>
+              </>
+            )}
           </span>
           {mode === "module_check" && (
             <span
-              className="text-[11px] font-semibold uppercase tracking-[0.8px]"
-              style={{ color: "var(--accent-brass)" }}
+              className="inline-flex items-center gap-1 px-2 py-1 rounded-[4px] text-[11px] font-semibold uppercase tracking-[0.7px]"
+              style={{
+                backgroundColor: "var(--accent-brass-bg)",
+                color: "var(--accent-brass-text)",
+              }}
             >
-              CEK TUNTAS MODUL
+              <IconShieldCheck className="w-3.5 h-3.5" />
+              <span>Cek Tuntas Modul</span>
             </span>
           )}
         </div>

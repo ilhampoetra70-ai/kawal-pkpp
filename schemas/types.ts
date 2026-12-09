@@ -250,13 +250,43 @@ export interface BulletListVisualBlock {
   }>;
 }
 
+export interface PayoffMatrixCell {
+  /** Nilai hasil pemain baris (kiri), mis. "+3" atau "-5" */
+  rowPayoff: string;
+  /** Nilai hasil pemain kolom (atas), mis. "+3" atau "0" */
+  colPayoff: string;
+  /** Ringkasan dampak 3-8 kata untuk pembaca non-ekonom */
+  outcome: string;
+  /** Tandai true jika sel ini merupakan Nash Equilibrium / titik kunci */
+  isEquilibrium?: boolean;
+  /** Lencana sel, mis. "NASH EQUILIBRIUM" atau "IDEAL KOLEKTIF" */
+  badge?: string;
+  tone?: VisualBlockTone;
+}
+
+export interface PayoffMatrixVisualBlock {
+  kind: "payoff_matrix";
+  afterParagraph?: number;
+  caption: string;
+  /** Panduan singkat 1 kalimat cara membaca matriks untuk pembaca non-ekonom */
+  readingGuide?: string;
+  rowPlayer: string;
+  colPlayer: string;
+  rowStrategies: [string, string];
+  colStrategies: [string, string];
+  cells: [[PayoffMatrixCell, PayoffMatrixCell], [PayoffMatrixCell, PayoffMatrixCell]];
+  /** Kesimpulan intuitif 1-2 kalimat di bawah matriks */
+  takeaway?: string;
+}
+
 export type DeepDiveVisualBlock =
   | KeyMetricsVisualBlock
   | HierarchyVisualBlock
   | TimelineVisualBlock
   | DecisionBranchVisualBlock
   | ComparisonVisualBlock
-  | BulletListVisualBlock;
+  | BulletListVisualBlock
+  | PayoffMatrixVisualBlock;
 
 export interface DeepDiveSection {
   id: string;
@@ -366,6 +396,8 @@ export interface CaseNode {
   id: string;
   stepNumber: number;
   situationText: SemanticMarkedText;
+  /** Blok visual opsional (mis. matriks payoff / percabangan) di dalam berkas kasus */
+  visualBlock?: DeepDiveVisualBlock;
   attachments?: CaseAttachment[];
   choices: CaseChoice[];
 }
@@ -457,7 +489,8 @@ export type StudyFocusTopic =
   | "penanganan_pelanggaran"
   | "sengketa_proses"
   | "pdpb_non_tahapan"
-  | "etika_filsafat";
+  | "etika_filsafat"
+  | "teori_permainan";
 
 export type LastStudySessionKind =
   | "deep_dive"

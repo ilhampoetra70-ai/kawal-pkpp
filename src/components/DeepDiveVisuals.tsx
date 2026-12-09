@@ -6,10 +6,21 @@ import type {
   DeepDiveVisualBlock,
   HierarchyVisualBlock,
   KeyMetricsVisualBlock,
+  PayoffMatrixVisualBlock,
   TimelineVisualBlock,
   VisualBlockTone,
 } from "../../schemas/types";
-import { IconCheck, IconClose } from "./Icons";
+import {
+  IconCheck,
+  IconClipboard,
+  IconClose,
+  IconHierarchy,
+  IconListOrder,
+  IconMatrix,
+  IconMetrics,
+  IconScale,
+} from "./Icons";
+import { SemanticText } from "./SemanticText";
 
 const TONE_MAP: Record<
   VisualBlockTone,
@@ -37,13 +48,29 @@ const TONE_MAP: Record<
   },
 };
 
-const BlockCaption: React.FC<{ text: string }> = ({ text }) => (
+const BLOCK_ICON_MAP: Record<DeepDiveVisualBlock["kind"], React.ReactNode> = {
+  key_metrics: <IconMetrics className="w-3.5 h-3.5" />,
+  hierarchy: <IconHierarchy className="w-3.5 h-3.5" />,
+  timeline: <IconListOrder className="w-3.5 h-3.5" />,
+  decision_branch: <IconHierarchy className="w-3.5 h-3.5" />,
+  comparison: <IconScale className="w-3.5 h-3.5" />,
+  bullet_list: <IconClipboard className="w-3.5 h-3.5" />,
+  payoff_matrix: <IconMatrix className="w-3.5 h-3.5" />,
+};
+
+const BlockCaption: React.FC<{ text: string; kind: DeepDiveVisualBlock["kind"] }> = ({
+  text,
+  kind,
+}) => (
   <div className="flex items-center justify-between gap-2 pb-1">
     <span
-      className="text-[11px] font-semibold uppercase tracking-[0.8px]"
+      className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.8px]"
       style={{ color: "var(--text-muted)" }}
     >
-      {text}
+      <span className="shrink-0">{BLOCK_ICON_MAP[kind]}</span>
+      <span>
+        <SemanticText text={text} />
+      </span>
     </span>
   </div>
 );
@@ -58,7 +85,7 @@ const KeyMetricsBlockView: React.FC<{ block: KeyMetricsVisualBlock }> = ({ block
 
   return (
     <figure className="m-0 flex flex-col gap-1.5" aria-label={block.caption}>
-      <BlockCaption text={block.caption} />
+      <BlockCaption text={block.caption} kind="key_metrics" />
       <div className={`grid ${cols} gap-2.5`}>
         {block.items.map((item, idx) => {
           const t = TONE_MAP[item.tone ?? "neutral"];
@@ -101,7 +128,7 @@ const HierarchyBlockView: React.FC<{ block: HierarchyVisualBlock }> = ({ block }
     }}
     aria-label={block.caption}
   >
-    <BlockCaption text={block.caption} />
+    <BlockCaption text={block.caption} kind="hierarchy" />
 
     <div className="flex flex-col">
       {block.groups.map((group, gIdx) => {
@@ -280,7 +307,7 @@ const TimelineBlockView: React.FC<{ block: TimelineVisualBlock }> = ({ block }) 
     }}
     aria-label={block.caption}
   >
-    <BlockCaption text={block.caption} />
+    <BlockCaption text={block.caption} kind="timeline" />
 
     <div className="flex flex-col">
       {block.steps.map((s, idx) => {
@@ -359,7 +386,7 @@ const DecisionBranchBlockView: React.FC<{ block: DecisionBranchVisualBlock }> = 
       }}
       aria-label={block.caption}
     >
-      <BlockCaption text={block.caption} />
+      <BlockCaption text={block.caption} kind="decision_branch" />
 
       <div className="flex flex-col items-center">
         <div
@@ -433,7 +460,7 @@ const ComparisonBlockView: React.FC<{ block: ComparisonVisualBlock }> = ({ block
 
   return (
     <figure className="m-0 flex flex-col gap-1.5" aria-label={block.caption}>
-      <BlockCaption text={block.caption} />
+      <BlockCaption text={block.caption} kind="comparison" />
       <div className={`grid ${cols} gap-2.5`}>
         {block.panels.map((panel, pIdx) => {
           const tone = panel.tone ?? "neutral";
@@ -517,7 +544,7 @@ const BulletListBlockView: React.FC<{ block: BulletListVisualBlock }> = ({ block
       }}
       aria-label={block.caption}
     >
-      <BlockCaption text={block.caption} />
+      <BlockCaption text={block.caption} kind="bullet_list" />
 
       {isGrid ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -545,11 +572,11 @@ const BulletListBlockView: React.FC<{ block: BulletListVisualBlock }> = ({ block
                     </span>
                   )}
                   <strong className="text-[13px] font-semibold" style={{ color: "var(--text-primary)" }}>
-                    {item.label}
+                    <SemanticText text={item.label} />
                   </strong>
                 </div>
                 <p className="text-[12px] leading-[18px] m-0" style={{ color: "var(--text-subtle)" }}>
-                  {item.detail}
+                  <SemanticText text={item.detail} />
                 </p>
               </div>
             );
@@ -574,9 +601,11 @@ const BulletListBlockView: React.FC<{ block: BulletListVisualBlock }> = ({ block
                 </span>
                 <div className="min-w-0 flex-1 text-[13px] leading-[20px]">
                   <strong className="font-semibold" style={{ color: "var(--text-primary)" }}>
-                    {item.label}:{" "}
+                    <SemanticText text={item.label} />:{" "}
                   </strong>
-                  <span style={{ color: "var(--text-subtle)" }}>{item.detail}</span>
+                  <span style={{ color: "var(--text-subtle)" }}>
+                    <SemanticText text={item.detail} />
+                  </span>
                 </div>
               </li>
             );
@@ -586,6 +615,193 @@ const BulletListBlockView: React.FC<{ block: BulletListVisualBlock }> = ({ block
     </figure>
   );
 };
+
+const PayoffMatrixBlockView: React.FC<{ block: PayoffMatrixVisualBlock }> = ({ block }) => (
+  <figure
+    className="m-0 rounded-[6px] border p-4 flex flex-col gap-3"
+    style={{
+      backgroundColor: "var(--bg-surface)",
+      borderColor: "var(--border-hairline)",
+    }}
+    aria-label={block.caption}
+  >
+    <BlockCaption text={block.caption} kind="payoff_matrix" />
+
+    {/* Panduan baca eksplisit untuk pembaca non-ekonom */}
+    <div
+      className="rounded-[4px] border px-3 py-2 flex flex-col gap-1.5 text-[12px] leading-[17px]"
+      style={{
+        backgroundColor: "var(--bg-canvas)",
+        borderColor: "var(--border-hairline)",
+        color: "var(--text-subtle)",
+      }}
+    >
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <span className="inline-flex items-center gap-1.5">
+          <span
+            className="w-2.5 h-2.5 rounded-[2px] shrink-0"
+            style={{ backgroundColor: "var(--action-primary-bg)" }}
+            aria-hidden="true"
+          />
+          <strong style={{ color: "var(--text-primary)" }}>Baris (Kiri):</strong>{" "}
+          {block.rowPlayer}
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span
+            className="w-2.5 h-2.5 rounded-[2px] shrink-0"
+            style={{ backgroundColor: "var(--accent-brass)" }}
+            aria-hidden="true"
+          />
+          <strong style={{ color: "var(--text-primary)" }}>Kolom (Atas):</strong>{" "}
+          {block.colPlayer}
+        </span>
+      </div>
+      {block.readingGuide && (
+        <p className="m-0 text-[11px] leading-[16px]" style={{ color: "var(--text-muted)" }}>
+          <SemanticText text={block.readingGuide} />
+        </p>
+      )}
+    </div>
+
+    {/* Matriks 2x2 responsif */}
+    <div className="overflow-x-auto -mx-1 px-1">
+      <div
+        className="grid gap-1.5 min-w-[290px]"
+        style={{ gridTemplateColumns: "minmax(76px, 0.78fr) 1fr 1fr" }}
+        role="table"
+        aria-label={`Matriks hasil ${block.rowPlayer} dan ${block.colPlayer}`}
+      >
+        {/* Sudut kiri atas */}
+        <div
+          className="rounded-[4px] border px-2 py-2 flex flex-col justify-center gap-0.5 text-[10px] font-mono-code uppercase"
+          style={{
+            backgroundColor: "var(--bg-subtle)",
+            borderColor: "var(--border-hairline)",
+            color: "var(--text-muted)",
+          }}
+        >
+          <span>↓ {block.rowPlayer}</span>
+          <span>→ {block.colPlayer}</span>
+        </div>
+
+        {/* Header 2 strategi kolom */}
+        {block.colStrategies.map((strat, cIdx) => (
+          <div
+            key={cIdx}
+            role="columnheader"
+            className="rounded-[4px] border border-t-2 px-2.5 py-2 flex items-center justify-center text-center text-[12px] leading-[16px] font-semibold"
+            style={{
+              backgroundColor: "var(--bg-subtle)",
+              borderColor: "var(--border-hairline)",
+              borderTopColor: "var(--accent-brass)",
+              color: "var(--text-primary)",
+            }}
+          >
+            {strat}
+          </div>
+        ))}
+
+        {/* 2 Baris Strategi + 2x2 Sel Payoff */}
+        {block.rowStrategies.map((rowStrat, rIdx) => (
+          <React.Fragment key={rIdx}>
+            <div
+              role="rowheader"
+              className="rounded-[4px] border border-l-2 px-2 py-2.5 flex items-center text-[12px] leading-[16px] font-semibold"
+              style={{
+                backgroundColor: "var(--bg-subtle)",
+                borderColor: "var(--border-hairline)",
+                borderLeftColor: "var(--action-primary-bg)",
+                color: "var(--text-primary)",
+              }}
+            >
+              {rowStrat}
+            </div>
+
+            {block.cells[rIdx].map((cell, cIdx) => {
+              const t = TONE_MAP[cell.tone ?? (cell.isEquilibrium ? "brass" : "neutral")];
+              const isHighlighted = Boolean(cell.isEquilibrium || (cell.tone && cell.tone !== "neutral"));
+              return (
+                <div
+                  key={cIdx}
+                  role="cell"
+                  className="rounded-[4px] border p-2.5 flex flex-col justify-between gap-2 min-w-0"
+                  style={{
+                    borderWidth: cell.isEquilibrium ? "1.5px" : "1px",
+                    backgroundColor: cell.isEquilibrium
+                      ? t.bg
+                      : isHighlighted
+                      ? t.bg
+                      : "var(--bg-canvas)",
+                    borderColor: cell.isEquilibrium
+                      ? t.accent
+                      : isHighlighted
+                      ? t.accent
+                      : "var(--border-hairline)",
+                  }}
+                >
+                  {cell.badge && (
+                    <span
+                      className="self-start px-1.5 py-0.5 rounded-[3px] text-[9px] font-mono-code font-semibold uppercase tracking-[0.5px]"
+                      style={{
+                        backgroundColor: cell.isEquilibrium
+                          ? "var(--bg-surface)"
+                          : "var(--bg-surface)",
+                        color: t.text,
+                      }}
+                    >
+                      {cell.badge}
+                    </span>
+                  )}
+
+                  {/* Skor eksplisit berlabel (bukan pasangan angka mentah) */}
+                  <div className="flex flex-col gap-1 text-[11px] font-mono-code tabular-nums">
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="truncate" style={{ color: "var(--text-muted)" }}>
+                        {block.rowPlayer}
+                      </span>
+                      <strong style={{ color: "var(--text-primary)" }}>{cell.rowPayoff}</strong>
+                    </div>
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="truncate" style={{ color: "var(--text-muted)" }}>
+                        {block.colPlayer}
+                      </span>
+                      <strong style={{ color: "var(--accent-brass-text)" }}>{cell.colPayoff}</strong>
+                    </div>
+                  </div>
+
+                  <p
+                    className="m-0 pt-1.5 border-t text-[11px] leading-[15px]"
+                    style={{
+                      borderColor: "var(--border-hairline)",
+                      color: "var(--text-subtle)",
+                    }}
+                  >
+                    <SemanticText text={cell.outcome} />
+                  </p>
+                </div>
+              );
+            })}
+          </React.Fragment>
+        ))}
+      </div>
+    </div>
+
+    {block.takeaway && (
+      <div
+        className="rounded-[4px] border border-l-2 px-3 py-2 text-[12px] leading-[18px]"
+        style={{
+          backgroundColor: "var(--bg-verbatim)",
+          borderColor: "var(--border-hairline)",
+          borderLeftColor: "var(--accent-brass)",
+          color: "var(--text-primary)",
+        }}
+      >
+        <strong className="font-semibold">Inti bacaan: </strong>
+        <SemanticText text={block.takeaway} />
+      </div>
+    )}
+  </figure>
+);
 
 export const VisualBlockRenderer: React.FC<{ block: DeepDiveVisualBlock }> = ({ block }) => {
   switch (block.kind) {
@@ -601,5 +817,7 @@ export const VisualBlockRenderer: React.FC<{ block: DeepDiveVisualBlock }> = ({ 
       return <ComparisonBlockView block={block} />;
     case "bullet_list":
       return <BulletListBlockView block={block} />;
+    case "payoff_matrix":
+      return <PayoffMatrixBlockView block={block} />;
   }
 };

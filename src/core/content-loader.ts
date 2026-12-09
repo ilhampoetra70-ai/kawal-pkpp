@@ -7,12 +7,13 @@ import d04 from "../../content/domains/d04-penanganan-pelanggaran.json";
 import d05 from "../../content/domains/d05-penyelesaian-sengketa.json";
 import d08 from "../../content/domains/d08-pengawasan-pdpb.json";
 import w01 from "../../content/domains/w01-filsafat-pemilu.json";
+import w02 from "../../content/domains/w02-teori-permainan-pengawasan.json";
 
 import formA from "../../content/checklists/form-a-pengawasan.json";
 import verifikasiLaporan from "../../content/checklists/verifikasi-laporan-pelanggaran.json";
 
 export const ALL_DOMAINS: DomainPack[] = (
-  [d01, d02, d03, d04, d05, d08, w01] as unknown as DomainPack[]
+  [d01, d02, d03, d04, d05, d08, w01, w02] as unknown as DomainPack[]
 ).sort((a, b) => a.order - b.order);
 
 export const ALL_CHECKLISTS: DocumentChecklist[] = [

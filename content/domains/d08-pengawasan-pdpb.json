@@ -62,8 +62,8 @@
             "heading": "1. Empat Mekanisme, Jadwal Pleno & Pembaruan PKPU 1/2026",
             "paragraphs": [
               "Berbeda dari anggapan bahwa kerja pengawas berhenti seusai pemungutan suara, Perbawaslu No. 1 Tahun 2025 mengatur pengawasan berkelanjutan pada masa non-tahapan melalui [[deadline:4 mekanisme]] terpadu untuk menjaga akurasi daftar pemilih sepanjang waktu.",
-              "Pada mekanisme pencegahan ([[term:Pasal 4]]), Bawaslu memetakan potensi pemilih belum terdaftar maupun tidak memenuhi syarat, menyusun indikator wilayah rawan PDPB, membuka [[term:posko pengaduan]] masyarakat, serta menyampaikan imbauan dan koordinasi kepada KPU.",
-              "Pada pengawasan langsung (Pasal 5), pengawas mengawal sinkronisasi DPT terakhir dengan data kependudukan yang dikonsolidasikan tiap 6 bulan sekali. Rapat pleno terbuka rekapitulasi PDPB digelar paling singkat tiap [[deadline:3 bulan sekali]] di Kab/Kota dan tiap [[deadline:6 bulan sekali]] di Provinsi serta Nasional.",
+              "Pada mekanisme pencegahan ([[term:Pasal 4]] Perbawaslu 1/2025), Bawaslu memetakan potensi pemilih belum terdaftar maupun tidak memenuhi syarat, menyusun indikator wilayah rawan PDPB, membuka [[term:posko pengaduan]] masyarakat, serta menyampaikan imbauan dan koordinasi kepada KPU.",
+              "Pada pengawasan langsung (Pasal 5 Perbawaslu 1/2025), pengawas mengawal sinkronisasi DPT terakhir dengan data kependudukan yang dikonsolidasikan tiap 6 bulan sekali. Rapat pleno terbuka rekapitulasi PDPB digelar paling singkat tiap [[deadline:3 bulan sekali]] di Kab/Kota dan tiap [[deadline:6 bulan sekali]] di Provinsi serta Nasional.",
               "Sebagai pembaruan terbaru, PKPU No. 1 Tahun 2026 mengubah dua lampiran formulir PKPU 1/2025—[[term:Lampiran X]] (Rekap Perubahan Provinsi) dan [[term:Lampiran XII]] (Daftar Perubahan Pemilih LN)—namun jadwal pleno triwulanan pengawasan Kab/Kota tetap berjalan utuh.",
               "Di meja kerja PKPP Ahli Pertama, kalender pengawasan non-tahapan berputar di antara konsolidasi data semesteran dan pleno triwulanan KPU Kabupaten/Kota. Anda mengolah data posko aduan serta indikator wilayah rawan sebelum pleno dibuka agar saran pencegahan dikirim tepat waktu."
             ],
@@ -148,8 +148,8 @@
             "heading": "2. Delapan Kriteria Pemilih TMS, Empat Pemilih Baru & Saran Perbaikan",
             "paragraphs": [
               "Berdasarkan Pasal 17 PKPU No. 1 Tahun 2025, KPU Kabupaten/Kota memutakhirkan data hingga tingkat desa/kelurahan, mengelompokkan pemilih di [[term:lokasi khusus]] (rutan, lapas, panti sosial), menandai pemilih Tidak Memenuhi Syarat ([[term:TMS]]), serta menambahkan [[term:Pemilih baru]].",
-              "Menurut Pasal 17 ayat (2), terdapat [[deadline:8 kriteria TMS]] yang menyebabkan nama pemilih dicoret—mulai dari meninggal dunia, pemilih ganda, status TNI/Polri, WNA, hingga pencabutan hak politik berdasar putusan pengadilan inkrah.",
-              "Sebaliknya, Pasal 17 ayat (3) menetapkan [[deadline:4 kriteria Pemilih baru]] untuk memastikan warga yang baru memenuhi syarat konstitusional segera masuk dalam daftar pemilih.",
+              "Menurut Pasal 17 ayat (2) PKPU 1/2025, terdapat [[deadline:8 kriteria TMS]] yang menyebabkan nama pemilih dicoret—mulai dari meninggal dunia, pemilih ganda, status TNI/Polri, WNA, hingga pencabutan hak politik berdasar putusan pengadilan inkrah.",
+              "Sebaliknya, Pasal 17 ayat (3) PKPU 1/2025 menetapkan [[deadline:4 kriteria Pemilih baru]] untuk memastikan warga yang baru memenuhi syarat konstitusional segera masuk dalam daftar pemilih.",
               "Titik paling krusial ada pada Pasal 17 ayat (4) PKPU 1/2025 dan Pasal 5 ayat (4) huruf g Perbawaslu 1/2025: setiap pencoretan TMS maupun penambahan pemilih baru [[exception:wajib dibuktikan dokumen sah]] (adminduk/pendukung), bukan sekadar informasi lisan perangkat setempat.",
               "Apabila ditemukan kekeliruan data, Pasal 9 Perbawaslu 1/2025 mewajibkan penyampaian [[term:saran perbaikan tertulis]] kepada KPU sesuai tingkatan, lalu memantau tindak lanjutnya untuk dituangkan kembali ke dalam Form A."
             ],
@@ -159,8 +159,8 @@
               "perbawaslu-1-2025:p9"
             ],
             "comparisonTable": {
-              "leftHeader": "Kriteria Pemilih TMS (Pasal 17 ayat 2)",
-              "rightHeader": "Kriteria Pemilih Baru (Pasal 17 ayat 3)",
+              "leftHeader": "Kriteria Pemilih TMS (Pasal 17 ayat 2 PKPU 1/2025)",
+              "rightHeader": "Kriteria Pemilih Baru (Pasal 17 ayat 3 PKPU 1/2025)",
               "rows": [
                 {
                   "left": "Meninggal dunia, Pemilih ganda, WNA, atau pindah keluar",
@@ -189,7 +189,7 @@
                 "panels": [
                   {
                     "title": "8 Kriteria Pemilih TMS (Dicoret)",
-                    "subtitle": "Pasal 17 ayat (2) — Wajib bukti dokumen sah",
+                    "subtitle": "Pasal 17 ayat (2) PKPU 1/2025 — Wajib bukti dokumen sah",
                     "tone": "danger",
                     "items": [
                       "Meninggal dunia",
@@ -204,7 +204,7 @@
                   },
                   {
                     "title": "4 Kriteria Pemilih Baru (Ditambahkan)",
-                    "subtitle": "Pasal 17 ayat (3) — Termasuk lokasi khusus (rutan/lapas/panti)",
+                    "subtitle": "Pasal 17 ayat (3) PKPU 1/2025 — Termasuk lokasi khusus (rutan/lapas/panti)",
                     "tone": "success",
                     "items": [
                       "Genap berusia 17 tahun atau sudah/pernah kawin",
@@ -218,7 +218,7 @@
               {
                 "kind": "bullet_list",
                 "afterParagraph": 5,
-                "caption": "Kaidah Pembuktian & Saran Perbaikan · Pasal 17(4) & Perbawaslu 1/2025 Ps. 9",
+                "caption": "Kaidah Pembuktian & Saran Perbaikan · Pasal 17(4) PKPU 1/2025 & Perbawaslu 1/2025 Ps. 9",
                 "layout": "list",
                 "items": [
                   {
@@ -245,7 +245,7 @@
             "paragraphs": [
               "Pasal 6 Perbawaslu 1/2025 merinci tata cara [[term:Uji Petik]] di tingkat Kabupaten/Kota dengan memanfaatkan [[deadline:4 sumber bahan]] utama untuk mendeteksi anomali data pemilih di lapangan.",
               "Untuk menguji data lintas sektor, Bawaslu Kabupaten/Kota berkoordinasi dengan dinas pendidikan (pemilih pemula), lapas/rutan, TNI, Polri, serta instansi kependudukan, lalu menguji validitas sampel melalui [[term:verifikasi faktual]] dan [[term:penyandingan dokumen]].",
-              "Seluruh hasil pengawasan langsung dan Uji Petik wajib dituangkan dalam [[term:Formulir Model A]] (Pasal 8). Ketika ditemukan ketidaksesuaian, Bawaslu Kab/Kota menyampaikan bahan perbaikan ke KPU Kab/Kota sekaligus melapor berjenjang ke [[term:Bawaslu Provinsi]] (Pasal 13).",
+              "Seluruh hasil pengawasan langsung dan Uji Petik wajib dituangkan dalam [[term:Formulir Model A]] (Pasal 8 Perbawaslu 1/2025). Ketika ditemukan ketidaksesuaian, Bawaslu Kab/Kota menyampaikan bahan perbaikan ke KPU Kab/Kota sekaligus melapor berjenjang ke [[term:Bawaslu Provinsi]] (Pasal 13 Perbawaslu 1/2025).",
               "Kewajiban yang kerap dilupakan adalah perlindungan data pribadi dalam Pasal 10–11 Perbawaslu 1/2025: setelah memperoleh akses baca pada sistem informasi data pemilih ([[term:Sidalih]]), Bawaslu di semua tingkatan [[exception:wajib menjaga kerahasiaan]] data tersebut sesuai peraturan perundang-undangan.",
               "Dalam siklus ini, PKPP Ahli Pertama memetakan sampel Uji Petik dari empat sumber data, menyiapkan matriks bahan penyandingan bersama dokumen adminduk sah, menyusun draf Form A, serta menjaga salinan daftar pemilih [[exception:ber-NIK tidak dibagikan terbuka]]."
             ],
@@ -256,8 +256,8 @@
               "permenpan-10-2026:p7"
             ],
             "criticalNotes": [
-              "Hasil penyampaian saran perbaikan ke KPU juga [[exception:wajib]] diawasi tindak lanjutnya dan kembali dituangkan ke dalam Form A (Pasal 9 ayat 3).",
-              "Akses pembacaan Sidalih semata-mata untuk kepentingan pengawasan PDPB; penyebarluasan data kependudukan pemilih secara terbuka melanggar kewajiban kerahasiaan Pasal 11."
+              "Hasil penyampaian saran perbaikan ke KPU juga [[exception:wajib]] diawasi tindak lanjutnya dan kembali dituangkan ke dalam Form A (Pasal 9 ayat 3 Perbawaslu 1/2025).",
+              "Akses pembacaan Sidalih semata-mata untuk kepentingan pengawasan PDPB; penyebarluasan data kependudukan pemilih secara terbuka melanggar kewajiban kerahasiaan Pasal 11 Perbawaslu 1/2025."
             ],
             "criticalPerspective": "Banyak pegawai menempelkan lampiran salinan data pemilih lengkap (NIK dan alamat rinci) ke grup pesan terbuka atau media publik sebagai bukti kerja Uji Petik. Padahal Pasal 11 Perbawaslu 1/2025 mengikat kewajiban menjaga kerahasiaan data; data agregat dan nomor identifikasi anonim harus dipisahkan dari lampiran rahasia yang hanya diserahkan resmi ke KPU.",
             "visualBlocks": [
@@ -296,7 +296,7 @@
               {
                 "kind": "bullet_list",
                 "afterParagraph": 4,
-                "caption": "Kewajiban Perlindungan Data Pribadi Sidalih · Pasal 10–11",
+                "caption": "Kewajiban Perlindungan Data Pribadi Sidalih · Pasal 10–11 PKPU 1/2025",
                 "layout": "list",
                 "items": [
                   {
@@ -346,7 +346,7 @@
           "correctKey": "B",
           "optionFeedback": {
             "A": "Perbawaslu 1/2025 Pasal 5 ayat (4) tidak mewajibkan rapat pleno terbuka bulanan di tingkat kabupaten/kota.",
-            "C": "Periodisasi paling singkat 6 bulan sekali berlaku untuk tingkat Provinsi dan Nasional (Pasal 5 ayat 2–3), bukan Kabupaten/Kota.",
+            "C": "Periodisasi paling singkat 6 bulan sekali berlaku untuk tingkat Provinsi dan Nasional (Pasal 5 ayat 2–3 Perbawaslu 1/2025), bukan Kabupaten/Kota.",
             "D": "PDPB berjalan berkala sepanjang masa non-tahapan dengan pleno triwulanan di Kabupaten/Kota."
           },
           "explanation": "Pasal 5 ayat (4) huruf c dan i Perbawaslu 1/2025 menetapkan koordinasi dan pleno terbuka KPU Kabupaten/Kota paling singkat [[deadline:3 bulan sekali]].",
@@ -361,7 +361,7 @@
           "domainId": "d08-pengawasan-pdpb",
           "type": "single_choice",
           "targetRank": "ahli_pertama",
-          "prompt": "Saat melaksanakan Uji Petik PDPB, tim menemukan warga yang baru saja alih status menjadi prajurit TNI. Bagaimana pengujian validitas dan tindak lanjut yang benar menurut Pasal 5 ayat (4) huruf g dan Pasal 6 ayat (2)?",
+          "prompt": "Saat melaksanakan Uji Petik PDPB, tim menemukan warga yang baru saja alih status menjadi prajurit TNI. Bagaimana pengujian validitas dan tindak lanjut yang benar menurut Pasal 5 ayat (4) huruf g dan Pasal 6 ayat (2) Perbawaslu 1/2025?",
           "options": [
             {
               "key": "A",
@@ -384,9 +384,9 @@
           "optionFeedback": {
             "B": "Uji Petik diuji dengan verifikasi faktual dan penyandingan dokumen administrasi, bukan sidang pemeriksaan pelanggaran.",
             "C": "Kewenangan menandai dan mengubah daftar pemilih berada pada KPU setelah menerima penyampaian hasil pengawasan/perbaikan.",
-            "D": "Pasal 5 ayat (4) huruf g mewajibkan status TMS dibuktikan dokumen administrasi kependudukan atau dokumen pendukung sah."
+            "D": "Pasal 5 ayat (4) huruf g Perbawaslu 1/2025 mewajibkan status TMS dibuktikan dokumen administrasi kependudukan atau dokumen pendukung sah."
           },
-          "explanation": "Pasal 6 ayat (2) huruf c menetapkan pengujian validitas melalui [[term:verifikasi faktual]] dan/atau [[term:penyandingan dokumen]], lalu ketidaksesuaian disampaikan ke KPU Kab/Kota.",
+          "explanation": "Pasal 6 ayat (2) huruf c Perbawaslu 1/2025 menetapkan pengujian validitas melalui [[term:verifikasi faktual]] dan/atau [[term:penyandingan dokumen]], lalu ketidaksesuaian disampaikan ke KPU Kab/Kota.",
           "clauseIds": [
             "perbawaslu-1-2025:p5",
             "perbawaslu-1-2025:p6"
@@ -458,7 +458,7 @@
           "correctKey": "B",
           "optionFeedback": {
             "A": "Warga yang telah berubah status dari prajurit TNI atau anggota Polri menjadi sipil memenuhi hak pilih dan masuk kategori Pemilih baru.",
-            "C": "Lokasi khusus dalam Pasal 17 ayat (1) huruf c ditujukan bagi pemilih di rutan, lembaga pemasyarakatan, dan/atau panti sosial.",
+            "C": "Lokasi khusus dalam Pasal 17 ayat (1) huruf c PKPU 1/2025 ditujukan bagi pemilih di rutan, lembaga pemasyarakatan, dan/atau panti sosial.",
             "D": "Tidak ada masa tunggu pascapensiun; syarat pembuktiannya adalah dokumen perubahan status menjadi sipil atau dokumen kependudukan sah."
           },
           "explanation": "Pasal 17 ayat (3) huruf b PKPU 1/2025 menetapkan pemilih yang berubah status dari [[term:TNI atau Polri]] menjadi sipil dicatat sebagai Pemilih baru.",
@@ -495,7 +495,7 @@
           "correctKey": "B",
           "optionFeedback": {
             "A": "Publikasi laman resmi Bawaslu melaporkan capaian dan jumlah agregat pengawasan, bukan membuka data pribadi/NIK pemilih.",
-            "C": "Membuka data pribadi pemilih ke publik meski hanya sementara tetap melanggar kewajiban menjaga kerahasiaan data Pasal 11.",
+            "C": "Membuka data pribadi pemilih ke publik meski hanya sementara tetap melanggar kewajiban menjaga kerahasiaan data Pasal 11 Perbawaslu 1/2025.",
             "D": "Akses baca data Sidalih diberikan untuk tugas pengawasan, bukan dibagikan bebas kepada peserta Pemilu."
           },
           "explanation": "Pasal 11 ayat (1) Perbawaslu 1/2025 mewajibkan jajaran Bawaslu [[exception:menjaga kerahasiaan data]] setelah mendapatkan akses pembacaan pada sistem informasi data pemilih.",
@@ -551,7 +551,7 @@
                   "label": "Langsung ajukan surat saran pencoretan ke KPU Kab/Kota dengan melampirkan catatan wawancara lisan perangkat desa saja.",
                   "isSopCompliant": false,
                   "consequenceText": "Saran perbaikan tertahan saat verifikasi KPU karena status TMS tidak disertai dokumen administrasi kependudukan yang sah.",
-                  "sopFeedback": "Kurang tepat. Pasal 5 ayat (4) huruf g mensyaratkan status TMS dibuktikan dengan dokumen administrasi kependudukan atau dokumen pendukung sah.",
+                  "sopFeedback": "Kurang tepat. Pasal 5 ayat (4) huruf g Perbawaslu 1/2025 mensyaratkan status TMS dibuktikan dengan dokumen administrasi kependudukan atau dokumen pendukung sah.",
                   "clauseIds": [
                     "perbawaslu-1-2025:p5"
                   ],
@@ -568,7 +568,7 @@
                   "label": "Tuangkan dalam Form A dan bahan penyampaian perbaikan ke KPU Kab/Kota, lalu sampaikan laporan hasil Uji Petik ke Bawaslu Provinsi.",
                   "isSopCompliant": true,
                   "consequenceText": "Masukan tertindaklanjuti pada pleno triwulanan KPU Kab/Kota dan Bawaslu Provinsi menerima bahan konsolidasi provinsi tepat waktu.",
-                  "sopFeedback": "Tepat. Sesuai alur Pasal 6 ayat (2) huruf c angka 5 dan huruf d Perbawaslu 1/2025.",
+                  "sopFeedback": "Tepat. Sesuai alur Pasal 6 ayat (2) huruf c angka 5 Perbawaslu 1/2025 dan huruf d Perbawaslu 1/2025.",
                   "clauseIds": [
                     "perbawaslu-1-2025:p6"
                   ],
@@ -598,7 +598,7 @@
           "factType": "deadline",
           "frontPrompt": "Berapa jangka waktu paling singkat pleno rekapitulasi PDPB di tingkat Kabupaten/Kota vs Provinsi?",
           "backHighlight": "3 bulan (Kab/Kota) · 6 bulan (Prov/RI)",
-          "backContext": "Diatur dalam Pasal 5 ayat (2), (3), dan (4) Perbawaslu No. 1 Tahun 2025.",
+          "backContext": "Diatur dalam Pasal 5 ayat (2) Perbawaslu 1/2025, (3), dan (4) Perbawaslu No. 1 Tahun 2025.",
           "clauseIds": [
             "perbawaslu-1-2025:p5"
           ]
@@ -632,7 +632,7 @@
           "domainId": "d08-pengawasan-pdpb",
           "unitId": "d08-u01-mekanisme-dan-uji-petik",
           "factType": "exception",
-          "frontPrompt": "Apa kewajiban hukum Bawaslu setelah memperoleh akses pembacaan Sidalih pada pengawasan PDPB (Pasal 11)?",
+          "frontPrompt": "Apa kewajiban hukum Bawaslu setelah memperoleh akses pembacaan Sidalih pada pengawasan PDPB (Pasal 11 Perbawaslu 1/2025)?",
           "backHighlight": "Wajib menjaga kerahasiaan data pemilih",
           "backContext": "Data pribadi/NIK dari Sidalih tidak boleh disebarluaskan terbuka dan tindak lanjut saran perbaikan dicatat ulang di Form A.",
           "clauseIds": [

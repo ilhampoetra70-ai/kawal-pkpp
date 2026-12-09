@@ -131,30 +131,43 @@ def main() -> None:
                     "decision_branch": "branches",
                     "comparison": "panels",
                     "bullet_list": "items",
+                    "payoff_matrix": "cells",
                 }
-                for vb_idx, vb in enumerate(sec.get("visualBlocks", []), 1):
+
+                def validate_visual_block(vb: dict, vb_ctx: str) -> None:
                     vkind = vb.get("kind")
                     if vkind not in allowed_visual_kinds:
                         errors.append(
-                            f"domains/{fname} ({uid}/{sid}/visual#{vb_idx}): kind visual tidak dikenal -> '{vkind}'"
+                            f"{vb_ctx}: kind visual tidak dikenal -> '{vkind}'"
                         )
-                        continue
+                        return
                     if not isinstance(vb.get("caption"), str) or not vb["caption"].strip():
-                        errors.append(
-                            f"domains/{fname} ({uid}/{sid}/visual#{vb_idx}): caption visual wajib diisi"
-                        )
+                        errors.append(f"{vb_ctx}: caption visual wajib diisi")
                     req_field = allowed_visual_kinds[vkind]
                     arr = vb.get(req_field)
                     if not isinstance(arr, list) or len(arr) == 0:
                         errors.append(
-                            f"domains/{fname} ({uid}/{sid}/visual#{vb_idx}): field '{req_field}' wajib berupa array tidak kosong"
+                            f"{vb_ctx}: field '{req_field}' wajib berupa array tidak kosong"
                         )
                     if vkind == "decision_branch" and (
                         not isinstance(vb.get("trigger"), str) or not vb["trigger"].strip()
                     ):
-                        errors.append(
-                            f"domains/{fname} ({uid}/{sid}/visual#{vb_idx}): decision_branch wajib punya trigger"
-                        )
+                        errors.append(f"{vb_ctx}: decision_branch wajib punya trigger")
+                    if vkind == "payoff_matrix":
+                        for k in ("rowPlayer", "colPlayer"):
+                            if not isinstance(vb.get(k), str) or not vb[k].strip():
+                                errors.append(f"{vb_ctx}: payoff_matrix wajib punya {k}")
+                        for k in ("rowStrategies", "colStrategies"):
+                            s = vb.get(k)
+                            if not isinstance(s, list) or len(s) != 2:
+                                errors.append(f"{vb_ctx}: payoff_matrix {k} wajib berisi 2 strategi")
+                        if not isinstance(arr, list) or len(arr) != 2 or any(
+                            not isinstance(r, list) or len(r) != 2 for r in arr
+                        ):
+                            errors.append(f"{vb_ctx}: payoff_matrix cells wajib matriks 2x2")
+
+                for vb_idx, vb in enumerate(sec.get("visualBlocks", []), 1):
+                    validate_visual_block(vb, f"domains/{fname} ({uid}/{sid}/visual#{vb_idx})")
 
             for q in unit.get("quizQuestions", []):
                 qid = q.get("id", "<q>")
@@ -172,6 +185,20 @@ def main() -> None:
                 for cid in cs.get("clauseIds", []):
                     check_clause_ref(cid, f"domains/{fname} ({csid}).clauseIds")
                 for nid, node in cs.get("nodes", {}).items():
+                    if node.get("visualBlock"):
+                        vb = node["visualBlock"]
+                        if not isinstance(vb, dict) or vb.get("kind") not in (
+                            "key_metrics",
+                            "hierarchy",
+                            "timeline",
+                            "decision_branch",
+                            "comparison",
+                            "bullet_list",
+                            "payoff_matrix",
+                        ):
+                            errors.append(
+                                f"domains/{fname} ({csid}/{nid}): visualBlock tidak valid"
+                            )
                     for ch in node.get("choices", []):
                         chid = ch.get("id", "<choice>")
                         for cid in ch.get("clauseIds", []):

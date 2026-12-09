@@ -9,7 +9,16 @@ import type {
 } from "../../../schemas/types";
 import { RANK_LABELS } from "../../core/evaluator";
 import { getPrioritizedDomains, getWorkUnitLabel } from "../../core/profile-config";
-import { IconRankSeal } from "../../components/Icons";
+import {
+  IconAlert,
+  IconBook,
+  IconBriefcase,
+  IconCards,
+  IconCompass,
+  IconQuizCheck,
+  IconRankSeal,
+  IconShieldCheck,
+} from "../../components/Icons";
 
 interface TodayTabProps {
   profile: UserProfile;
@@ -125,6 +134,12 @@ export const TodayTab: React.FC<TodayTabProps> = ({
   };
 
   const current = actionMeta[nextAction];
+  const modeIconMap: Record<NextAction, React.ReactNode> = {
+    deepDive: <IconBook className="w-4 h-4" />,
+    quiz: <IconQuizCheck className="w-4 h-4" />,
+    case: <IconBriefcase className="w-4 h-4" />,
+    moduleCheck: <IconShieldCheck className="w-4 h-4" />,
+  };
 
   const handlePrimaryClick = () => {
     if (!focalUnit || !focalDomain) return;
@@ -182,12 +197,24 @@ export const TodayTab: React.FC<TodayTabProps> = ({
           }}
         >
           <header className="flex flex-col gap-2">
-            <span
-              className="text-[11px] font-semibold uppercase tracking-[0.8px]"
-              style={{ color: "var(--text-muted)" }}
-            >
-              {current.eyebrow}
-            </span>
+            <div className="flex items-center gap-2">
+              <span
+                className="w-7 h-7 rounded-[4px] border inline-flex items-center justify-center shrink-0"
+                style={{
+                  backgroundColor: "var(--bg-subtle)",
+                  borderColor: "var(--border-hairline)",
+                  color: "var(--accent-brass-text)",
+                }}
+              >
+                {modeIconMap[nextAction]}
+              </span>
+              <span
+                className="text-[11px] font-semibold uppercase tracking-[0.8px]"
+                style={{ color: "var(--text-muted)" }}
+              >
+                {current.eyebrow}
+              </span>
+            </div>
             <h1
               className="font-headline text-[26px] leading-[34px] font-semibold tracking-[-0.3px] m-0"
               style={{ color: "var(--text-primary)" }}
@@ -248,20 +275,36 @@ export const TodayTab: React.FC<TodayTabProps> = ({
         className="border-t pt-6 flex items-center justify-between gap-4"
         style={{ borderColor: "var(--border-hairline)" }}
       >
-        <div className="flex flex-col gap-1 min-w-0">
-          <span className="text-[13px] font-medium" style={{ color: "var(--text-muted)" }}>
-            {dueCards > 0 ? "Ulasan flashcard hari ini" : "Titik lemah prioritas"}
-          </span>
-          <p
-            className="text-[15px] leading-[22px] tabular-nums m-0"
-            style={{ color: "var(--text-primary)" }}
+        <div className="flex items-start gap-3 min-w-0">
+          <span
+            className="w-9 h-9 rounded-[4px] border inline-flex items-center justify-center shrink-0 mt-0.5"
+            style={{
+              backgroundColor: "var(--bg-surface)",
+              borderColor: "var(--border-hairline)",
+              color: dueCards > 0 ? "var(--accent-brass)" : "var(--status-error)",
+            }}
           >
-            {dueCards > 0
-              ? `${dueCards} kartu siap diulas · 2 menit`
-              : weakest
-              ? `${weakest.title} · ${weakest.masteryPercent}%`
-              : "Semua ulasan selesai"}
-          </p>
+            {dueCards > 0 ? (
+              <IconCards className="w-4 h-4" />
+            ) : (
+              <IconAlert className="w-4 h-4" />
+            )}
+          </span>
+          <div className="flex flex-col gap-1 min-w-0">
+            <span className="text-[13px] font-medium" style={{ color: "var(--text-muted)" }}>
+              {dueCards > 0 ? "Ulasan flashcard hari ini" : "Titik lemah prioritas"}
+            </span>
+            <p
+              className="text-[15px] leading-[22px] tabular-nums m-0"
+              style={{ color: "var(--text-primary)" }}
+            >
+              {dueCards > 0
+                ? `${dueCards} kartu siap diulas · 2 menit`
+                : weakest
+                ? `${weakest.title} · ${weakest.masteryPercent}%`
+                : "Semua ulasan selesai"}
+            </p>
+          </div>
         </div>
 
         <button
@@ -328,13 +371,25 @@ export const TodayTab: React.FC<TodayTabProps> = ({
             className="border-t pt-5 flex items-center justify-between gap-4"
             style={{ borderColor: "var(--border-hairline)" }}
           >
-            <div className="flex flex-col gap-0.5 min-w-0">
-              <span className="text-[13px] font-medium" style={{ color: "var(--text-muted)" }}>
-                Tes diagnostik awal (opsional)
+            <div className="flex items-start gap-3 min-w-0">
+              <span
+                className="w-9 h-9 rounded-[4px] border inline-flex items-center justify-center shrink-0 mt-0.5"
+                style={{
+                  backgroundColor: "var(--bg-surface)",
+                  borderColor: "var(--border-hairline)",
+                  color: "var(--text-subtle)",
+                }}
+              >
+                <IconCompass className="w-4 h-4" />
               </span>
-              <p className="text-[14px] m-0" style={{ color: "var(--text-primary)" }}>
-                Petakan titik lemah Anda lintas {mainDomains.length} domain utama dalam 5 menit.
-              </p>
+              <div className="flex flex-col gap-0.5 min-w-0">
+                <span className="text-[13px] font-medium" style={{ color: "var(--text-muted)" }}>
+                  Tes diagnostik awal (opsional)
+                </span>
+                <p className="text-[14px] m-0" style={{ color: "var(--text-primary)" }}>
+                  Petakan titik lemah Anda lintas {mainDomains.length} domain utama dalam 5 menit.
+                </p>
+              </div>
             </div>
             <button
               type="button"

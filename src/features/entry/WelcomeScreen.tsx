@@ -11,7 +11,15 @@ import {
   getWorkUnitLabel,
   resolveEffectiveTheme,
 } from "../../core/profile-config";
-import { IconChevronRight, IconDossierSeal } from "../../components/Icons";
+import {
+  IconBook,
+  IconBriefcase,
+  IconCards,
+  IconChevronRight,
+  IconDossierSeal,
+  IconQuizCheck,
+  IconShieldCheck,
+} from "../../components/Icons";
 
 interface WelcomeScreenProps {
   profile: UserProfile;
@@ -251,6 +259,29 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
                   : "var(--border-strong)",
             }}
           >
+            <span
+              className="w-8 h-8 rounded-[4px] border inline-flex items-center justify-center shrink-0"
+              style={{
+                backgroundColor: "var(--bg-subtle)",
+                borderColor: "var(--border-hairline)",
+                color:
+                  lastSession.status === "in_progress"
+                    ? "var(--accent-brass-text)"
+                    : "var(--text-subtle)",
+              }}
+            >
+              {lastSession.kind === "deep_dive" ? (
+                <IconBook className="w-4 h-4" />
+              ) : lastSession.kind === "quiz" ? (
+                <IconQuizCheck className="w-4 h-4" />
+              ) : lastSession.kind === "case" ? (
+                <IconBriefcase className="w-4 h-4" />
+              ) : lastSession.kind === "module_check" ? (
+                <IconShieldCheck className="w-4 h-4" />
+              ) : (
+                <IconCards className="w-4 h-4" />
+              )}
+            </span>
             <div className="min-w-0 flex-1 flex flex-col gap-0.5">
               <span
                 className="text-[13px] font-semibold"

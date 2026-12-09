@@ -28,6 +28,7 @@ import {
   getNativeAppInfo,
   installAlreadyDownloadedApk,
   registerAndroidBackHandler,
+  registerVirtualKeyboardObserver,
   syncAndroidStatusBar,
   type InstalledAppInfo,
 } from "./core/native-android";
@@ -182,6 +183,10 @@ export const App: React.FC = () => {
   useEffect(() => {
     reloadAll();
   }, [reloadAll]);
+
+  useEffect(() => {
+    return registerVirtualKeyboardObserver();
+  }, []);
 
   useEffect(() => {
     const win = window as unknown as {
@@ -598,7 +603,7 @@ export const App: React.FC = () => {
     [persistLastStudySession]
   );
 
-  const handleCompleteDeepDive = async (unitId: string) => {
+  const handleSaveDeepDiveCompletion = async (unitId: string) => {
     const found = getUnitById(unitId);
     if (!found) return;
     const { domain, unit } = found;
@@ -629,8 +634,18 @@ export const App: React.FC = () => {
     }
     await markUnitInRemedialDone(unitId);
     await recomputeDomainMastery(domain.id);
+    const completedDeepDive = buildLastStudySession(
+      {
+        kind: "deep_dive",
+        unitId,
+        sectionId: unit.deepDive.sections[unit.deepDive.sections.length - 1]?.id,
+      },
+      "completed"
+    );
+    if (completedDeepDive) {
+      await persistLastStudySession(completedDeepDive);
+    }
     await reloadAll();
-    openStudyFocus({ kind: "quiz", unitId });
   };
 
   const saveQuizResult = async (
@@ -912,7 +927,9 @@ export const App: React.FC = () => {
       <>
         {focus.kind === "deep_dive" && unitEntry && (
           <DeepDiveScreen
+            key={`dd-${focus.unitId}`}
             unit={unitEntry.unit}
+            alreadyCompleted={Boolean(unitProgressMap[focus.unitId]?.deepDiveCompleted)}
             initialSectionId={
               unitProgressMap[focus.unitId]?.deepDiveLastSectionId ??
               (profile.lastStudySession?.kind === "deep_dive" &&
@@ -921,11 +938,12 @@ export const App: React.FC = () => {
                 : undefined)
             }
             onSectionChange={(secId) => void handleSaveDeepDiveCheckpoint(focus.unitId, secId)}
+            onSaveCompletionOnly={() => handleSaveDeepDiveCompletion(focus.unitId)}
             onExit={() => {
               void reloadAll();
               setFocus(null);
             }}
-            onCompleteAndOpenQuiz={() => handleCompleteDeepDive(focus.unitId)}
+            onCompleteAndOpenQuiz={() => openStudyFocus({ kind: "quiz", unitId: focus.unitId })}
             onOpenClause={(cid) => setActiveClauseId(cid)}
             onOpenSettings={() => setSettingsOpen(true)}
           />
@@ -1158,7 +1176,7 @@ export const App: React.FC = () => {
         </button>
       </aside>
 
-      <main className="flex-1 w-full max-w-xl mx-auto px-5 pt-4 pb-24 lg:pb-12">
+      <main className="app-main-shell flex-1 w-full max-w-xl mx-auto px-5 pt-4 pb-24 lg:pb-12">
         {updateInfo?.status === "update_available" &&
           !bannerDismissed &&
           !isUpdateBannerDismissed(updateInfo.latestVersion) && (
@@ -1322,7 +1340,7 @@ export const App: React.FC = () => {
 
       <nav
         aria-label="Navigasi utama"
-        className="lg:hidden fixed bottom-0 inset-x-0 z-20 border-t grid grid-cols-4"
+        className="mobile-bottom-nav lg:hidden fixed bottom-0 inset-x-0 z-20 border-t grid grid-cols-4"
         style={{
           backgroundColor: "var(--bg-surface)",
           borderColor: "var(--border-hairline)",

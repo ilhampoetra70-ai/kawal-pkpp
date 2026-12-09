@@ -8,7 +8,16 @@ import {
 import { RANK_LABELS } from "../../core/evaluator";
 import { getFocusSummaryLabel, getWorkUnitLabel } from "../../core/profile-config";
 import type { InstalledAppInfo } from "../../core/native-android";
-import { IconDownload, IconLock, IconRankSeal, IconRefresh } from "../../components/Icons";
+import {
+  IconCards,
+  IconClipboard,
+  IconCompass,
+  IconDownload,
+  IconLock,
+  IconRankSeal,
+  IconRefresh,
+  IconUpload,
+} from "../../components/Icons";
 
 export interface ApkDownloadState {
   phase: "idle" | "downloading" | "permission_required" | "installing" | "error";
@@ -287,10 +296,13 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
       <section aria-label="Titik lemah prioritas" className="flex flex-col gap-2">
         <div className="flex items-baseline justify-between gap-2">
           <h2
-            className="font-headline text-[19px] font-semibold m-0"
+            className="font-headline text-[19px] font-semibold m-0 inline-flex items-center gap-2"
             style={{ color: "var(--text-primary)" }}
           >
-            Titik lemah prioritas
+            <span style={{ color: "var(--text-muted)" }}>
+              <IconCompass className="w-4 h-4" />
+            </span>
+            <span>Titik lemah prioritas</span>
           </h2>
           <div className="flex items-center gap-3">
             <button
@@ -391,10 +403,13 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
         style={{ borderColor: "var(--border-hairline)" }}
       >
         <h2
-          className="font-headline text-[19px] font-semibold m-0"
+          className="font-headline text-[19px] font-semibold m-0 inline-flex items-center gap-2"
           style={{ color: "var(--text-primary)" }}
         >
-          Daya ingat (Flashcard)
+          <span style={{ color: "var(--text-muted)" }}>
+            <IconCards className="w-4 h-4" />
+          </span>
+          <span>Daya ingat (Flashcard)</span>
         </h2>
 
         <div
@@ -487,8 +502,14 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
       >
         <div className="flex items-center justify-between gap-2 flex-wrap">
           <div className="flex flex-col gap-0.5">
-            <h2 className="font-headline text-[17px] font-semibold m-0" style={{ color: "var(--text-primary)" }}>
-              Pembaruan Aplikasi
+            <h2
+              className="font-headline text-[17px] font-semibold m-0 inline-flex items-center gap-2"
+              style={{ color: "var(--text-primary)" }}
+            >
+              <span style={{ color: "var(--text-muted)" }}>
+                <IconRefresh className="w-4 h-4" />
+              </span>
+              <span>Pembaruan Aplikasi</span>
             </h2>
             <span className="text-[12px]" style={{ color: "var(--text-muted)" }}>
               Saluran rilis APK &amp; pembaruan konten
@@ -743,7 +764,15 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
         className="border-t pt-4 flex flex-col gap-3"
         style={{ borderColor: "var(--border-hairline)" }}
       >
-        <h2 className="font-headline text-[17px] font-semibold m-0">Data Lokal &amp; Cadangan</h2>
+        <h2
+          className="font-headline text-[17px] font-semibold m-0 inline-flex items-center gap-2"
+          style={{ color: "var(--text-primary)" }}
+        >
+          <span style={{ color: "var(--text-muted)" }}>
+            <IconClipboard className="w-4 h-4" />
+          </span>
+          <span>Data Lokal &amp; Cadangan</span>
+        </h2>
         <div className="flex flex-wrap gap-2">
           <button
             type="button"
@@ -751,27 +780,29 @@ export const ProgressTab: React.FC<ProgressTabProps> = ({
               await onExportData();
               setBackupMessage("Berkas cadangan JSON diunduh.");
             }}
-            className="min-h-[42px] px-3.5 py-2 rounded-[4px] border text-[13px] font-medium cursor-pointer"
+            className="min-h-[42px] px-3.5 py-2 rounded-[4px] border inline-flex items-center gap-1.5 text-[13px] font-medium cursor-pointer"
             style={{
               backgroundColor: "var(--bg-surface)",
               borderColor: "var(--border-hairline)",
               color: "var(--text-primary)",
             }}
           >
-            Ekspor JSON
+            <IconDownload className="w-4 h-4" />
+            <span>Ekspor JSON</span>
           </button>
 
           <button
             type="button"
             onClick={() => fileInputRef.current?.click()}
-            className="min-h-[42px] px-3.5 py-2 rounded-[4px] border text-[13px] font-medium cursor-pointer"
+            className="min-h-[42px] px-3.5 py-2 rounded-[4px] border inline-flex items-center gap-1.5 text-[13px] font-medium cursor-pointer"
             style={{
               backgroundColor: "var(--bg-surface)",
               borderColor: "var(--border-hairline)",
               color: "var(--text-primary)",
             }}
           >
-            Impor JSON
+            <IconUpload className="w-4 h-4" />
+            <span>Impor JSON</span>
           </button>
           <input
             ref={fileInputRef}
