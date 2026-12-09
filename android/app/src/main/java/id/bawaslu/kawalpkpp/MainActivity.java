@@ -28,11 +28,12 @@ public class MainActivity extends BridgeActivity {
                 Insets bars = windowInsets.getInsets(
                     WindowInsetsCompat.Type.systemBars()
                         | WindowInsetsCompat.Type.displayCutout()
-                        | WindowInsetsCompat.Type.ime()
                 );
-                v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
-
                 boolean imeVisible = windowInsets.isVisible(WindowInsetsCompat.Type.ime());
+                // Capacitor 9 SystemBars sudah memberi padding IME pada decorView;
+                // jangan tambahkan padding IME kedua kali di content agar tidak muncul ruang kosong.
+                v.setPadding(bars.left, bars.top, bars.right, imeVisible ? 0 : bars.bottom);
+
                 if (imeVisible != lastImeVisible) {
                     lastImeVisible = imeVisible;
                     if (getBridge() != null && getBridge().getWebView() != null) {
